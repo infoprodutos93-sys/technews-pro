@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-11-30T14:42:43-03:00",
+  "updated_at_brt": "2026-12-01T05:03:24-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,48 +42,12 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Amortização de empréstimo imobiliário em código: Cálculo exato no sistema francês (Tabela Price)",
-      "desc": "O cálculo das prestações de um empréstimo imobiliário pelo sistema francês de amortização (conhecido...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqayjz16hnknzxfcebzy.png",
-      "url": "https://dev.to/miri-calc/amortizacao-de-emprestimo-imobiliario-em-codigo-calculo-exato-no-sistema-frances-tabela-price-3ibe",
-      "source": "Dev.to Brasil",
-      "date": "Nov 19",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "João Gomes e Ary Mirelle curtem jantar romântico com Sthe Matos e Kevi Jonny",
-      "desc": "O casal está em Barra de São Miguel acompanhados de Kevi Jonny e Sthe Matos Antes da maratona de shows do período junino, João Gomes e Ary Mirelle decidiram curtir um tempinho de descanso em Barra de São Miguel, em Alagoas.",
-      "img": "https://images.metroimg.com/2023/05/31185334/Design-sem-nome-2023-05-31T185325.578.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/joao-gomes-e-ary-curtem-jantar-romantico-com-sthe-matos-e-kevi-jonny",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
       "title": "Tirei meus arquivos da nuvem e escrevi um navegador de arquivos em um único binário",
       "desc": "Sou o autor do projeto, então leiam como relato de construção, não como review independente. ...",
       "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3vka03su0bgxd3cl5jin.png",
       "url": "https://dev.to/_c5679ef7c86ab2dfdde7d/tirei-meus-arquivos-da-nuvem-e-escrevi-um-navegador-de-arquivos-em-um-unico-binario-16bm",
       "source": "Dev.to Brasil",
       "date": "Nov 20",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "Brasil deslancha no segundo tempo, goleia Moçambique e avança às oitavas da Copa do Mundo Sub-17",
-      "desc": "Brasil deslancha no segundo tempo, goleia Moçambique e avança às oitavas da Copa do Mundo Sub-17 Nesta segunda-feira, o Brasil goleou a seleção de Moçambique por 5 a 0 , no Complexo Aspire Zone, em Doha, no Catar, pelos 16 avos...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/11/SnapDownloader.App_937442210_17940012138408153_6815915859865335514_n.webp",
-      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-deslancha-no-segundo-tempo-goleia-mocambique-e-avanca-as-oitavas-da-copa-do-mundo-sub-17/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "Squads Remotas e a Fadiga de Reuniões: como estimar backlogs sem passar horas em chamadas",
-      "desc": "Como otimizar reuniões de estimativa em times distribuídos eliminando atrito de ferramentas e focando em divergências reais.",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm9yjj4t03a5nxrts0vi2.png",
-      "url": "https://dev.to/geekecia/squads-remotas-e-a-fadiga-de-reunioes-como-estimar-backlogs-sem-passar-horas-em-chamadas-b6p",
-      "source": "Dev.to Brasil",
-      "date": "Nov 24",
       "categoria": "Tecnologia"
     },
     {
@@ -96,22 +60,13 @@
       "categoria": "🏛️ Política"
     },
     {
-      "title": "Irmão de Erick Belé tem carro vandalizado durante festa do Palmeiras: “Isso é um absurdo”",
-      "desc": "Irmão de Erick Belé tem carro vandalizado durante festa do Palmeiras: \"Isso é um absurdo\" Henrique Belé, irmão do jogador do Palmeiras Erick Belé , denunciou que seu carro foi vandalizado por torcedores do próprio clube durante...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/11/bele.webp",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/irmao-de-erick-bele-tem-carro-vandalizado-durante-festa-do-palmeiras-isso-e-um-absurdo/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "Termina nesta semana consulta pública para definir prioridades de abertura de dados em 2027 e 2028",
-      "desc": "Ao participar, os interessados poderão avaliar 21 temas e subtemas de bases de dados . Foto: Reprodução Termina nesta semana, na sexta-feira (4), a consulta pública promovida pelo IBGE para identificar as demandas da sociedade...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/consulta.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48807-termina-nesta-semana-consulta-publica-para-definir-prioridades-de-abertura-de-dados-em-2027-e-2028.html",
-      "source": "IBGE Oficial",
-      "date": "30/11/2026",
-      "categoria": "Finanças"
+      "title": "Nor’easter Churns Atlantic Waters",
+      "desc": "As águas costeiras da Carolina do Norte e do Médio Atlântico aparecem coloridas com sedimentos na sequência da potente tempestade de novembro de 2026.",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor%E2%80%99easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg",
+      "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+      "source": "SpaceTech",
+      "date": "2026-12-01",
+      "categoria": "Ciência"
     },
     {
       "title": "É hora de dizer até breve ao Metrópoles e partir para um novo desafio",
@@ -123,132 +78,6 @@
       "categoria": "⭐ Famosos"
     },
     {
-      "title": "Novo modelo do IBGE amplia precisão na conversão de altitudes para usuários da geoinformação",
-      "desc": "Nem todas as altitudes são medidas da mesma forma. - Foto: Brasil Escola O IBGE lançou, nesta segunda-feira (30), o hgeoHNOR2025, novo modelo de conversão de altitudes que traz avanços na precisão dos cálculos utilizados pela...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/brasilsecola.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48789-novo-modelo-do-ibge-amplia-precisao-na-conversao-de-altitudes-para-usuarios-da-geoinformacao.html",
-      "source": "IBGE Oficial",
-      "date": "30/11/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Filhos de Gugu divergem sobre união do pai com Rose Miriam",
-      "desc": "Trechos do processo judicial mostram uma discussão entre os filhos do apresentador sobre o reconhecimento da união estável dos pais A briga pela herança de Gugu Liberato , que morreu em 2019, aparentemente está longe de chegar ao...",
-      "img": "https://images.metroimg.com/2022/08/09094552/Gugu-capa-1.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/filhos-de-gugu-divergem-sobre-uniao-do-pai-com-rose-miriam",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "Hubble Studies Galaxy Similar to Milky Way",
-      "desc": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026.",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
-      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
-      "source": "SpaceTech",
-      "date": "2026-11-30",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Resultados da POF 2024-2025 são apresentados em coletiva em Brasília",
-      "desc": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou nesta sexta-feira (27), em coletiva pública realizada no Plenário 2 do Anexo II da Câmara dos Deputados, em Brasília (DF), os primeiros resultados da Pesquisa de...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/pof_capa.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48801-resultados-da-pof-2024-2025-sao-apresentados-em-coletiva-em-brasilia-e-reforcam-papel-das-estatisticas-para-politicas-publicas.html",
-      "source": "IBGE Oficial",
-      "date": "27/11/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Jornal espanhol exalta Neymar após atuação decisiva no Santos: “Interminável”",
-      "desc": "Jornal espanhol exalta Neymar após atuação decisiva no Santos A atuação decisiva de Neymar no triunfo do Santos por 3 a 2 sobre o Vitória, neste domingo, no Barradão, repercutiu na imprensa internacional.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/11/55681416600_fb59fb3b40_3k.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/jornal-espanhol-exalta-neymar-santos-interminavel/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "Justiça suspende cobranças de cerca de R$ 1 bilhão em dívidas do Corinthians por 60 dias",
-      "desc": "Justiça suspende cobranças de cerca de R$ 1 bilhão do Corinthians por 60 dias O Corinthians anunciou, na manhã desta segunda-feira, que conseguiu na Justiça a suspensão, por 60 dias, de cobranças que somam aproximadamente R$ 1...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/10/Stabile-CNRD-Cuiaba.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/justica-suspende-cobrancas-dividas-corinthians/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "Raul Gil é internado e passa por procedimento cirúrgico em SP",
-      "desc": "Essa é a segunda internação de Raul este ano, em fevereiro ele deu entrada no hospital para a realização de alguns exames O apresentador Raul Gil, de 85 anos, passou por um procedimento cirurgico na próstata, na manhã de...",
-      "img": "https://images.metroimg.com/2018/11/23153705/Screenshot_12115.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/raul-gil-e-internado-e-passa-por-procedimento-cirurgico-em-sp",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
-      "desc": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50…",
-      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-30-12-53-32-791.jpg",
-      "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-      "source": "SpaceTech",
-      "date": "2026-11-30",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Com inclusão de nova área, IPCA e INPC atualizam suas cestas",
-      "desc": "A nova estrutura incorpora mudanças observadas nos gastos das famílias. - Foto: Pexels O Instituto Brasileiro de Geografia e Estatística (IBGE) apresentou, nesta segunda-feira (30), as novas estruturas de ponderação do Sistema...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/cestas.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48806-com-inclusao-de-nova-area-ipca-e-inpc-atualizam-suas-cestas.html",
-      "source": "IBGE Oficial",
-      "date": "30/11/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Vila Nova confirma permanência de Guto Ferreira para 2027",
-      "desc": "Vila Nova confirma permanência de Guto Ferreira para 2027 O Vila Nova terá continuidade no comando técnico para a próxima temporada.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/11/55678658159_11ba203978_o.webp",
-      "url": "https://www.gazetaesportiva.com/times/vila-nova-go/vila-nova-confirma-permanencia-de-guto-ferreira-para-2027/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "CAGR vs. Média Simples em Código: Por Que a Média Aritmética Superestima o Retorno Real",
-      "desc": "Um dos erros conceituais mais frequentes em relatórios financeiros e scripts de análise de...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe0k8jw0gxj108vab6idi.png",
-      "url": "https://dev.to/miri-calc/cagr-vs-media-simples-em-codigo-por-que-a-media-aritmetica-superestima-o-retorno-real-18m5",
-      "source": "Dev.to Brasil",
-      "date": "Nov 15",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "PT prepara “festa do interior” para visita de Lula à Bahia",
-      "desc": "Presidente Lula participa de carreata em Feira de Santana (BA) na terça-feira (29/9), em última rodada pelo Nordeste antes do 1º turno Em sua última rodada de viagens antes do primeiro turno, o presidente Lula (PT) vai retornar...",
-      "img": "https://images.metroimg.com/2026/01/lula-bahia.jpg",
-      "url": "https://www.metropoles.com/brasil/pt-prepara-festa-do-interior-para-visita-de-lula-a-bahia",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.",
-      "desc": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […]",
-      "img": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PIC_1_Master_1200x930_OSSIE-1.jpg?fit=1024%2C794&ssl=1",
-      "url": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
-      "source": "SpaceTech",
-      "date": "2026-11-30",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Refinamento de Backlog: o guia prático para nunca mais passar de 30 minutos na Sprint Planning",
-      "desc": "Como um refinamento eficiente e ferramentas de estimativa sem atrito reduzem a duração da Sprint Planning para menos de 30 minutos.",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fikqgfn0806ms0tfewlhc.png",
-      "url": "https://dev.to/geekecia/refinamento-de-backlog-o-guia-pratico-para-nunca-mais-passar-de-30-minutos-na-sprint-planning-1093",
-      "source": "Dev.to Brasil",
-      "date": "Nov 16",
-      "categoria": "Tecnologia"
-    },
-    {
       "title": "Erika Hilton recebe ameaça de morte e atrasa ida às urnas por segurança",
       "desc": "Erika Hilton recebeu um e-mail na manhã deste domingo (4/10) com ofensas e ataques homofóbicos A deputada federal e candidata à reeleição Erika Hilton precisou atrasar a votação neste domingo (4/10) após receber uma ameaça de...",
       "img": "https://images.metroimg.com/2026/07/sbt-lista-argumentos-para-derrubar-resposta-de-erika-hilton.jpg",
@@ -258,31 +87,13 @@
       "categoria": "🏛️ Política"
     },
     {
-      "title": "Última semana de inscrições para a maior conferência latino-americana sobre dados e geociências em Natal (RN)",
-      "desc": "Faltam poucos dias para garantir participação presencial na Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), promovida pelo IBGE.",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/capaconfest.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48808-ultima-semana-de-inscricoes-para-a-maior-conferencia-latino-americana-sobre-dados-e-geociencias-em-natal-rn.html",
-      "source": "IBGE Oficial",
-      "date": "30/11/2026",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Cortar antes de comprimir: por que vídeos longos do celular ficam melhores assim",
-      "desc": "Transparência: eu faço parte da equipe do CompressVid, um compressor de vídeo online. Os exemplos...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F98e1zx1egdymn8wdg3u7.png",
-      "url": "https://dev.to/compressvid/cortar-antes-de-comprimir-por-que-videos-longos-do-celular-ficam-melhores-assim-b0a",
-      "source": "Dev.to Brasil",
-      "date": "Nov 11",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "Virginia elege vestido luxuoso para festa de Maria Alice. Saiba valor!",
-      "desc": "Além de ser um vestido repleto de detalhes sutis, a peça escolhida por Virginia segue a tendência do momento, o Whitecore Virginia Fonseca e Zé Felipe comemoraram em grande estilo o aniversário de dois anos da filha primogênita...",
-      "img": "https://images.metroimg.com/2023/05/31152902/Design-sem-nome-2023-05-31T152810.884.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/virginia-elege-vestido-luxuoso-para-festa-de-maria-alice-saiba-valor",
-      "source": "Coluna Famosos",
+      "title": "Palmeiras perde do Flamengo e cai na fase de grupos da Copinha feminina",
+      "desc": "Palmeiras perde do Flamengo e cai na fase de grupos da Copinha feminina Nesta segunda-feira, o Palmeiras foi eliminado na fase de grupos da Copinha feminina.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/11/HYah_yDWwAALmdm.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-eliminado-copinha-feminina-derrota-flamengo/",
+      "source": "Gazeta Esportiva",
       "date": "Hoje",
-      "categoria": "⭐ Famosos"
+      "categoria": "⚽ Esportes"
     },
     {
       "title": "Na Bahia, Lula diz a aliados estar preocupado com crise no STF",
@@ -303,13 +114,202 @@
       "categoria": "🏛️ Política"
     },
     {
-      "title": "Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket",
-      "desc": "German rocket builder Isar Aerospace has unveiled plans to develop a partially reusable super heavy-lift launch vehicle capable of delivering payloads of up to 50 tonnes to low Earth orbit.",
-      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Isar-Aerospace-Unveils-Plans-for-Reusable-Super-Heavy-Rocket.webp",
-      "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
+      "title": "Palmeiras amplia série invicta contra o Corinthians no sub-20: “Respeita seu pai”",
+      "desc": "Palmeiras amplia série invicta contra o Corinthians no sub-20: “Respeita seu pai” Após ser campeão do Campeonato Paulista sub-20 nesta segunda-feira, sobre o Corinthians, o Palmeiras utilizou suas redes sociais para provocar o...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/11/FTM-7963.jpg-768x614-1.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-amplia-serie-invicta-contra-o-corinthians-no-sub-20-respeita-seu-pai/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Squads Remotas e a Fadiga de Reuniões: como estimar backlogs sem passar horas em chamadas",
+      "desc": "Como otimizar reuniões de estimativa em times distribuídos eliminando atrito de ferramentas e focando em divergências reais.",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm9yjj4t03a5nxrts0vi2.png",
+      "url": "https://dev.to/geekecia/squads-remotas-e-a-fadiga-de-reunioes-como-estimar-backlogs-sem-passar-horas-em-chamadas-b6p",
+      "source": "Dev.to Brasil",
+      "date": "Nov 24",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Prévia de lançamento: Falcon 9 e foguetes chineses programados para voar durante uma semana tranquila",
+      "desc": "À medida que 2026 se aproxima do seu último mês, esta semana apresenta um menu relativamente leve de… A postagem Prévia do lançamento: Falcon 9 e foguetes chineses programados para voar durante a semana tranquila apareceu pela...",
+      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/02/IMG_2706.jpeg",
+      "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
       "source": "SpaceTech",
       "date": "2026-11-30",
       "categoria": "Ciência"
+    },
+    {
+      "title": "Filhos de Gugu divergem sobre união do pai com Rose Miriam",
+      "desc": "Trechos do processo judicial mostram uma discussão entre os filhos do apresentador sobre o reconhecimento da união estável dos pais A briga pela herança de Gugu Liberato , que morreu em 2019, aparentemente está longe de chegar ao...",
+      "img": "https://images.metroimg.com/2022/08/09094552/Gugu-capa-1.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/filhos-de-gugu-divergem-sobre-uniao-do-pai-com-rose-miriam",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Refinamento de Backlog: o guia prático para nunca mais passar de 30 minutos na Sprint Planning",
+      "desc": "Como um refinamento eficiente e ferramentas de estimativa sem atrito reduzem a duração da Sprint Planning para menos de 30 minutos.",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fikqgfn0806ms0tfewlhc.png",
+      "url": "https://dev.to/geekecia/refinamento-de-backlog-o-guia-pratico-para-nunca-mais-passar-de-30-minutos-na-sprint-planning-1093",
+      "source": "Dev.to Brasil",
+      "date": "Nov 16",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Virginia elege vestido luxuoso para festa de Maria Alice. Saiba valor!",
+      "desc": "Além de ser um vestido repleto de detalhes sutis, a peça escolhida por Virginia segue a tendência do momento, o Whitecore Virginia Fonseca e Zé Felipe comemoraram em grande estilo o aniversário de dois anos da filha primogênita...",
+      "img": "https://images.metroimg.com/2023/05/31152902/Design-sem-nome-2023-05-31T152810.884.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/virginia-elege-vestido-luxuoso-para-festa-de-maria-alice-saiba-valor",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "João Gomes e Ary Mirelle curtem jantar romântico com Sthe Matos e Kevi Jonny",
+      "desc": "O casal está em Barra de São Miguel acompanhados de Kevi Jonny e Sthe Matos Antes da maratona de shows do período junino, João Gomes e Ary Mirelle decidiram curtir um tempinho de descanso em Barra de São Miguel, em Alagoas.",
+      "img": "https://images.metroimg.com/2023/05/31185334/Design-sem-nome-2023-05-31T185325.578.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/joao-gomes-e-ary-curtem-jantar-romantico-com-sthe-matos-e-kevi-jonny",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Amortização de empréstimo imobiliário em código: Cálculo exato no sistema francês (Tabela Price)",
+      "desc": "O cálculo das prestações de um empréstimo imobiliário pelo sistema francês de amortização (conhecido...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqayjz16hnknzxfcebzy.png",
+      "url": "https://dev.to/miri-calc/amortizacao-de-emprestimo-imobiliario-em-codigo-calculo-exato-no-sistema-frances-tabela-price-3ibe",
+      "source": "Dev.to Brasil",
+      "date": "Nov 19",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Novo modelo do IBGE amplia precisão na conversão de altitudes para usuários da geoinformação",
+      "desc": "Nem todas as altitudes são medidas da mesma forma. - Foto: Brasil Escola O IBGE lançou, nesta segunda-feira (30), o hgeoHNOR2025, novo modelo de conversão de altitudes que traz avanços na precisão dos cálculos utilizados pela...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/brasilsecola.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48789-novo-modelo-do-ibge-amplia-precisao-na-conversao-de-altitudes-para-usuarios-da-geoinformacao.html",
+      "source": "IBGE Oficial",
+      "date": "30/11/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Brasil vence México e garante vaga no Mundial de basquete em 2027",
+      "desc": "Brasil vence México e garante vaga no Mundial de basquete em 2027 Nesta segunda-feira, o Brasil garantiu sua ida à Copa do Mundo de Basquete, no Catar, em 2027.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/11/YRS07548-por-@yurireuters_-768x576-1.webp",
+      "url": "https://www.gazetaesportiva.com/mais-esportes/basquete/brasil-vence-mexico-e-garante-vaga-no-mundial-de-basquete-em-2027/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Termina nesta semana consulta pública para definir prioridades de abertura de dados em 2027 e 2028",
+      "desc": "Ao participar, os interessados poderão avaliar 21 temas e subtemas de bases de dados . Foto: Reprodução Termina nesta semana, na sexta-feira (4), a consulta pública promovida pelo IBGE para identificar as demandas da sociedade...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/consulta.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48807-termina-nesta-semana-consulta-publica-para-definir-prioridades-de-abertura-de-dados-em-2027-e-2028.html",
+      "source": "IBGE Oficial",
+      "date": "30/11/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "desc": "Uma galáxia brilhante com uma barra galáctica distinta chamada NGC 4394 ocupa o centro das atenções nesta imagem do Telescópio Espacial Hubble da NASA/ESA divulgada em 24 de novembro de 2026.",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
+      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "source": "SpaceTech",
+      "date": "2026-11-30",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "PT prepara “festa do interior” para visita de Lula à Bahia",
+      "desc": "Presidente Lula participa de carreata em Feira de Santana (BA) na terça-feira (29/9), em última rodada pelo Nordeste antes do 1º turno Em sua última rodada de viagens antes do primeiro turno, o presidente Lula (PT) vai retornar...",
+      "img": "https://images.metroimg.com/2026/01/lula-bahia.jpg",
+      "url": "https://www.metropoles.com/brasil/pt-prepara-festa-do-interior-para-visita-de-lula-a-bahia",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
+    },
+    {
+      "title": "CAGR vs. Média Simples em Código: Por Que a Média Aritmética Superestima o Retorno Real",
+      "desc": "Um dos erros conceituais mais frequentes em relatórios financeiros e scripts de análise de...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe0k8jw0gxj108vab6idi.png",
+      "url": "https://dev.to/miri-calc/cagr-vs-media-simples-em-codigo-por-que-a-media-aritmetica-superestima-o-retorno-real-18m5",
+      "source": "Dev.to Brasil",
+      "date": "Nov 15",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Com inclusão de nova área, IPCA e INPC atualizam suas cestas",
+      "desc": "A nova estrutura incorpora mudanças observadas nos gastos das famílias. - Foto: Pexels O Instituto Brasileiro de Geografia e Estatística (IBGE) apresentou, nesta segunda-feira (30), as novas estruturas de ponderação do Sistema...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/cestas.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48806-com-inclusao-de-nova-area-ipca-e-inpc-atualizam-suas-cestas.html",
+      "source": "IBGE Oficial",
+      "date": "30/11/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Cortar antes de comprimir: por que vídeos longos do celular ficam melhores assim",
+      "desc": "Transparência: eu faço parte da equipe do CompressVid, um compressor de vídeo online. Os exemplos...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F98e1zx1egdymn8wdg3u7.png",
+      "url": "https://dev.to/compressvid/cortar-antes-de-comprimir-por-que-videos-longos-do-celular-ficam-melhores-assim-b0a",
+      "source": "Dev.to Brasil",
+      "date": "Nov 11",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Raul Gil é internado e passa por procedimento cirúrgico em SP",
+      "desc": "Essa é a segunda internação de Raul este ano, em fevereiro ele deu entrada no hospital para a realização de alguns exames O apresentador Raul Gil, de 85 anos, passou por um procedimento cirurgico na próstata, na manhã de...",
+      "img": "https://images.metroimg.com/2018/11/23153705/Screenshot_12115.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/raul-gil-e-internado-e-passa-por-procedimento-cirurgico-em-sp",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Última semana de inscrições para a maior conferência latino-americana sobre dados e geociências",
+      "desc": "Faltam poucos dias para garantir participação presencial na Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), promovida pelo IBGE.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/capaconfest.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48808-ultima-semana-de-inscricoes-para-a-maior-conferencia-latino-americana-sobre-dados-e-geociencias-em-natal-rn.html",
+      "source": "IBGE Oficial",
+      "date": "30/11/2026",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "Fluminense desperdiça cinco match points e perde para o Pinheiros no tie-break na Superliga",
+      "desc": "Fluminense desperdiça cinco match points e perde para o Pinheiros no tie-break na Superliga Nesta segunda-feira, o Pinheiros venceu o Fluminense por 3 sets a 2 , com parciais de 25/19, 20/25, 21/25, 32/30 e 15/13 , em jogo...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/11/fluminense-x-pinheiros-superliga-aspect-ratio-512-320.webp",
+      "url": "https://www.gazetaesportiva.com/times/fluminense/fluminense-desperdica-cinco-match-points-e-perde-para-o-pinheiros-no-tie-break-na-superliga/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Resultados da POF 2024-2025 são apresentados em coletiva em Brasília",
+      "desc": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou nesta sexta-feira (27), em coletiva pública realizada no Plenário 2 do Anexo II da Câmara dos Deputados, em Brasília (DF), os primeiros resultados da Pesquisa de...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/pof_capa.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48801-resultados-da-pof-2024-2025-sao-apresentados-em-coletiva-em-brasilia-e-reforcam-papel-das-estatisticas-para-politicas-publicas.html",
+      "source": "IBGE Oficial",
+      "date": "27/11/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "APOD: 2026, 1º de dezembro – Asteróides Didymos e Dimorphos após o impacto",
+      "desc": "APOD Science APOD APOD: 2026 1º de dezembro –… Arquivo APOD de hoje Índice de envios Pesquisar Calendário RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+      "source": "SpaceTech",
+      "date": "2026-12-01",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "Confira Cenas inéditas da festa dos jogadores do Palmeiras com a torcida",
+      "desc": "Confira Cenas inéditas da festa dos jogadores do Palmeiras com a torcida Confira de dentro do trio elétrico cenas inéditas do elenco tetracampeão da Copa Libertadores junto da torcida nas ruas da capital paulista.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/11/29112026_cg_palmeiras_4898_57.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/confira-cenas-ineditas-da-festa-dos-jogadores-do-palmeiras-com-a-torcida/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
     }
   ]
 }
