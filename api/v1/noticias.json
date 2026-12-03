@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-02T06:42:47-03:00",
+  "updated_at_brt": "2026-12-03T11:06:21-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,58 +42,13 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Tons de outono e inverno no Japão",
-      "desc": "A neve do início da temporada cobriu montanhas cujas encostas ainda estavam tingidas com as cores do outono.",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123.jpg",
-      "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+      "title": "Curiosity Blog, Sols 5084–5090: Um plano de ação de graças repleto de grande ciência",
+      "desc": "Escrito por Catherine O’Connell-Cooper, Cientista Pesquisadora, Planejadora Estratégica da APXS e Líder de Uplink/Downlink de Carga Útil, Universidade New Brunswick, NB, Canadá Data de planejamento da Terra: segunda-feira, 23...",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
       "source": "SpaceTech",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "categoria": "Ciência"
-    },
-    {
-      "title": "Última semana de inscrições para a maior conferência latino-americana sobre dados e geociências",
-      "desc": "Faltam poucos dias para garantir participação presencial na Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), promovida pelo IBGE.",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/capaconfest.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48808-ultima-semana-de-inscricoes-para-a-maior-conferencia-latino-americana-sobre-dados-e-geociencias-em-natal-rn.html",
-      "source": "IBGE Oficial",
-      "date": "30/11/2026",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Filhos de Gugu divergem sobre união do pai com Rose Miriam",
-      "desc": "Trechos do processo judicial mostram uma discussão entre os filhos do apresentador sobre o reconhecimento da união estável dos pais A briga pela herança de Gugu Liberato , que morreu em 2019, aparentemente está longe de chegar...",
-      "img": "https://images.metroimg.com/2022/08/09094552/Gugu-capa-1.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/filhos-de-gugu-divergem-sobre-uniao-do-pai-com-rose-miriam",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "Calculadora na mão: o que o Corinthians precisa para fugir do Z4 e ir à Sul-Americana",
-      "desc": "Veja o que o Corinthians precisa para fugir do Z4 e buscar vaga na Sul-Americana O Corinthians entra em campo nesta quarta-feira, diante do Remo , pela última rodada do Campeonato Brasileiro , com duas missões: garantir a...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/251212.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-permanencia-serie-a-vaga-sul-americana/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "PT prepara “festa do interior” para visita de Lula à Bahia",
-      "desc": "Presidente Lula participa de carreata em Feira de Santana (BA) na terça-feira (29/9), em última rodada pelo Nordeste antes do 1º turno Em sua última rodada de viagens antes do primeiro turno, o presidente Lula (PT) vai retornar...",
-      "img": "https://images.metroimg.com/2026/01/lula-bahia.jpg",
-      "url": "https://www.metropoles.com/brasil/pt-prepara-festa-do-interior-para-visita-de-lula-a-bahia",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "Termina nesta semana consulta pública para definir prioridades de abertura de dados em 2027 e 2028",
-      "desc": "Ao participar, os interessados poderão avaliar 21 temas e subtemas de bases de dados . Foto: Reprodução Termina nesta semana, na sexta-feira (4), a consulta pública promovida pelo IBGE para identificar as demandas da sociedade...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/consulta.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48807-termina-nesta-semana-consulta-publica-para-definir-prioridades-de-abertura-de-dados-em-2027-e-2028.html",
-      "source": "IBGE Oficial",
-      "date": "30/11/2026",
-      "categoria": "Finanças"
     },
     {
       "title": "João Gomes e Ary Mirelle curtem jantar romântico com Sthe Matos e Kevi Jonny",
@@ -105,6 +60,78 @@
       "categoria": "⭐ Famosos"
     },
     {
+      "title": "Cinco dos sete candidatos ao governo do Rio Grande do Sul já foram às urnas",
+      "desc": "Pesquisa da Quaest, divulgada no sábado (3/10), aponta que Leonardo Zucco (PL) tem 52% das intenções de voto e Juliana Brizola, 35% Os eleitores do Rio Grande do Sul foram às urnas para eleger o próximo governador do estado .",
+      "img": "https://images.metroimg.com/2026/07/rio-grande-do-sul.jpg",
+      "url": "https://www.metropoles.com/brasil/politica-brasil/cinco-dos-sete-candidatos-ao-governo-do-rio-grande-do-sul-ja-foram-as-urnas",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
+    },
+    {
+      "title": "Série B 2027: veja os 20 clubes confirmados para a próxima temporada",
+      "desc": "Confira os 20 clubes confirmados para a próxima temporada da Série B Com o fim do Campeonato Brasileiro 2026, a lista das equipes que jogarão a segunda divisão em 2027 está completa.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/@leopivafoto-4295.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-b/serie-b-2027-conhece-todos-os-participantes-apos-fim-do-brasileirao/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Raul Gil é internado e passa por procedimento cirúrgico em SP",
+      "desc": "Essa é a segunda internação de Raul este ano, em fevereiro ele deu entrada no hospital para a realização de alguns exames O apresentador Raul Gil, de 85 anos, passou por um procedimento cirurgico na próstata, na manhã de...",
+      "img": "https://images.metroimg.com/2018/11/23153705/Screenshot_12115.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/raul-gil-e-internado-e-passa-por-procedimento-cirurgico-em-sp",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Na Bahia, Lula diz a aliados estar preocupado com crise no STF",
+      "desc": "O presidente Lula participou de carreata em Salvador nesta terça-feira junto aos candidatos do PT ao Senado e ao Governo do estado Salvador (BA) – O presidente Lula (PT) participou de uma carreata nesta terça-feira (29) em...",
+      "img": "https://images.metroimg.com/2026/09/foto-lula-salvaor-scaled.jpg",
+      "url": "https://www.metropoles.com/brasil/na-bahia-lula-diz-a-aliados-estar-preocupado-com-crise-no-stf",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
+    },
+    {
+      "title": "Amortização de empréstimo imobiliário em código: Cálculo exato no sistema francês (Tabela Price)",
+      "desc": "O cálculo das prestações de um empréstimo imobiliário pelo sistema francês de amortização (conhecido...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqayjz16hnknzxfcebzy.png",
+      "url": "https://dev.to/miri-calc/amortizacao-de-emprestimo-imobiliario-em-codigo-calculo-exato-no-sistema-frances-tabela-price-3ibe",
+      "source": "Dev.to Brasil",
+      "date": "Nov 19",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "APOD: 2026, 3 de dezembro – O Ovo do Dragão",
+      "desc": "APOD Science APOD APOD: 2026 3 de dezembro – O… Arquivo APOD de hoje Índice de envios Pesquisar Calendário RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+      "source": "SpaceTech",
+      "date": "2026-12-03",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "Abel cita investimentos do Botafogo antes de rebaixamento e dispara sobre fair play financeiro",
+      "desc": "Abel cita investimentos do Botafogo antes de queda e cobra fair play financeiro Abel Ferreira hesitou em apontar o dedo para os rivais, mas fez uma breve análise sobre a situação do futebol brasileiro ao comentar a situação do...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/02122026_cg_palmeiras_2_22.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/abel-cita-investimentos-do-botafogo-antes-de-rebaixamento-e-dispara-sobre-fair-play-financeiro/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Nubank Parque alcança marca histórica; relembre momentos marcantes do estádio",
+      "desc": "Nubank Parque alcança marca histórica; relembre momentos marcantes do estádio O Nubank Parque alcançou, nesta quarta-feira, durante a partida entre Palmeiras e Coritiba, a marca de 5 milhões de torcedores em jogos do Campeonato...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Creditos_-Nubank-Parque_Staff-Images.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/nubank-parque-5-milhoes-torcedores-brasileirao/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
       "title": "Virginia elege vestido luxuoso para festa de Maria Alice. Saiba valor!",
       "desc": "Além de ser um vestido repleto de detalhes sutis, a peça escolhida por Virginia segue a tendência do momento, o Whitecore Virginia Fonseca e Zé Felipe comemoraram em grande estilo o aniversário de dois anos da filha primogênita...",
       "img": "https://images.metroimg.com/2023/05/31152902/Design-sem-nome-2023-05-31T152810.884.jpg",
@@ -114,28 +141,118 @@
       "categoria": "⭐ Famosos"
     },
     {
-      "title": "Juventude anuncia renovação com lateral esquerdo Diogo Barbosa",
-      "desc": "Juventude anuncia renovação com lateral esquerdo Diogo Barbosa O Juventude garantiu a permanência de Diogo Barbosa para a próxima temporada.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/juve-x-londrina.jpeg.avif",
-      "url": "https://www.gazetaesportiva.com/times/juventude/juventude-anuncia-renovacao-com-lateral-esquerdo-diogo-barbosa/",
+      "title": "Produção industrial varia -0,2% em outubro",
+      "desc": "Em outubro de 2026, a produção industrial nacional teve variação negativa de -0,2% frente a setembro, permanecendo com o comportamento predominantemente negativo desde maio de 2026, período em que acumulou perda de 4,5%.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/releases/PIM-PF-BR_Release1.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html",
+      "source": "IBGE Oficial",
+      "date": "03/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "PT prepara “festa do interior” para visita de Lula à Bahia",
+      "desc": "Presidente Lula participa de carreata em Feira de Santana (BA) na terça-feira (29/9), em última rodada pelo Nordeste antes do 1º turno Em sua última rodada de viagens antes do primeiro turno, o presidente Lula (PT) vai retornar...",
+      "img": "https://images.metroimg.com/2026/01/lula-bahia.jpg",
+      "url": "https://www.metropoles.com/brasil/pt-prepara-festa-do-interior-para-visita-de-lula-a-bahia",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
+    },
+    {
+      "title": "Filhos de Gugu divergem sobre união do pai com Rose Miriam",
+      "desc": "Trechos do processo judicial mostram uma discussão entre os filhos do apresentador sobre o reconhecimento da união estável dos pais A briga pela herança de Gugu Liberato , que morreu em 2019, aparentemente está longe de chegar ao...",
+      "img": "https://images.metroimg.com/2022/08/09094552/Gugu-capa-1.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/filhos-de-gugu-divergem-sobre-uniao-do-pai-com-rose-miriam",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Atuações do Santos: Cebolinha lidera goleada e Diógenes brilha contra o Botafogo",
+      "desc": "Atuações do Santos: Cebolinha e Diógenes brilham em \"decisão\" O Santos goleou o Botafogo por 4 a 0, nesta quarta-feira, na Vila Belmiro, e carimbou sua vaga na Copa Libertadores de 2027.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/HYlU0whXoAAwoKI.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/atuacoes-santos-botafogo-cebolinha-diogenes/",
       "source": "Gazeta Esportiva",
       "date": "Hoje",
       "categoria": "⚽ Esportes"
     },
     {
-      "title": "Mais de 240 produtores de dados estarão na abertura da conferência do IBGE em Natal no dia 8/12",
-      "desc": "Maior evento internacional do IBGE, Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), tem inscrições abertas para participação presencial até dia 06 de dezembro e podem ser feitas pela loja...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/capaconfest.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48819-mais-de-240-produtores-de-dados-estarao-na-abertura-da-conferencia-do-ibge-em-natal-no-dia-8-12.html",
+      "title": "Live tira dúvidas sobre Competição Internacional de Pôsteres Estatísticos, inscrições seguem até 31/12",
+      "desc": "Bianca Walsh e Marcos Balster explicaram como funciona a competição. - Foto: Marcos Filipe Sousa Estudantes e professores da Educação Básica e do Ensino Superior têm até 31 de dezembro de 2026 para se inscrever na etapa...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/posterescapa.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48866-live-tira-duvidas-sobre-competicao-internacional-de-posteres-estatisticos-inscricoes-seguem-ate-31-12.html",
       "source": "IBGE Oficial",
-      "date": "01/12/2026",
+      "date": "02/12/2026",
       "categoria": "Finanças"
     },
     {
-      "title": "Cinco dos sete candidatos ao governo do Rio Grande do Sul já foram às urnas",
-      "desc": "Pesquisa da Quaest, divulgada no sábado (3/10), aponta que Leonardo Zucco (PL) tem 52% das intenções de voto e Juliana Brizola, 35% Os eleitores do Rio Grande do Sul foram às urnas para eleger o próximo governador do estado .",
-      "img": "https://images.metroimg.com/2026/07/rio-grande-do-sul.jpg",
-      "url": "https://www.metropoles.com/brasil/politica-brasil/cinco-dos-sete-candidatos-ao-governo-do-rio-grande-do-sul-ja-foram-as-urnas",
+      "title": "Refinamento de Backlog: o guia prático para nunca mais passar de 30 minutos na Sprint Planning",
+      "desc": "Como um refinamento eficiente e ferramentas de estimativa sem atrito reduzem a duração da Sprint Planning para menos de 30 minutos.",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fikqgfn0806ms0tfewlhc.png",
+      "url": "https://dev.to/geekecia/refinamento-de-backlog-o-guia-pratico-para-nunca-mais-passar-de-30-minutos-na-sprint-planning-1093",
+      "source": "Dev.to Brasil",
+      "date": "Nov 16",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Squads Remotas e a Fadiga de Reuniões: como estimar backlogs sem passar horas em chamadas",
+      "desc": "Como otimizar reuniões de estimativa em times distribuídos eliminando atrito de ferramentas e focando em divergências reais.",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm9yjj4t03a5nxrts0vi2.png",
+      "url": "https://dev.to/geekecia/squads-remotas-e-a-fadiga-de-reunioes-como-estimar-backlogs-sem-passar-horas-em-chamadas-b6p",
+      "source": "Dev.to Brasil",
+      "date": "Nov 24",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Carlos Vinicius confirma despedida do Grêmio e Renato revela acerto do atacante com o Vasco",
+      "desc": "Carlos Vinicius confirma despedida do Grêmio e Renato revela acerto do atacante com o Vasco O atacante Carlos Vinicius anunciou a sua saída do Grêmio após a vitória por 1 a 0 sobre o Mirassol, resultado que garantiu a permanência...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55687350005_9b3ec2c54d_o.webp",
+      "url": "https://www.gazetaesportiva.com/times/vasco/carlos-vinicius-anuncia-saida-do-gremio-e-acerto-com-vasco/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Blog Curiosity, Sols 5077-5083: Investigando as Camadas",
+      "desc": "Escrito por Amelie Roberts, cientista pesquisadora da Universidade Johns Hopkins Data de planejamento da Terra: sexta-feira, 19 de novembro de 2026 Esta semana, o Curiosity dedicou grande parte de seu tempo científico dedicado à...",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+      "source": "SpaceTech",
+      "date": "2026-12-03",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "IBGE lança classificação do Grau de Urbanização (DEGURBA) para comparação internacional urbana e rural",
+      "desc": "Produto busca contribuir para uma compreensão mais abrangente das diferentes formas de ocupação do território. - Foto: Diogo Moreira/ Governo de São Paulo O Instituto Brasileiro de Geografia e Estatística (IBGE) lançou, nesta...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/degurba.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48839-degurba.html",
+      "source": "IBGE Oficial",
+      "date": "03/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "A primeira reivindicação de propriedade rural da América",
+      "desc": "A grade retangular que cobre partes da região das Grandes Planícies dos EUA é parcialmente resultado do Homestead Act de 1862.",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005.jpg",
+      "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+      "source": "SpaceTech",
+      "date": "2026-12-03",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "Indústria nacional tem variação negativa de -0,2% em outubro e acumula 0,1% em 2026",
+      "desc": "Setor de metalurgia teve maior impacto negativo na margem - Foto: Gilson Abreu/AEN A produção industrial teve variação negativa de 0,2% na comparação com setembro, permanecendo com o comportamento negativo desde maio deste ano.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_economicas/2026_12/PIM-PF-BR_GilsonAbreu-AEN.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48864-industria-nacional-tem-variacao-negativa-de-0-2-em-outubro-e-acumula-0-1-em-2026.html",
+      "source": "IBGE Oficial",
+      "date": "03/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
+      "desc": "A Nova Zelândia foi o primeiro local a iniciar a votação fora do Brasil: as urnas abriram às 16h de sábado (24/10) Brasileiros que vivem no exterior estão relatando filas para votar em algumas cidades.",
+      "img": "https://images.metroimg.com/2026/10/filavotacaoparis.jpg",
+      "url": "https://www.metropoles.com/brasil/eleicoes-2026-brasileiros-reclamam-de-filas-para-votar-no-exterior",
       "source": "Metrópoles Política",
       "date": "Hoje",
       "categoria": "🏛️ Política"
@@ -150,69 +267,6 @@
       "categoria": "⭐ Famosos"
     },
     {
-      "title": "Sem Memphis, Corinthians desembarca em Belém para duelo com o Remo",
-      "desc": "Sem Memphis, Corinthians desembarca em Belém para duelo com o Remo Na noite desta terça-feira, a delegação do Corinthians chegou a Belém para o duelo contra o Remo pela 38ª rodada do Brasileirão.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/imagem_2026-12-01_232914611.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/sem-memphis-corinthians-desembarca-em-belem-para-duelo-com-o-remo/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "Amortização de empréstimo imobiliário em código: Cálculo exato no sistema francês (Tabela Price)",
-      "desc": "O cálculo das prestações de um empréstimo imobiliário pelo sistema francês de amortização (conhecido...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqayjz16hnknzxfcebzy.png",
-      "url": "https://dev.to/miri-calc/amortizacao-de-emprestimo-imobiliario-em-codigo-calculo-exato-no-sistema-frances-tabela-price-3ibe",
-      "source": "Dev.to Brasil",
-      "date": "Nov 19",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "Na Bahia, Lula diz a aliados estar preocupado com crise no STF",
-      "desc": "O presidente Lula participou de carreata em Salvador nesta terça-feira junto aos candidatos do PT ao Senado e ao Governo do estado Salvador (BA) – O presidente Lula (PT) participou de uma carreata nesta terça-feira (29) em...",
-      "img": "https://images.metroimg.com/2026/09/foto-lula-salvaor-scaled.jpg",
-      "url": "https://www.metropoles.com/brasil/na-bahia-lula-diz-a-aliados-estar-preocupado-com-crise-no-stf",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "Fora contra o Athletico-PR, Lucas pode ter se despedido do São Paulo contra o Remo",
-      "desc": "Preservado da partida contra o Athletico-PR, Lucas Moura pode ter feito seu último jogo com a camisa do São Paulo na vitória por 3 a 1 sobre o Remo na última quarta-feira, no Morumbis, pela 37ª rodada do Campeonato Brasileiro.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55675996369_f6dabbf5ed_o-1.webp",
-      "url": "https://www.gazetaesportiva.com/times/sao-paulo/fora-contra-o-athletico-pr-lucas-pode-ter-se-despedido-do-sao-paulo-contra-o-remo/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-      "desc": "TURIM, Itália — A Tyvak International concluiu com sucesso o LIDE (LIve DEmonstração), uma missão de nanossatélites que demonstrou comunicações 5G bidirecionais entre terminais terrestres através de um satélite em órbita...",
-      "img": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?fit=1024%2C1024&ssl=1",
-      "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-      "source": "SpaceTech",
-      "date": "2026-12-02",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Squads Remotas e a Fadiga de Reuniões: como estimar backlogs sem passar horas em chamadas",
-      "desc": "Como otimizar reuniões de estimativa em times distribuídos eliminando atrito de ferramentas e focando em divergências reais.",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm9yjj4t03a5nxrts0vi2.png",
-      "url": "https://dev.to/geekecia/squads-remotas-e-a-fadiga-de-reunioes-como-estimar-backlogs-sem-passar-horas-em-chamadas-b6p",
-      "source": "Dev.to Brasil",
-      "date": "Nov 24",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "APOD: 2026, 2 de dezembro – O Curioso Caso de Abell 35",
-      "desc": "APOD Science APOD APOD: 2026 2 de dezembro – O… Arquivo APOD de hoje Índice de envios Pesquisar Calendário RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Abell35.jpg",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-      "source": "SpaceTech",
-      "date": "2026-12-02",
-      "categoria": "Ciência"
-    },
-    {
       "title": "CAGR vs. Média Simples em Código: Por Que a Média Aritmética Superestima o Retorno Real",
       "desc": "Um dos erros conceituais mais frequentes em relatórios financeiros e scripts de análise de...",
       "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe0k8jw0gxj108vab6idi.png",
@@ -222,58 +276,22 @@
       "categoria": "Tecnologia"
     },
     {
-      "title": "IBGE apresenta ao Ministério do Meio Ambiente iniciativas de informação ambiental e projeções climáticas",
-      "desc": "Em Brasília, a reunião realizada no dia 30 de novembro, na sede do Ministério do Meio Ambiente e Mudança do Clima (MMA), tratou das iniciativas desenvolvidas pelo IBGE relacionadas ao conhecimento dos biomas brasileiros e à...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/reuniao-ibge-mma-1.jpeg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48815-ibge-apresenta-ao-ministerio-do-meio-ambiente-iniciativas-de-informacao-ambiental-e-projecoes-climaticas.html",
-      "source": "IBGE Oficial",
-      "date": "01/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Cortar antes de comprimir: por que vídeos longos do celular ficam melhores assim",
-      "desc": "Transparência: eu faço parte da equipe do CompressVid, um compressor de vídeo online. Os exemplos...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F98e1zx1egdymn8wdg3u7.png",
-      "url": "https://dev.to/compressvid/cortar-antes-de-comprimir-por-que-videos-longos-do-celular-ficam-melhores-assim-b0a",
+      "title": "Story Points Não São Horas: por que converter pontos em tempo destrói a Sprint Planning",
+      "desc": "Por que transformar story points em horas gera estimativas falsas e como a estimativa relativa em tempo real acelera entregas da squad.",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flmj56yebweo71l7qw7gb.png",
+      "url": "https://dev.to/geekecia/story-points-nao-sao-horas-por-que-converter-pontos-em-tempo-destroi-a-sprint-planning-3ghm",
       "source": "Dev.to Brasil",
-      "date": "Nov 11",
+      "date": "Nov 10",
       "categoria": "Tecnologia"
     },
     {
-      "title": "NASA lança modelo de fundação para apoiar pesquisas médicas",
-      "desc": "Cientistas da NASA criaram o BridgeRNA, um modelo de aprendizado de máquina de código aberto treinado em dados biológicos, abrindo as portas para estudos que poderiam melhorar os resultados de saúde no espaço e na Terra.",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/iss-7.jpeg",
-      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "source": "SpaceTech",
-      "date": "2026-12-01",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Raul Gil é internado e passa por procedimento cirúrgico em SP",
-      "desc": "Essa é a segunda internação de Raul este ano, em fevereiro ele deu entrada no hospital para a realização de alguns exames O apresentador Raul Gil, de 85 anos, passou por um procedimento cirurgico na próstata, na manhã de...",
-      "img": "https://images.metroimg.com/2018/11/23153705/Screenshot_12115.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/raul-gil-e-internado-e-passa-por-procedimento-cirurgico-em-sp",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "Com inclusão de nova área, IPCA e INPC atualizam suas cestas",
-      "desc": "A nova estrutura incorpora mudanças observadas nos gastos das famílias. - Foto: Pexels O Instituto Brasileiro de Geografia e Estatística (IBGE) apresentou, nesta segunda-feira (30), as novas estruturas de ponderação do Sistema...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/cestas.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48806-com-inclusao-de-nova-area-ipca-e-inpc-atualizam-suas-cestas.html",
+      "title": "PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
+      "desc": "Comércio recuou 1,3% no terceiro trimestre e foi a atividade que mais pesou na queda dos Serviços - Foto: Wilfredor/Wikimedia Commons O Produto Interno Bruto (PIB) do país recuou 0,4% no terceiro trimestre de 2026, frente ao...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_economicas/2026_12/pibcapa2.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos.html",
       "source": "IBGE Oficial",
-      "date": "30/11/2026",
+      "date": "02/12/2026",
       "categoria": "Finanças"
-    },
-    {
-      "title": "Refinamento de Backlog: o guia prático para nunca mais passar de 30 minutos na Sprint Planning",
-      "desc": "Como um refinamento eficiente e ferramentas de estimativa sem atrito reduzem a duração da Sprint Planning para menos de 30 minutos.",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fikqgfn0806ms0tfewlhc.png",
-      "url": "https://dev.to/geekecia/refinamento-de-backlog-o-guia-pratico-para-nunca-mais-passar-de-30-minutos-na-sprint-planning-1093",
-      "source": "Dev.to Brasil",
-      "date": "Nov 16",
-      "categoria": "Tecnologia"
     },
     {
       "title": "Erika Hilton recebe ameaça de morte e atrasa ida às urnas por segurança",
@@ -285,31 +303,13 @@
       "categoria": "🏛️ Política"
     },
     {
-      "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
-      "desc": "A Nova Zelândia foi o primeiro local a iniciar a votação fora do Brasil: as urnas abriram às 16h de sábado (24/10) Brasileiros que vivem no exterior estão relatando filas para votar em algumas cidades.",
-      "img": "https://images.metroimg.com/2026/10/filavotacaoparis.jpg",
-      "url": "https://www.metropoles.com/brasil/eleicoes-2026-brasileiros-reclamam-de-filas-para-votar-no-exterior",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "Tirei meus arquivos da nuvem e escrevi um navegador de arquivos em um único binário",
-      "desc": "Sou o autor do projeto, então leiam como relato de construção, não como review independente. ...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3vka03su0bgxd3cl5jin.png",
-      "url": "https://dev.to/_c5679ef7c86ab2dfdde7d/tirei-meus-arquivos-da-nuvem-e-escrevi-um-navegador-de-arquivos-em-um-unico-binario-16bm",
+      "title": "Cortar antes de comprimir: por que vídeos longos do celular ficam melhores assim",
+      "desc": "Transparência: eu faço parte da equipe do CompressVid, um compressor de vídeo online. Os exemplos...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F98e1zx1egdymn8wdg3u7.png",
+      "url": "https://dev.to/compressvid/cortar-antes-de-comprimir-por-que-videos-longos-do-celular-ficam-melhores-assim-b0a",
       "source": "Dev.to Brasil",
-      "date": "Nov 20",
+      "date": "Nov 11",
       "categoria": "Tecnologia"
-    },
-    {
-      "title": "Marcado por polêmicas, reencontro entre Gabigol e Tite pode selar queda do Botafogo",
-      "desc": "Gabigol e Tite: reencontro pode selar rebaixamento do Botafogo A última rodada do Campeonato Brasileiro reserva mais um capítulo na conturbada relação entre Gabigol e Tite.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55680877778_f966979562_3k.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/gabigol-tite-polemicas-rebaixamento-botafogo/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
     }
   ]
 }

@@ -1,4 +1,3 @@
-IBGE leva capacitação sobre desastres a sete estados e mobiliza quase 300 participantes presencialmente
 Real Madrid vira sobre Celta de Vigo e dorme líder do Espanhol
 Flamengo agradece Palmeiras por recepção e diz que “rivalidade deve ficar restrita às quatro linhas”
 Refinamento de Backlog: o guia prático para nunca mais passar de 30 minutos na Sprint Planning
@@ -23,3 +22,4 @@ Torcida faz festa para o Palmeiras na Academia após conquista da Libertadores
 Amortização de empréstimo imobiliário em código: Cálculo exato no sistema francês (Tabela Price)
 Tirei meus arquivos da nuvem e escrevi um navegador de arquivos em um único binário
 Tons de outono e inverno no Japão
+Curiosity Blog, Sols 5084–5090: Um plano de ação de graças repleto de grande ciência
