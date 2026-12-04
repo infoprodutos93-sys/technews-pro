@@ -1,4 +1,3 @@
-Flamengo agradece Palmeiras por recepção e diz que “rivalidade deve ficar restrita às quatro linhas”
 Refinamento de Backlog: o guia prático para nunca mais passar de 30 minutos na Sprint Planning
 Abate de bovinos tem queda anual no terceiro trimestre, enquanto o de suínos e frangos avança
 Vasco perde para o Bragantino e vê vaga na Libertadores ficar distante no Brasileirão
@@ -23,3 +22,4 @@ Tirei meus arquivos da nuvem e escrevi um navegador de arquivos em um único bin
 Tons de outono e inverno no Japão
 Curiosity Blog, Sols 5084–5090: Um plano de ação de graças repleto de grande ciência
 Lori Glaze, chefe de voos espaciais tripulados da NASA, se aposentará
+Filhos de Gugu divergem sobre união do pai com Rose Miriam
