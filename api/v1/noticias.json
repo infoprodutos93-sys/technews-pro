@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-05T11:53:04-03:00",
+  "updated_at_brt": "2026-12-05T20:35:55-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,22 +42,49 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Cinco dos sete candidatos ao governo do Rio Grande do Sul já foram às urnas",
-      "desc": "Pesquisa da Quaest, divulgada no sábado (3/10), aponta que Leonardo Zucco (PL) tem 52% das intenções de voto e Juliana Brizola, 35% Os eleitores do Rio Grande do Sul foram às urnas para eleger o próximo governador do estado .",
-      "img": "https://images.metroimg.com/2026/07/rio-grande-do-sul.jpg",
-      "url": "https://www.metropoles.com/brasil/politica-brasil/cinco-dos-sete-candidatos-ao-governo-do-rio-grande-do-sul-ja-foram-as-urnas",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "É hora de dizer até breve ao Metrópoles e partir para um novo desafio",
-      "desc": "Amanhã (1º/6), estreia o LeoDias.com. A missão é gigantesca, mas nunca foi meu tipo fugir dos desafios da vida Começa aqui o último texto desta coluna, que por três anos levou a milhares de leitores revelações bombásticas, as...",
-      "img": "https://images.metroimg.com/2023/06/31214750/Design-sem-nome-2023-05-31T214746.841.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/e-hora-de-dizer-ate-breve-ao-metropoles-e-partir-para-um-novo-desafio",
+      "title": "Virginia elege vestido luxuoso para festa de Maria Alice. Saiba valor!",
+      "desc": "Além de ser um vestido repleto de detalhes sutis, a peça escolhida por Virginia segue a tendência do momento, o Whitecore Virginia Fonseca e Zé Felipe comemoraram em grande estilo o aniversário de dois anos da filha primogênita...",
+      "img": "https://images.metroimg.com/2023/05/31152902/Design-sem-nome-2023-05-31T152810.884.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/virginia-elege-vestido-luxuoso-para-festa-de-maria-alice-saiba-valor",
       "source": "Coluna Famosos",
       "date": "Hoje",
       "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Tottenham x Arsenal: onde assistir, horário e escalações pelo Inglês",
+      "desc": "Tottenham x Arsenal: onde assistir, horário e escalações pelo Inglês Neste domingo, o Tottenham recebe o Arsenal pela 14ª rodada do Campeonato Inglês, no Tottenham Hotspur Stadium, em Londres (Inglaterra), às 13h30 (de Brasília).",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261202__D9BD6BW__v1__MidRes__FblEngPrBrentfordArsenal.webp",
+      "url": "https://www.gazetaesportiva.com/times/arsenal/tottenham-x-arsenal-onde-assistir-horario-e-escalacoes-pelo-ingles/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Blue Origin lança o primeiro New Glenn GS2 no histórico estande B-2",
+      "desc": "A Blue Origin completou o primeiro incêndio de um segundo estágio de New Glenn (GS2) em… A postagem Blue Origin lança o primeiro New Glenn GS2 no histórico estande B-2 apareceu pela primeira vez em NASASpaceFlight.com.",
+      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-05-03-48-11-175.jpg",
+      "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+      "source": "SpaceTech",
+      "date": "2026-12-05",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "ESA redirecionará 260 milhões de euros de programas existentes para financiar novos projetos de exploração",
+      "desc": "A Agência Espacial Europeia (ESA) pedirá aos seus estados membros que aprovem o redirecionamento de 260 milhões de euros em financiamento existente para apoiar um novo conjunto de prioridades de exploração.",
+      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redirect-260M-Euros-From-Existing-Programmes-to-Fund-New-Exploration-Projects.webp",
+      "url": "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/",
+      "source": "SpaceTech",
+      "date": "2026-12-05",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "Na Bahia, Lula diz a aliados estar preocupado com crise no STF",
+      "desc": "O presidente Lula participou de carreata em Salvador nesta terça-feira junto aos candidatos do PT ao Senado e ao Governo do estado Salvador (BA) – O presidente Lula (PT) participou de uma carreata nesta terça-feira (29) em...",
+      "img": "https://images.metroimg.com/2026/09/foto-lula-salvaor-scaled.jpg",
+      "url": "https://www.metropoles.com/brasil/na-bahia-lula-diz-a-aliados-estar-preocupado-com-crise-no-stf",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
     },
     {
       "title": "IBGE estreia podcast \"Segundo o IBGE\" e lança série sobre pessoas com deficiência",
@@ -69,10 +96,19 @@
       "categoria": "Finanças"
     },
     {
-      "title": "Nyoni comenta renovação de contrato e trajetória no Liverpool",
-      "desc": "Nyoni comenta renovação de contrato e trajetória no Liverpool Trey Nyoni fala sobre seu novo contrato com o Liverpool e relembra sua trajetória no clube até aqui.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Nyoni.webp",
-      "url": "https://www.gazetaesportiva.com/times/liverpool/nyoni-comenta-renovacao-de-contrato-e-trajetoria-no-liverpool/",
+      "title": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8%",
+      "desc": "Na hipótese de não existirem benefícios de programas sociais, a taxa de extrema pobreza teria sido de 11% e de pobreza seria de 30,1% em 2025.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-rendimento_Pexels.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8.html",
+      "source": "IBGE Oficial",
+      "date": "04/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Abel descarta surpreender em final e vê Grêmio “leve” contra o Palmeiras: “Tirou um peso das costas”",
+      "desc": "Abel descarta surpreender em final e vê Grêmio \"leve\" contra o Palmeiras Abel Ferreira não espera surpreender Renato Gaúcho na final da Copa do Brasil deste domingo, contra o Grêmio .",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/05122026_cg_palmeiras_8970_6.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/abel-descarta-surpreender-em-final-e-ve-gremio-leve-contra-o-palmeiras-tirou-um-peso-das-costas/",
       "source": "Gazeta Esportiva",
       "date": "Hoje",
       "categoria": "⚽ Esportes"
@@ -87,67 +123,40 @@
       "categoria": "Ciência"
     },
     {
-      "title": "Elenco do Corinthians faz avaliações físicas de olho em 2027",
-      "desc": "Elenco do Corinthians faz avaliações físicas de olho em 2027 Os jogadores do Corinthians realizaram exames médicos e físicos no CT Dr. Joaquim Grava de olho na próxima temporada.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Elenc.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/elenco-do-corinthians-faz-avaliacoes-fisicas-de-olho-em-2027/",
+      "title": "NBB: Pinheiros vence clássico contra o Paulistano, Minas mantém invencibilidade e Franca supera Pato",
+      "desc": "O Pinheiros venceu o Paulistano por 81 a 72 no Clássico dos Jardins e assumiu a quarta colocação do NBB. O Minas superou o São José e manteve os 100% de aproveitamento, enquanto o Sesi Franca venceu o Pato Basquete fora de casa.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/BRU_5155-768x512-1.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/nbb-pinheiros-vence-classico-contra-o-paulistano-minas-mantem-invencibilidade-e-franca-supera-pato/",
       "source": "Gazeta Esportiva",
       "date": "Hoje",
       "categoria": "⚽ Esportes"
     },
     {
-      "title": "Academias Nacionais: NASA Goddard precisa de uma visão e confiança restaurada",
-      "desc": "Um novo relatório das Academias Nacionais de Ciências, Engenharia e Medicina apela ao Goddard Space Flight Center da NASA para se concentrar em restaurar a confiança após os últimos dois anos de […]",
-      "img": "https://spacepolicyonline.com/wp-content/uploads/2026/12/goddard-rpt-slide-300x151.jpg",
-      "url": "https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored/",
-      "source": "SpaceTech",
-      "date": "2026-12-05",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Raul Gil é internado e passa por procedimento cirúrgico em SP",
-      "desc": "Essa é a segunda internação de Raul este ano, em fevereiro ele deu entrada no hospital para a realização de alguns exames O apresentador Raul Gil, de 85 anos, passou por um procedimento cirurgico na próstata, na manhã de...",
-      "img": "https://images.metroimg.com/2018/11/23153705/Screenshot_12115.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/raul-gil-e-internado-e-passa-por-procedimento-cirurgico-em-sp",
+      "title": "João Gomes e Ary Mirelle curtem jantar romântico com Sthe Matos e Kevi Jonny",
+      "desc": "O casal está em Barra de São Miguel acompanhados de Kevi Jonny e Sthe Matos Antes da maratona de shows do período junino, João Gomes e Ary Mirelle decidiram curtir um tempinho de descanso em Barra de São Miguel, em Alagoas.",
+      "img": "https://images.metroimg.com/2023/05/31185334/Design-sem-nome-2023-05-31T185325.578.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/joao-gomes-e-ary-curtem-jantar-romantico-com-sthe-matos-e-kevi-jonny",
       "source": "Coluna Famosos",
       "date": "Hoje",
       "categoria": "⭐ Famosos"
     },
     {
-      "title": "Melhores momentos: DSC Arminia Bielefeld 0 x 0 SG Dynamo Dresden pela Segunda Divisão da Bundesliga",
-      "desc": "Melhores momentos: DSC Arminia Bielefeld 0 x 0 SG Dynamo Dresden pela Segunda Divisão da Bundesliga Melhores momentos: DSC Arminia Bielefeld 0 x 0 SG Dynamo Dresden pela Segunda Divisão da Bundesliga",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/DSC-Arm.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/bundesliga/melhores-momentos-dsc-arminia-bielefeld-0-x-0-sg-dynamo-dresden-pela-segunda-divisao-da-bundesliga/",
-      "source": "Gazeta Esportiva",
+      "title": "Erika Hilton recebe ameaça de morte e atrasa ida às urnas por segurança",
+      "desc": "Erika Hilton recebeu um e-mail na manhã deste domingo (4/10) com ofensas e ataques homofóbicos A deputada federal e candidata à reeleição Erika Hilton precisou atrasar a votação neste domingo (4/10) após receber uma ameaça de...",
+      "img": "https://images.metroimg.com/2026/07/sbt-lista-argumentos-para-derrubar-resposta-de-erika-hilton.jpg",
+      "url": "https://www.metropoles.com/brasil/politica-brasil/erika-hilton-recebe-ameaca-de-morte-e-atrasa-ida-as-urnas-por-seguranca",
+      "source": "Metrópoles Política",
       "date": "Hoje",
-      "categoria": "⚽ Esportes"
+      "categoria": "🏛️ Política"
     },
     {
-      "title": "Amortização de empréstimo imobiliário em código: Cálculo exato no sistema francês (Tabela Price)",
-      "desc": "O cálculo das prestações de um empréstimo imobiliário pelo sistema francês de amortização (conhecido...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqayjz16hnknzxfcebzy.png",
-      "url": "https://dev.to/miri-calc/amortizacao-de-emprestimo-imobiliario-em-codigo-calculo-exato-no-sistema-frances-tabela-price-3ibe",
-      "source": "Dev.to Brasil",
-      "date": "Nov 19",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "Confest/Confege 2026 terá Cuidadoteca Infantil gratuita para ampliar participação de responsáveis por crianças",
-      "desc": "Participar de uma conferência pode ser um desafio para quem tem crianças pequenas sob sua responsabilidade. A necessidade de conciliar horários escolares, disponibilidade de rede de apoio e compromissos profissionais...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/brinquedodeta.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48874-confest-confege-2026-tera-cuidadoteca-infantil-gratuita-para-ampliar-participacao-de-responsaveis-por-criancas.html",
-      "source": "IBGE Oficial",
-      "date": "03/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Blue Origin lança o primeiro New Glenn GS2 no histórico estande B-2",
-      "desc": "A Blue Origin completou o primeiro incêndio de um segundo estágio de New Glenn (GS2) em… A postagem Blue Origin lança o primeiro New Glenn GS2 no histórico estande B-2 apareceu pela primeira vez em NASASpaceFlight.com.",
-      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-05-03-48-11-175.jpg",
-      "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-      "source": "SpaceTech",
-      "date": "2026-12-05",
-      "categoria": "Ciência"
+      "title": "PT prepara “festa do interior” para visita de Lula à Bahia",
+      "desc": "Presidente Lula participa de carreata em Feira de Santana (BA) na terça-feira (29/9), em última rodada pelo Nordeste antes do 1º turno Em sua última rodada de viagens antes do primeiro turno, o presidente Lula (PT) vai retornar...",
+      "img": "https://images.metroimg.com/2026/01/lula-bahia.jpg",
+      "url": "https://www.metropoles.com/brasil/pt-prepara-festa-do-interior-para-visita-de-lula-a-bahia",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
     },
     {
       "title": "5 Jogos 3D Grátis no Navegador sem Download na Ant Games: Guia de Estratégia e Dicas",
@@ -159,10 +168,109 @@
       "categoria": "Tecnologia"
     },
     {
+      "title": "Athletic Bilbao x Real Madrid: veja onde assistir e prováveis escalações do jogo pelo Espanhol",
+      "desc": "Athletic Bilbao x Real Madrid: veja onde assistir e prováveis escalações do jogo pelo Espanhol Neste domingo, às 12h15 (de Brasília), o Real Madrid encara o Athletic Bilbao, pela 15ª rodada do Campeonato Espanhol, no estádio San...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261202__D9B99W7__v1__MidRes__FblEspLigaRealSociedadRealMadrid.webp",
+      "url": "https://www.gazetaesportiva.com/times/real-madrid/athletic-bilbao-x-real-madrid-onde-assistir-escalacoes-la-liga/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Raul Gil é internado e passa por procedimento cirúrgico em SP",
+      "desc": "Essa é a segunda internação de Raul este ano, em fevereiro ele deu entrada no hospital para a realização de alguns exames O apresentador Raul Gil, de 85 anos, passou por um procedimento cirurgico na próstata, na manhã de...",
+      "img": "https://images.metroimg.com/2018/11/23153705/Screenshot_12115.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/raul-gil-e-internado-e-passa-por-procedimento-cirurgico-em-sp",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "CAGR vs. Média Simples em Código: Por Que a Média Aritmética Superestima o Retorno Real",
+      "desc": "Um dos erros conceituais mais frequentes em relatórios financeiros e scripts de análise de...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe0k8jw0gxj108vab6idi.png",
+      "url": "https://dev.to/miri-calc/cagr-vs-media-simples-em-codigo-por-que-a-media-aritmetica-superestima-o-retorno-real-18m5",
+      "source": "Dev.to Brasil",
+      "date": "Nov 15",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Quase 4 em cada 10 trabalhadores com ensino superior exercem ocupações que não exigem essa formação",
+      "desc": "A sobreeducação ocorre quando uma pessoa possui ensino superior completo, mas trabalha em ocupações para as quais esse nível de escolaridade não costuma ser requerido - Foto: Pexels A expansão da escolaridade da população...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-educacao_Pexels.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48859-quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao.html",
+      "source": "IBGE Oficial",
+      "date": "04/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Taxa de jovens que não estudam nem trabalham é a menor desde 2012; desigualdade de gênero persiste",
+      "desc": "Uma em cada quatro mulheres jovens (25,0%) estava fora da escola e do mercado de trabalho, quase o dobro dos homens (13,5%) - Foto: Pexels O número de jovens brasileiros que não estudam e não estão ocupados atingiu, em 2025, o...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-jovens_Pexels.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48858-taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012-desigualdade-de-genero-persiste.html",
+      "source": "IBGE Oficial",
+      "date": "04/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Squads Remotas e a Fadiga de Reuniões: como estimar backlogs sem passar horas em chamadas",
+      "desc": "Como otimizar reuniões de estimativa em times distribuídos eliminando atrito de ferramentas e focando em divergências reais.",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm9yjj4t03a5nxrts0vi2.png",
+      "url": "https://dev.to/geekecia/squads-remotas-e-a-fadiga-de-reunioes-como-estimar-backlogs-sem-passar-horas-em-chamadas-b6p",
+      "source": "Dev.to Brasil",
+      "date": "Nov 24",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Quanto custa abrir e manter uma LLC nos EUA em 2027 morando no Brasil ou em Portugal (50 estados auditados)",
+      "desc": "Auditamos as páginas oficiais de todos os 50 estados americanos e de Washington D.C., além dos preços...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F66fl8osl8klddf3lyrja.png",
+      "url": "https://dev.to/llcformation/quanto-custa-abrir-e-manter-uma-llc-nos-eua-em-2027-morando-no-brasil-ou-em-portugal-50-estados-2718",
+      "source": "Dev.to Brasil",
+      "date": "Dec 4",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Filhos de Gugu divergem sobre união do pai com Rose Miriam",
+      "desc": "Trechos do processo judicial mostram uma discussão entre os filhos do apresentador sobre o reconhecimento da união estável dos pais A briga pela herança de Gugu Liberato , que morreu em 2019, aparentemente está longe de chegar ao...",
+      "img": "https://images.metroimg.com/2022/08/09094552/Gugu-capa-1.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/filhos-de-gugu-divergem-sobre-uniao-do-pai-com-rose-miriam",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
       "desc": "A Nova Zelândia foi o primeiro local a iniciar a votação fora do Brasil: as urnas abriram às 16h de sábado (24/10) Brasileiros que vivem no exterior estão relatando filas para votar em algumas cidades.",
       "img": "https://images.metroimg.com/2026/10/filavotacaoparis.jpg",
       "url": "https://www.metropoles.com/brasil/eleicoes-2026-brasileiros-reclamam-de-filas-para-votar-no-exterior",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
+    },
+    {
+      "title": "É hora de dizer até breve ao Metrópoles e partir para um novo desafio",
+      "desc": "Amanhã (1º/6), estreia o LeoDias.com. A missão é gigantesca, mas nunca foi meu tipo fugir dos desafios da vida Começa aqui o último texto desta coluna, que por três anos levou a milhares de leitores revelações bombásticas, as...",
+      "img": "https://images.metroimg.com/2023/06/31214750/Design-sem-nome-2023-05-31T214746.841.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/e-hora-de-dizer-ate-breve-ao-metropoles-e-partir-para-um-novo-desafio",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Amortização de empréstimo imobiliário em código: Cálculo exato no sistema francês (Tabela Price)",
+      "desc": "O cálculo das prestações de um empréstimo imobiliário pelo sistema francês de amortização (conhecido...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqayjz16hnknzxfcebzy.png",
+      "url": "https://dev.to/miri-calc/amortizacao-de-emprestimo-imobiliario-em-codigo-calculo-exato-no-sistema-frances-tabela-price-3ibe",
+      "source": "Dev.to Brasil",
+      "date": "Nov 19",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Cinco dos sete candidatos ao governo do Rio Grande do Sul já foram às urnas",
+      "desc": "Pesquisa da Quaest, divulgada no sábado (3/10), aponta que Leonardo Zucco (PL) tem 52% das intenções de voto e Juliana Brizola, 35% Os eleitores do Rio Grande do Sul foram às urnas para eleger o próximo governador do estado .",
+      "img": "https://images.metroimg.com/2026/07/rio-grande-do-sul.jpg",
+      "url": "https://www.metropoles.com/brasil/politica-brasil/cinco-dos-sete-candidatos-ao-governo-do-rio-grande-do-sul-ja-foram-as-urnas",
       "source": "Metrópoles Política",
       "date": "Hoje",
       "categoria": "🏛️ Política"
@@ -177,139 +285,31 @@
       "categoria": "Tecnologia"
     },
     {
-      "title": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8%",
-      "desc": "Na hipótese de não existirem benefícios de programas sociais, a taxa de extrema pobreza teria sido de 11% e de pobreza seria de 30,1% em 2025.",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-rendimento_Pexels.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8.html",
-      "source": "IBGE Oficial",
-      "date": "04/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Filhos de Gugu divergem sobre união do pai com Rose Miriam",
-      "desc": "Trechos do processo judicial mostram uma discussão entre os filhos do apresentador sobre o reconhecimento da união estável dos pais A briga pela herança de Gugu Liberato , que morreu em 2019, aparentemente está longe de chegar ao...",
-      "img": "https://images.metroimg.com/2022/08/09094552/Gugu-capa-1.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/filhos-de-gugu-divergem-sobre-uniao-do-pai-com-rose-miriam",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "João Gomes e Ary Mirelle curtem jantar romântico com Sthe Matos e Kevi Jonny",
-      "desc": "O casal está em Barra de São Miguel acompanhados de Kevi Jonny e Sthe Matos Antes da maratona de shows do período junino, João Gomes e Ary Mirelle decidiram curtir um tempinho de descanso em Barra de São Miguel, em Alagoas.",
-      "img": "https://images.metroimg.com/2023/05/31185334/Design-sem-nome-2023-05-31T185325.578.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/joao-gomes-e-ary-curtem-jantar-romantico-com-sthe-matos-e-kevi-jonny",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "PT prepara “festa do interior” para visita de Lula à Bahia",
-      "desc": "Presidente Lula participa de carreata em Feira de Santana (BA) na terça-feira (29/9), em última rodada pelo Nordeste antes do 1º turno Em sua última rodada de viagens antes do primeiro turno, o presidente Lula (PT) vai retornar...",
-      "img": "https://images.metroimg.com/2026/01/lula-bahia.jpg",
-      "url": "https://www.metropoles.com/brasil/pt-prepara-festa-do-interior-para-visita-de-lula-a-bahia",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "Na Bahia, Lula diz a aliados estar preocupado com crise no STF",
-      "desc": "O presidente Lula participou de carreata em Salvador nesta terça-feira junto aos candidatos do PT ao Senado e ao Governo do estado Salvador (BA) – O presidente Lula (PT) participou de uma carreata nesta terça-feira (29) em...",
-      "img": "https://images.metroimg.com/2026/09/foto-lula-salvaor-scaled.jpg",
-      "url": "https://www.metropoles.com/brasil/na-bahia-lula-diz-a-aliados-estar-preocupado-com-crise-no-stf",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "Melhores momentos: Al Ahli 2 x 1 Al Faisaly pela Liga Saudita",
-      "desc": "Melhores momentos: Al Ahli 2 x 1 Al Faisaly pela Liga Saudita Melhores momentos: Al Ahli 2 x 1 Al Faisaly pela Liga Saudita",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Al-Ah.webp",
-      "url": "https://www.gazetaesportiva.com/liga-saudita/melhores-momentos-al-ahli-2-x-1-al-faisaly-pela-liga-saudita/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "Taxa de jovens que não estudam nem trabalham é a menor desde 2012; desigualdade de gênero persiste",
-      "desc": "Uma em cada quatro mulheres jovens (25,0%) estava fora da escola e do mercado de trabalho, quase o dobro dos homens (13,5%) - Foto: Pexels O número de jovens brasileiros que não estudam e não estão ocupados atingiu, em 2025, o...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-jovens_Pexels.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48858-taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012-desigualdade-de-genero-persiste.html",
-      "source": "IBGE Oficial",
-      "date": "04/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Erika Hilton recebe ameaça de morte e atrasa ida às urnas por segurança",
-      "desc": "Erika Hilton recebeu um e-mail na manhã deste domingo (4/10) com ofensas e ataques homofóbicos A deputada federal e candidata à reeleição Erika Hilton precisou atrasar a votação neste domingo (4/10) após receber uma ameaça de...",
-      "img": "https://images.metroimg.com/2026/07/sbt-lista-argumentos-para-derrubar-resposta-de-erika-hilton.jpg",
-      "url": "https://www.metropoles.com/brasil/politica-brasil/erika-hilton-recebe-ameaca-de-morte-e-atrasa-ida-as-urnas-por-seguranca",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "ESA redirecionará 260 milhões de euros de programas existentes para financiar novos projetos de exploração",
-      "desc": "A Agência Espacial Europeia (ESA) pedirá aos seus estados membros que aprovem o redirecionamento de 260 milhões de euros em financiamento existente para apoiar um novo conjunto de prioridades de exploração.",
-      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redirect-260M-Euros-From-Existing-Programmes-to-Fund-New-Exploration-Projects.webp",
-      "url": "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/",
+      "title": "Cobertura ao vivo: SpaceX lançará satélites de coleta de inteligência para o NRO",
+      "desc": "Esta será a quinta missão de 2026 de apoio à constelação de órbita terrestre baixa do NRO. A decolagem da plataforma 4E na Base da Força Espacial de Vandenberg está agendada para 13h. PST (16h EST / 2100 UTC).",
+      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
+      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
       "source": "SpaceTech",
       "date": "2026-12-05",
       "categoria": "Ciência"
     },
     {
-      "title": "Squads Remotas e a Fadiga de Reuniões: como estimar backlogs sem passar horas em chamadas",
-      "desc": "Como otimizar reuniões de estimativa em times distribuídos eliminando atrito de ferramentas e focando em divergências reais.",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm9yjj4t03a5nxrts0vi2.png",
-      "url": "https://dev.to/geekecia/squads-remotas-e-a-fadiga-de-reunioes-como-estimar-backlogs-sem-passar-horas-em-chamadas-b6p",
-      "source": "Dev.to Brasil",
-      "date": "Nov 24",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "CAGR vs. Média Simples em Código: Por Que a Média Aritmética Superestima o Retorno Real",
-      "desc": "Um dos erros conceituais mais frequentes em relatórios financeiros e scripts de análise de...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe0k8jw0gxj108vab6idi.png",
-      "url": "https://dev.to/miri-calc/cagr-vs-media-simples-em-codigo-por-que-a-media-aritmetica-superestima-o-retorno-real-18m5",
-      "source": "Dev.to Brasil",
-      "date": "Nov 15",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "Quanto custa abrir e manter uma LLC nos EUA em 2027 morando no Brasil ou em Portugal (50 estados auditados)",
-      "desc": "Auditamos as páginas oficiais de todos os 50 estados americanos e de Washington D.C., além dos preços...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F66fl8osl8klddf3lyrja.png",
-      "url": "https://dev.to/llcformation/quanto-custa-abrir-e-manter-uma-llc-nos-eua-em-2027-morando-no-brasil-ou-em-portugal-50-estados-2718",
-      "source": "Dev.to Brasil",
-      "date": "Dec 4",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "Corinthians encerra temporada com vitória no Pará; veja bastidores",
-      "desc": "Corinthians encerra temporada com vitória no Pará; veja bastidores Confira o melhor dos bastidores da vitória do Corinthians por 3 a 0 sobre o Remo, no Mangueirão, pela última rodada do Brasileirão.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/encer.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-encerra-temporada-com-vitoria-no-para-veja-bastidores/",
+      "title": "Lazio x Atalanta: onde assistir e prováveis escalações do jogo pelo Italiano",
+      "desc": "Lazio e Atalanta se enfrentam neste domingo, às 11h (de Brasília), pela 14ª rodada do Campeonato Italiano. Líder invicta da Serie A, a equipe da capital busca manter a excelente campanha e ampliar sua vantagem na ponta da tabela.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261128__D8WV7X9__v1__HighRes__FblItaSerieaTorinoLazio.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/serie-a/lazio-x-atalanta-onde-assistir-campeonato-italiano-14-rodada/",
       "source": "Gazeta Esportiva",
       "date": "Hoje",
       "categoria": "⚽ Esportes"
     },
     {
-      "title": "Quase 4 em cada 10 trabalhadores com ensino superior exercem ocupações que não exigem essa formação",
-      "desc": "A sobreeducação ocorre quando uma pessoa possui ensino superior completo, mas trabalha em ocupações para as quais esse nível de escolaridade não costuma ser requerido - Foto: Pexels A expansão da escolaridade da população...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-educacao_Pexels.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48859-quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao.html",
+      "title": "Confest/Confege 2026 terá Cuidadoteca Infantil gratuita para ampliar participação de responsáveis por crianças",
+      "desc": "Participar de uma conferência pode ser um desafio para quem tem crianças pequenas sob sua responsabilidade. A necessidade de conciliar horários escolares, disponibilidade de rede de apoio e compromissos profissionais...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/brinquedodeta.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48874-confest-confege-2026-tera-cuidadoteca-infantil-gratuita-para-ampliar-participacao-de-responsaveis-por-criancas.html",
       "source": "IBGE Oficial",
-      "date": "04/12/2026",
+      "date": "03/12/2026",
       "categoria": "Finanças"
-    },
-    {
-      "title": "Virginia elege vestido luxuoso para festa de Maria Alice. Saiba valor!",
-      "desc": "Além de ser um vestido repleto de detalhes sutis, a peça escolhida por Virginia segue a tendência do momento, o Whitecore Virginia Fonseca e Zé Felipe comemoraram em grande estilo o aniversário de dois anos da filha primogênita...",
-      "img": "https://images.metroimg.com/2023/05/31152902/Design-sem-nome-2023-05-31T152810.884.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/virginia-elege-vestido-luxuoso-para-festa-de-maria-alice-saiba-valor",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
     }
   ]
 }
