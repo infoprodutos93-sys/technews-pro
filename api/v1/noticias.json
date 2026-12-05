@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-04T17:02:54-03:00",
+  "updated_at_brt": "2026-12-05T02:05:01-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,67 +42,31 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Filhos de Gugu divergem sobre união do pai com Rose Miriam",
-      "desc": "Trechos do processo judicial mostram uma discussão entre os filhos do apresentador sobre o reconhecimento da união estável dos pais A briga pela herança de Gugu Liberato , que morreu em 2019, aparentemente está longe de chegar...",
-      "img": "https://images.metroimg.com/2022/08/09094552/Gugu-capa-1.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/filhos-de-gugu-divergem-sobre-uniao-do-pai-com-rose-miriam",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "IBGE estreia podcast \"Segundo o IBGE\" e lança série sobre pessoas com deficiência",
-      "desc": "Podcast tem como proposta aproximar a sociedade das informações produzidas pelo Instituto. - Arte: Licia Rubinstein O IBGE estreia nesta quinta-feira (3), Dia Internacional da Pessoa com Deficiência, o \"Segundo o IBGE\", podcast...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Podcast-agencia.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48891-ibge-estreia-podcast-segundo-o-ibge-e-lanca-serie-sobre-pessoas-com-deficiencia.html",
-      "source": "IBGE Oficial",
-      "date": "03/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Taxa de jovens que não estudam nem trabalham é a menor desde 2012; desigualdade de gênero persiste",
-      "desc": "Uma em cada quatro mulheres jovens (25,0%) estava fora da escola e do mercado de trabalho, quase o dobro dos homens (13,5%) - Foto: Pexels O número de jovens brasileiros que não estudam e não estão ocupados atingiu, em 2025, o...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-jovens_Pexels.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48858-taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012-desigualdade-de-genero-persiste.html",
-      "source": "IBGE Oficial",
-      "date": "04/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
-      "desc": "A Nova Zelândia foi o primeiro local a iniciar a votação fora do Brasil: as urnas abriram às 16h de sábado (24/10) Brasileiros que vivem no exterior estão relatando filas para votar em algumas cidades.",
-      "img": "https://images.metroimg.com/2026/10/filavotacaoparis.jpg",
-      "url": "https://www.metropoles.com/brasil/eleicoes-2026-brasileiros-reclamam-de-filas-para-votar-no-exterior",
+      "title": "PT prepara “festa do interior” para visita de Lula à Bahia",
+      "desc": "Presidente Lula participa de carreata em Feira de Santana (BA) na terça-feira (29/9), em última rodada pelo Nordeste antes do 1º turno Em sua última rodada de viagens antes do primeiro turno, o presidente Lula (PT) vai retornar...",
+      "img": "https://images.metroimg.com/2026/01/lula-bahia.jpg",
+      "url": "https://www.metropoles.com/brasil/pt-prepara-festa-do-interior-para-visita-de-lula-a-bahia",
       "source": "Metrópoles Política",
       "date": "Hoje",
       "categoria": "🏛️ Política"
     },
     {
-      "title": "Voluntários da NASA rastrearam Artemis II e poderiam ajudar missões futuras",
-      "desc": "Enquanto a NASA se prepara para futuras missões Artemis e para uma presença humana sustentada na Lua, a agência está a avaliar novas formas de expandir as capacidades que mantêm as naves espaciais ligadas à Terra.",
-      "img": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg",
-      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-      "source": "SpaceTech",
-      "date": "2026-12-04",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Hugo Souza comenta pedido de rescisão de Yuri Alberto com o Corinthians: “não tiro a razão”",
-      "desc": "Hugo Souza comenta pedido de rescisão de Yuri Alberto com o Corinthians: \"não tiro a razão\" *Por Murilo Gomes Nesta sexta-feira, o goleiro do Corinthians , Hugo Souza, comentou o pedido de rescisão de Yuri Alberto e negou...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/251483.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/hugo-souza-defende-yuri-alberto-e-descarta-rescisao-corinthians/",
+      "title": "Palmeiras perde para o Atlético-MG nos pênaltis e fica com o vice da Copa do Brasil sub-20",
+      "desc": "Palmeiras cede empate, perde para o Atlético-MG nos pênaltis e fica com o vice da Copa do Brasil sub-20 Na noite desta sexta-feira, na Arena Barueri, em Barueri (SP), o Palmeiras empatou com o Atlético-MG por 2 a 2 no tempo...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/59961eff-14b6-4b6e-b759-208b7653677c.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-perde-para-o-atletico-mg-nos-penaltis-e-fica-com-o-vice-da-copa-do-brasil-sub-20/",
       "source": "Gazeta Esportiva",
       "date": "Hoje",
       "categoria": "⚽ Esportes"
     },
     {
-      "title": "Confest/Confege 2026 terá Cuidadoteca Infantil gratuita para ampliar participação de responsáveis por crianças",
-      "desc": "Participar de uma conferência pode ser um desafio para quem tem crianças pequenas sob sua responsabilidade. A necessidade de conciliar horários escolares, disponibilidade de rede de apoio e compromissos profissionais...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/brinquedodeta.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48874-confest-confege-2026-tera-cuidadoteca-infantil-gratuita-para-ampliar-participacao-de-responsaveis-por-criancas.html",
-      "source": "IBGE Oficial",
-      "date": "03/12/2026",
-      "categoria": "Finanças"
+      "title": "Blue Origin lança o primeiro New Glenn GS2 no histórico estande B-2",
+      "desc": "A Blue Origin completou o primeiro incêndio de um segundo estágio de New Glenn (GS2) em… A postagem Blue Origin lança o primeiro New Glenn GS2 no histórico estande B-2 apareceu pela primeira vez em NASASpaceFlight.com.",
+      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-05-03-48-11-175.jpg",
+      "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+      "source": "SpaceTech",
+      "date": "2026-12-05",
+      "categoria": "Ciência"
     },
     {
       "title": "Cinco dos sete candidatos ao governo do Rio Grande do Sul já foram às urnas",
@@ -114,127 +78,19 @@
       "categoria": "🏛️ Política"
     },
     {
-      "title": "Story Points Não São Horas: por que converter pontos em tempo destrói a Sprint Planning",
-      "desc": "Por que transformar story points em horas gera estimativas falsas e como a estimativa relativa em tempo real acelera entregas da squad.",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flmj56yebweo71l7qw7gb.png",
-      "url": "https://dev.to/geekecia/story-points-nao-sao-horas-por-que-converter-pontos-em-tempo-destroi-a-sprint-planning-3ghm",
-      "source": "Dev.to Brasil",
-      "date": "Nov 10",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "Erika Hilton recebe ameaça de morte e atrasa ida às urnas por segurança",
-      "desc": "Erika Hilton recebeu um e-mail na manhã deste domingo (4/10) com ofensas e ataques homofóbicos A deputada federal e candidata à reeleição Erika Hilton precisou atrasar a votação neste domingo (4/10) após receber uma ameaça de...",
-      "img": "https://images.metroimg.com/2026/07/sbt-lista-argumentos-para-derrubar-resposta-de-erika-hilton.jpg",
-      "url": "https://www.metropoles.com/brasil/politica-brasil/erika-hilton-recebe-ameaca-de-morte-e-atrasa-ida-as-urnas-por-seguranca",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "PT prepara “festa do interior” para visita de Lula à Bahia",
-      "desc": "Presidente Lula participa de carreata em Feira de Santana (BA) na terça-feira (29/9), em última rodada pelo Nordeste antes do 1º turno Em sua última rodada de viagens antes do primeiro turno, o presidente Lula (PT) vai retornar...",
-      "img": "https://images.metroimg.com/2026/01/lula-bahia.jpg",
-      "url": "https://www.metropoles.com/brasil/pt-prepara-festa-do-interior-para-visita-de-lula-a-bahia",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "Espanha concede contrato de imagens militares de satélite à Hisdesat no valor de 2,48 milhões de euros",
-      "desc": "O Ministério da Defesa de Espanha adjudicou um contrato de 2,48 milhões de euros à Hisdesat, um operador espanhol de satélites no qual o ministério detém indirectamente uma participação de 29,9% através da empresa estatal de...",
-      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Spain-Awards-Hisdesat-E2.48-Million-Military-Satellite-Imagery-Contract.webp",
-      "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
-      "source": "SpaceTech",
-      "date": "2026-12-04",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Xabi Alonso elogia Estêvão e respalda Palmer e Rogers no Chelsea",
-      "desc": "Xabi Alonso elogia Estêvão e respalda Palmer e Rogers no Chelsea Xabi Alonso exaltou o poder de Estêvão para furar retrancas e reafirmou sua total confiança em Cole Palmer e Morgan Rogers.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/shzgbkqf-1920Xabi-Alonso.webp",
-      "url": "https://www.gazetaesportiva.com/times/chelsea/xabi-alonso-elogia-estevao-e-respalda-palmer-e-rogers-no-chelsea/",
+      "title": "Caxias do Sul vence Basquete Cearense e entra na zona de playoffs do NBB",
+      "desc": "Caxias do Sul vence Basquete Cearense e entra na zona de playoffs do NBB O Caxias do Sul venceu o Basquete Cearense por 84 a 66 nesta sexta-feira, pelo NBB.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/WhatsApp-Image-2026-12-04-at-21.44.45.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/caxias-do-sul-vence-basquete-cearense-e-entra-na-zona-de-playoffs-do-nbb/",
       "source": "Gazeta Esportiva",
       "date": "Hoje",
       "categoria": "⚽ Esportes"
     },
     {
-      "title": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8%",
-      "desc": "Na hipótese de não existirem benefícios de programas sociais, a taxa de extrema pobreza teria sido de 11% e de pobreza seria de 30,1% em 2025.",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-rendimento_Pexels.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8.html",
-      "source": "IBGE Oficial",
-      "date": "04/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Squads Remotas e a Fadiga de Reuniões: como estimar backlogs sem passar horas em chamadas",
-      "desc": "Como otimizar reuniões de estimativa em times distribuídos eliminando atrito de ferramentas e focando em divergências reais.",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm9yjj4t03a5nxrts0vi2.png",
-      "url": "https://dev.to/geekecia/squads-remotas-e-a-fadiga-de-reunioes-como-estimar-backlogs-sem-passar-horas-em-chamadas-b6p",
-      "source": "Dev.to Brasil",
-      "date": "Nov 24",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "Artemis III Crew Inspects Orion",
-      "desc": "Nesta foto de 17 de novembro de 2026, os astronautas da NASA Randy Bresnick (à esquerda) e Frank Rubio (no meio à esquerda), o astronauta da ESA (Agência Espacial Europeia) Luca Parmitano (no meio à direita) e o astronauta da...",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "source": "SpaceTech",
-      "date": "2026-12-04",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Santos fatura quase R$ 60 milhões em premiações e registra melhor marca em seis anos",
-      "desc": "Santos fatura quase R$ 60 milhões em premiações em 2026 A recuperação do Santos na reta final do Campeonato Brasileiro também trouxe resultados importantes fora de campo.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55687326513_73cbc9fcaf_o-2.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/santos-premiacoes-2026-arrecadacao-milionaria/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "NASA e Itália fornecerão atualizações sobre planos de base lunar",
-      "desc": "A NASA participará do Dia Espacial Italiano, organizado pela Embaixada da Itália em Washington na terça-feira, 8 de dezembro, para compartilhar o progresso em direção a uma presença sustentada na superfície lunar com parceiros...",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
-      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-      "source": "SpaceTech",
-      "date": "2026-12-04",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Virginia elege vestido luxuoso para festa de Maria Alice. Saiba valor!",
-      "desc": "Além de ser um vestido repleto de detalhes sutis, a peça escolhida por Virginia segue a tendência do momento, o Whitecore Virginia Fonseca e Zé Felipe comemoraram em grande estilo o aniversário de dois anos da filha primogênita...",
-      "img": "https://images.metroimg.com/2023/05/31152902/Design-sem-nome-2023-05-31T152810.884.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/virginia-elege-vestido-luxuoso-para-festa-de-maria-alice-saiba-valor",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "Quase 4 em cada 10 trabalhadores com ensino superior exercem ocupações que não exigem essa formação",
-      "desc": "A sobreeducação ocorre quando uma pessoa possui ensino superior completo, mas trabalha em ocupações para as quais esse nível de escolaridade não costuma ser requerido - Foto: Pexels A expansão da escolaridade da população...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-educacao_Pexels.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48859-quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao.html",
-      "source": "IBGE Oficial",
-      "date": "04/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Amortização de empréstimo imobiliário em código: Cálculo exato no sistema francês (Tabela Price)",
-      "desc": "O cálculo das prestações de um empréstimo imobiliário pelo sistema francês de amortização (conhecido...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqayjz16hnknzxfcebzy.png",
-      "url": "https://dev.to/miri-calc/amortizacao-de-emprestimo-imobiliario-em-codigo-calculo-exato-no-sistema-frances-tabela-price-3ibe",
-      "source": "Dev.to Brasil",
-      "date": "Nov 19",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "Técnico do Arsenal, Arteta elogia De Zerbi antes do clássico contra o Tottenham",
-      "desc": "Técnico do Arsenal, Arteta elogia De Zerbi antes do clássico contra o Tottenham O técnico do Arsenal, Mikel Arteta, elogia o comandante do Tottenham, Roberto De Zerbi, antes do duelo pela Premier League, destacando a identidade...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/11/vate0pls-1920Arteta.webp",
-      "url": "https://www.gazetaesportiva.com/times/arsenal/tecnico-do-arsenal-arteta-elogia-de-zerbi-antes-do-classico-contra-o-tottenham/",
+      "title": "Osasco vence o Minas em casa e encosta no G4 da Superliga Feminina",
+      "desc": "Na noite desta sexta-feira, o Osasco São Cristóvão Saúde derrotou o Gerdau Minas por 3 sets a 1, com parciais de 25/17, 25/11, 18/25 e 25/17, no Ginásio Municipal Professor José Liberatti, em Osasco (SP), em partida válida pela...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/IMG_4503.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/superliga-feminina-de-volei/osasco-vence-o-minas-em-casa-e-encosta-no-g4-da-superliga-feminina/",
       "source": "Gazeta Esportiva",
       "date": "Hoje",
       "categoria": "⚽ Esportes"
@@ -249,13 +105,40 @@
       "categoria": "⭐ Famosos"
     },
     {
-      "title": "Cortar antes de comprimir: por que vídeos longos do celular ficam melhores assim",
-      "desc": "Transparência: eu faço parte da equipe do CompressVid, um compressor de vídeo online. Os exemplos...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F98e1zx1egdymn8wdg3u7.png",
-      "url": "https://dev.to/compressvid/cortar-antes-de-comprimir-por-que-videos-longos-do-celular-ficam-melhores-assim-b0a",
-      "source": "Dev.to Brasil",
-      "date": "Nov 11",
-      "categoria": "Tecnologia"
+      "title": "É hora de dizer até breve ao Metrópoles e partir para um novo desafio",
+      "desc": "Amanhã (1º/6), estreia o LeoDias.com. A missão é gigantesca, mas nunca foi meu tipo fugir dos desafios da vida Começa aqui o último texto desta coluna, que por três anos levou a milhares de leitores revelações bombásticas, as...",
+      "img": "https://images.metroimg.com/2023/06/31214750/Design-sem-nome-2023-05-31T214746.841.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/e-hora-de-dizer-ate-breve-ao-metropoles-e-partir-para-um-novo-desafio",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Academias Nacionais: NASA Goddard precisa de uma visão e confiança restaurada",
+      "desc": "Um novo relatório das Academias Nacionais de Ciências, Engenharia e Medicina apela ao Goddard Space Flight Center da NASA para se concentrar em restaurar a confiança após os últimos dois anos de […]",
+      "img": "https://spacepolicyonline.com/wp-content/uploads/2026/12/goddard-rpt-slide-300x151.jpg",
+      "url": "https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored/",
+      "source": "SpaceTech",
+      "date": "2026-12-05",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "Sols 5091-5096: A pequena câmera que poderia",
+      "desc": "Escrito por Michelle Minitti, investigadora principal adjunta do MAHLI Data de planejamento da Terra: sexta-feira, 4 de dezembro de 2026 Quando o Curiosity desceu na cratera Gale, há mais de 14 anos, uma pequena câmera na parte...",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg",
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "source": "SpaceTech",
+      "date": "2026-12-05",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "Taxa de jovens que não estudam nem trabalham é a menor desde 2012; desigualdade de gênero persiste",
+      "desc": "Uma em cada quatro mulheres jovens (25,0%) estava fora da escola e do mercado de trabalho, quase o dobro dos homens (13,5%) - Foto: Pexels O número de jovens brasileiros que não estudam e não estão ocupados atingiu, em 2025, o...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-jovens_Pexels.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48858-taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012-desigualdade-de-genero-persiste.html",
+      "source": "IBGE Oficial",
+      "date": "04/12/2026",
+      "categoria": "Finanças"
     },
     {
       "title": "Refinamento de Backlog: o guia prático para nunca mais passar de 30 minutos na Sprint Planning",
@@ -267,13 +150,40 @@
       "categoria": "Tecnologia"
     },
     {
-      "title": "Com gol de Cristiano Ronaldo, Al-Nassr vence Al-Qadsiah pelo Campeonato Saudita",
-      "desc": "Com gol de Cristiano Ronaldo, Al-Nassr vence Al-Qadsiah pelo Campeonato Saudita O Al-Nassr venceu o Al-Qadsiah por 1 a 0 nesta sexta-feira, pelo Campeonato Saudita, no Al-Awwal Park, em Riad.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261204__D9JH6WF__v2__HighRes__FblKsaNassrQadsiah.webp",
-      "url": "https://www.gazetaesportiva.com/campeonato-saudita/al-nassr-vence-al-qadsiah-gol-cristiano-ronaldo/",
-      "source": "Gazeta Esportiva",
+      "title": "Confest/Confege 2026 terá Cuidadoteca Infantil gratuita para ampliar participação de responsáveis por crianças",
+      "desc": "Participar de uma conferência pode ser um desafio para quem tem crianças pequenas sob sua responsabilidade. A necessidade de conciliar horários escolares, disponibilidade de rede de apoio e compromissos profissionais...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/brinquedodeta.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48874-confest-confege-2026-tera-cuidadoteca-infantil-gratuita-para-ampliar-participacao-de-responsaveis-por-criancas.html",
+      "source": "IBGE Oficial",
+      "date": "03/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Amortização de empréstimo imobiliário em código: Cálculo exato no sistema francês (Tabela Price)",
+      "desc": "O cálculo das prestações de um empréstimo imobiliário pelo sistema francês de amortização (conhecido...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqayjz16hnknzxfcebzy.png",
+      "url": "https://dev.to/miri-calc/amortizacao-de-emprestimo-imobiliario-em-codigo-calculo-exato-no-sistema-frances-tabela-price-3ibe",
+      "source": "Dev.to Brasil",
+      "date": "Nov 19",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Na Bahia, Lula diz a aliados estar preocupado com crise no STF",
+      "desc": "O presidente Lula participou de carreata em Salvador nesta terça-feira junto aos candidatos do PT ao Senado e ao Governo do estado Salvador (BA) – O presidente Lula (PT) participou de uma carreata nesta terça-feira (29) em...",
+      "img": "https://images.metroimg.com/2026/09/foto-lula-salvaor-scaled.jpg",
+      "url": "https://www.metropoles.com/brasil/na-bahia-lula-diz-a-aliados-estar-preocupado-com-crise-no-stf",
+      "source": "Metrópoles Política",
       "date": "Hoje",
-      "categoria": "⚽ Esportes"
+      "categoria": "🏛️ Política"
+    },
+    {
+      "title": "Erika Hilton recebe ameaça de morte e atrasa ida às urnas por segurança",
+      "desc": "Erika Hilton recebeu um e-mail na manhã deste domingo (4/10) com ofensas e ataques homofóbicos A deputada federal e candidata à reeleição Erika Hilton precisou atrasar a votação neste domingo (4/10) após receber uma ameaça de...",
+      "img": "https://images.metroimg.com/2026/07/sbt-lista-argumentos-para-derrubar-resposta-de-erika-hilton.jpg",
+      "url": "https://www.metropoles.com/brasil/politica-brasil/erika-hilton-recebe-ameaca-de-morte-e-atrasa-ida-as-urnas-por-seguranca",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
     },
     {
       "title": "CAGR vs. Média Simples em Código: Por Que a Média Aritmética Superestima o Retorno Real",
@@ -285,6 +195,24 @@
       "categoria": "Tecnologia"
     },
     {
+      "title": "Squads Remotas e a Fadiga de Reuniões: como estimar backlogs sem passar horas em chamadas",
+      "desc": "Como otimizar reuniões de estimativa em times distribuídos eliminando atrito de ferramentas e focando em divergências reais.",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm9yjj4t03a5nxrts0vi2.png",
+      "url": "https://dev.to/geekecia/squads-remotas-e-a-fadiga-de-reunioes-como-estimar-backlogs-sem-passar-horas-em-chamadas-b6p",
+      "source": "Dev.to Brasil",
+      "date": "Nov 24",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "São Paulo cai para a Ferroviária nas quartas e Flamengo vai às semis da Copinha F",
+      "desc": "São Paulo cai para a Ferroviária nas quartas e Flamengo vai às semis da Copinha F O São Paulo está eliminado da Copinha F.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/WhatsApp-Image-2026-12-04-at-23.08.06.webp",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-cai-para-a-ferroviaria-nas-quartas-e-flamengo-vai-as-semis-da-copinha-f/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
       "title": "João Gomes e Ary Mirelle curtem jantar romântico com Sthe Matos e Kevi Jonny",
       "desc": "O casal está em Barra de São Miguel acompanhados de Kevi Jonny e Sthe Matos Antes da maratona de shows do período junino, João Gomes e Ary Mirelle decidiram curtir um tempinho de descanso em Barra de São Miguel, em Alagoas.",
       "img": "https://images.metroimg.com/2023/05/31185334/Design-sem-nome-2023-05-31T185325.578.jpg",
@@ -294,19 +222,91 @@
       "categoria": "⭐ Famosos"
     },
     {
-      "title": "É hora de dizer até breve ao Metrópoles e partir para um novo desafio",
-      "desc": "Amanhã (1º/6), estreia o LeoDias.com. A missão é gigantesca, mas nunca foi meu tipo fugir dos desafios da vida Começa aqui o último texto desta coluna, que por três anos levou a milhares de leitores revelações bombásticas, as...",
-      "img": "https://images.metroimg.com/2023/06/31214750/Design-sem-nome-2023-05-31T214746.841.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/e-hora-de-dizer-ate-breve-ao-metropoles-e-partir-para-um-novo-desafio",
+      "title": "Quase 4 em cada 10 trabalhadores com ensino superior exercem ocupações que não exigem essa formação",
+      "desc": "A sobreeducação ocorre quando uma pessoa possui ensino superior completo, mas trabalha em ocupações para as quais esse nível de escolaridade não costuma ser requerido - Foto: Pexels A expansão da escolaridade da população...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-educacao_Pexels.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48859-quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao.html",
+      "source": "IBGE Oficial",
+      "date": "04/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Filhos de Gugu divergem sobre união do pai com Rose Miriam",
+      "desc": "Trechos do processo judicial mostram uma discussão entre os filhos do apresentador sobre o reconhecimento da união estável dos pais A briga pela herança de Gugu Liberato , que morreu em 2019, aparentemente está longe de chegar ao...",
+      "img": "https://images.metroimg.com/2022/08/09094552/Gugu-capa-1.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/filhos-de-gugu-divergem-sobre-uniao-do-pai-com-rose-miriam",
       "source": "Coluna Famosos",
       "date": "Hoje",
       "categoria": "⭐ Famosos"
     },
     {
-      "title": "Na Bahia, Lula diz a aliados estar preocupado com crise no STF",
-      "desc": "O presidente Lula participou de carreata em Salvador nesta terça-feira junto aos candidatos do PT ao Senado e ao Governo do estado Salvador (BA) – O presidente Lula (PT) participou de uma carreata nesta terça-feira (29) em...",
-      "img": "https://images.metroimg.com/2026/09/foto-lula-salvaor-scaled.jpg",
-      "url": "https://www.metropoles.com/brasil/na-bahia-lula-diz-a-aliados-estar-preocupado-com-crise-no-stf",
+      "title": "SpaceX lança satélites canadenses com imagens de radar do Cabo Canaveral",
+      "desc": "O Falcon 9 rugiu acima do Complexo de Lançamento Espacial 40 na Estação da Força Espacial de Cabo Canaveral na hora certa, às 7h55 EST (1255 UTC), antes de se inclinar para uma trajetória nordeste e acelerar a mais de 20 vezes a...",
+      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261204_MDA_Chorus_launch_JP-1.jpeg",
+      "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+      "source": "SpaceTech",
+      "date": "2026-12-04",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "Corinthians tem segunda maior média de público do Brasileirão; Palmeiras aparece em 12º",
+      "desc": "Corinthians tem segunda maior média de público do Brasileirão; Palmeiras aparece em 12º Finalizado na última quarta-feira, o Campeonato Brasileiro 2026 teve surpresas fora de campo.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/11/Renato-Pizzutto-Ag.Paulistao.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/corinthians-tem-segunda-maior-media-de-publico-do-brasileirao-palmeiras-aparece-em-12o/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Virginia elege vestido luxuoso para festa de Maria Alice. Saiba valor!",
+      "desc": "Além de ser um vestido repleto de detalhes sutis, a peça escolhida por Virginia segue a tendência do momento, o Whitecore Virginia Fonseca e Zé Felipe comemoraram em grande estilo o aniversário de dois anos da filha primogênita...",
+      "img": "https://images.metroimg.com/2023/05/31152902/Design-sem-nome-2023-05-31T152810.884.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/virginia-elege-vestido-luxuoso-para-festa-de-maria-alice-saiba-valor",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Cortar antes de comprimir: por que vídeos longos do celular ficam melhores assim",
+      "desc": "Transparência: eu faço parte da equipe do CompressVid, um compressor de vídeo online. Os exemplos...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F98e1zx1egdymn8wdg3u7.png",
+      "url": "https://dev.to/compressvid/cortar-antes-de-comprimir-por-que-videos-longos-do-celular-ficam-melhores-assim-b0a",
+      "source": "Dev.to Brasil",
+      "date": "Nov 11",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Story Points Não São Horas: por que converter pontos em tempo destrói a Sprint Planning",
+      "desc": "Por que transformar story points em horas gera estimativas falsas e como a estimativa relativa em tempo real acelera entregas da squad.",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flmj56yebweo71l7qw7gb.png",
+      "url": "https://dev.to/geekecia/story-points-nao-sao-horas-por-que-converter-pontos-em-tempo-destroi-a-sprint-planning-3ghm",
+      "source": "Dev.to Brasil",
+      "date": "Nov 10",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8%",
+      "desc": "Na hipótese de não existirem benefícios de programas sociais, a taxa de extrema pobreza teria sido de 11% e de pobreza seria de 30,1% em 2025.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-rendimento_Pexels.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8.html",
+      "source": "IBGE Oficial",
+      "date": "04/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "IBGE estreia podcast \"Segundo o IBGE\" e lança série sobre pessoas com deficiência",
+      "desc": "Podcast tem como proposta aproximar a sociedade das informações produzidas pelo Instituto. - Arte: Licia Rubinstein O IBGE estreia nesta quinta-feira (3), Dia Internacional da Pessoa com Deficiência, o \"Segundo o IBGE\", podcast...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Podcast-agencia.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48891-ibge-estreia-podcast-segundo-o-ibge-e-lanca-serie-sobre-pessoas-com-deficiencia.html",
+      "source": "IBGE Oficial",
+      "date": "03/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
+      "desc": "A Nova Zelândia foi o primeiro local a iniciar a votação fora do Brasil: as urnas abriram às 16h de sábado (24/10) Brasileiros que vivem no exterior estão relatando filas para votar em algumas cidades.",
+      "img": "https://images.metroimg.com/2026/10/filavotacaoparis.jpg",
+      "url": "https://www.metropoles.com/brasil/eleicoes-2026-brasileiros-reclamam-de-filas-para-votar-no-exterior",
       "source": "Metrópoles Política",
       "date": "Hoje",
       "categoria": "🏛️ Política"
