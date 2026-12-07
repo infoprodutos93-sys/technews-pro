@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-07T02:04:50-03:00",
+  "updated_at_brt": "2026-12-07T14:49:28-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,66 +42,12 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "O que está acontecendo na política espacial de 6 a 12 de dezembro de 2026",
-      "desc": "Aqui está a lista de eventos de política espacial do SpacePolicyOnline.com para a semana de 6 a 12 de dezembro de 2026 e qualquer visão que possamos oferecer sobre eles. A Câmara e o Senado estão em sessão […]",
-      "img": "https://spacepolicyonline.com/wp-content/uploads/2024/11/John-Thune-240x300.jpg",
-      "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-6-12-2026/",
-      "source": "SpaceTech",
-      "date": "2026-12-06",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Raul Gil é internado e passa por procedimento cirúrgico em SP",
-      "desc": "Essa é a segunda internação de Raul este ano, em fevereiro ele deu entrada no hospital para a realização de alguns exames O apresentador Raul Gil, de 85 anos, passou por um procedimento cirurgico na próstata, na manhã de...",
-      "img": "https://images.metroimg.com/2018/11/23153705/Screenshot_12115.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/raul-gil-e-internado-e-passa-por-procedimento-cirurgico-em-sp",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "Amortização de empréstimo imobiliário em código: Cálculo exato no sistema francês (Tabela Price)",
-      "desc": "O cálculo das prestações de um empréstimo imobiliário pelo sistema francês de amortização (conhecido...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqayjz16hnknzxfcebzy.png",
-      "url": "https://dev.to/miri-calc/amortizacao-de-emprestimo-imobiliario-em-codigo-calculo-exato-no-sistema-frances-tabela-price-3ibe",
-      "source": "Dev.to Brasil",
-      "date": "Nov 19",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
-      "desc": "A Nova Zelândia foi o primeiro local a iniciar a votação fora do Brasil: as urnas abriram às 16h de sábado (24/10) Brasileiros que vivem no exterior estão relatando filas para votar em algumas cidades.",
-      "img": "https://images.metroimg.com/2026/10/filavotacaoparis.jpg",
-      "url": "https://www.metropoles.com/brasil/eleicoes-2026-brasileiros-reclamam-de-filas-para-votar-no-exterior",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "Squads Remotas e a Fadiga de Reuniões: como estimar backlogs sem passar horas em chamadas",
-      "desc": "Como otimizar reuniões de estimativa em times distribuídos eliminando atrito de ferramentas e focando em divergências reais.",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm9yjj4t03a5nxrts0vi2.png",
-      "url": "https://dev.to/geekecia/squads-remotas-e-a-fadiga-de-reunioes-como-estimar-backlogs-sem-passar-horas-em-chamadas-b6p",
-      "source": "Dev.to Brasil",
-      "date": "Nov 24",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "PT prepara “festa do interior” para visita de Lula à Bahia",
-      "desc": "Presidente Lula participa de carreata em Feira de Santana (BA) na terça-feira (29/9), em última rodada pelo Nordeste antes do 1º turno Em sua última rodada de viagens antes do primeiro turno, o presidente Lula (PT) vai retornar...",
-      "img": "https://images.metroimg.com/2026/01/lula-bahia.jpg",
-      "url": "https://www.metropoles.com/brasil/pt-prepara-festa-do-interior-para-visita-de-lula-a-bahia",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "IBGE estreia podcast \"Segundo o IBGE\" e lança série sobre pessoas com deficiência",
-      "desc": "Podcast tem como proposta aproximar a sociedade das informações produzidas pelo Instituto. - Arte: Licia Rubinstein O IBGE estreia nesta quinta-feira (3), Dia Internacional da Pessoa com Deficiência, o \"Segundo o IBGE\", podcast...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Podcast-agencia.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48891-ibge-estreia-podcast-segundo-o-ibge-e-lanca-serie-sobre-pessoas-com-deficiencia.html",
+      "title": " Censo Demográfico aponta que 72,76% das lideranças indígenas têm entre 30 e 59 anos de idade",
+      "desc": "Divulgação traz dados inéditos sobre lideranças e localidades indígenas do país. - Foto: Marcelo Camargo/ Agência Brasil O IBGE divulgou, nesta segunda-feira (07), dados do Censo Demográfico 2022: Localidades indígenas...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/censopovos2022.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48890-censo2022indigena.html",
       "source": "IBGE Oficial",
-      "date": "03/12/2026",
+      "date": "07/12/2026",
       "categoria": "Finanças"
     },
     {
@@ -114,139 +60,13 @@
       "categoria": "🏛️ Política"
     },
     {
-      "title": "Cobertura ao vivo: SpaceX lançará satélites de coleta de inteligência para o NRO",
-      "desc": "Esta será a quinta missão de 2026 de apoio à constelação de órbita terrestre baixa do NRO. A decolagem da plataforma 4E na Base da Força Espacial de Vandenberg está agendada para 13h. PST (16h EST / 2100 UTC).",
-      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
-      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-      "source": "SpaceTech",
-      "date": "2026-12-05",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Filhos de Gugu divergem sobre união do pai com Rose Miriam",
-      "desc": "Trechos do processo judicial mostram uma discussão entre os filhos do apresentador sobre o reconhecimento da união estável dos pais A briga pela herança de Gugu Liberato , que morreu em 2019, aparentemente está longe de chegar ao...",
-      "img": "https://images.metroimg.com/2022/08/09094552/Gugu-capa-1.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/filhos-de-gugu-divergem-sobre-uniao-do-pai-com-rose-miriam",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "Quase 4 em cada 10 trabalhadores com ensino superior exercem ocupações que não exigem essa formação",
-      "desc": "A sobreeducação ocorre quando uma pessoa possui ensino superior completo, mas trabalha em ocupações para as quais esse nível de escolaridade não costuma ser requerido - Foto: Pexels A expansão da escolaridade da população...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-educacao_Pexels.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48859-quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao.html",
-      "source": "IBGE Oficial",
-      "date": "04/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Refinamento de Backlog: o guia prático para nunca mais passar de 30 minutos na Sprint Planning",
-      "desc": "Como um refinamento eficiente e ferramentas de estimativa sem atrito reduzem a duração da Sprint Planning para menos de 30 minutos.",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fikqgfn0806ms0tfewlhc.png",
-      "url": "https://dev.to/geekecia/refinamento-de-backlog-o-guia-pratico-para-nunca-mais-passar-de-30-minutos-na-sprint-planning-1093",
-      "source": "Dev.to Brasil",
-      "date": "Nov 16",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "João Gomes e Ary Mirelle curtem jantar romântico com Sthe Matos e Kevi Jonny",
-      "desc": "O casal está em Barra de São Miguel acompanhados de Kevi Jonny e Sthe Matos Antes da maratona de shows do período junino, João Gomes e Ary Mirelle decidiram curtir um tempinho de descanso em Barra de São Miguel, em Alagoas.",
-      "img": "https://images.metroimg.com/2023/05/31185334/Design-sem-nome-2023-05-31T185325.578.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/joao-gomes-e-ary-curtem-jantar-romantico-com-sthe-matos-e-kevi-jonny",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "Lançamento do Demonstrador de Estágio de Foguete Reutilizável do DLR é antecipado para maio de 2027",
-      "desc": "Enquanto a agência aeroespacial alemã DLR conduz uma rodada final de testes de seu Reusability Flight Experiment (ReFEx), ela anunciou que tem como meta o mês de maio de 2027 para o lançamento do demonstrador.",
-      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Launch-of-DLRs-Reusable-Rocket-Stage-Demonstrator-Slips-to-May-2027.webp",
-      "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
-      "source": "SpaceTech",
-      "date": "2026-12-06",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8%",
-      "desc": "Na hipótese de não existirem benefícios de programas sociais, a taxa de extrema pobreza teria sido de 11% e de pobreza seria de 30,1% em 2025.",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-rendimento_Pexels.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8.html",
-      "source": "IBGE Oficial",
-      "date": "04/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "APOD: 2026, 6 de dezembro: Parker: Sons do Vento Solar",
-      "desc": "APOD Science APOD APOD: 2026 6 de dezembro: Parker:… Arquivo APOD de hoje Índice de envios Pesquisar Calendário RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
-      "img": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-      "source": "SpaceTech",
-      "date": "2026-12-06",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Virginia elege vestido luxuoso para festa de Maria Alice. Saiba valor!",
-      "desc": "Além de ser um vestido repleto de detalhes sutis, a peça escolhida por Virginia segue a tendência do momento, o Whitecore Virginia Fonseca e Zé Felipe comemoraram em grande estilo o aniversário de dois anos da filha primogênita...",
-      "img": "https://images.metroimg.com/2023/05/31152902/Design-sem-nome-2023-05-31T152810.884.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/virginia-elege-vestido-luxuoso-para-festa-de-maria-alice-saiba-valor",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "Confest/Confege 2026 terá Cuidadoteca Infantil gratuita para ampliar participação de responsáveis por crianças",
-      "desc": "Participar de uma conferência pode ser um desafio para quem tem crianças pequenas sob sua responsabilidade. A necessidade de conciliar horários escolares, disponibilidade de rede de apoio e compromissos profissionais...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/brinquedodeta.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48874-confest-confege-2026-tera-cuidadoteca-infantil-gratuita-para-ampliar-participacao-de-responsaveis-por-criancas.html",
-      "source": "IBGE Oficial",
-      "date": "03/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Confira todos os premiados da 23ª edição do troféu Mesa Redonda",
-      "desc": "Confira todos os premiados da 23ª edição do troféu Mesa Redonda",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/DSC_1497.webp",
-      "url": "https://www.gazetaesportiva.com/trofeu-mesa-redonda/confira-todos-os-premiados-da-23a-edicao-do-trofeu-mesa-redonda/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "Na Bahia, Lula diz a aliados estar preocupado com crise no STF",
-      "desc": "O presidente Lula participou de carreata em Salvador nesta terça-feira junto aos candidatos do PT ao Senado e ao Governo do estado Salvador (BA) – O presidente Lula (PT) participou de uma carreata nesta terça-feira (29) em...",
-      "img": "https://images.metroimg.com/2026/09/foto-lula-salvaor-scaled.jpg",
-      "url": "https://www.metropoles.com/brasil/na-bahia-lula-diz-a-aliados-estar-preocupado-com-crise-no-stf",
+      "title": "PT prepara “festa do interior” para visita de Lula à Bahia",
+      "desc": "Presidente Lula participa de carreata em Feira de Santana (BA) na terça-feira (29/9), em última rodada pelo Nordeste antes do 1º turno Em sua última rodada de viagens antes do primeiro turno, o presidente Lula (PT) vai retornar...",
+      "img": "https://images.metroimg.com/2026/01/lula-bahia.jpg",
+      "url": "https://www.metropoles.com/brasil/pt-prepara-festa-do-interior-para-visita-de-lula-a-bahia",
       "source": "Metrópoles Política",
       "date": "Hoje",
       "categoria": "🏛️ Política"
-    },
-    {
-      "title": "Cinco dos sete candidatos ao governo do Rio Grande do Sul já foram às urnas",
-      "desc": "Pesquisa da Quaest, divulgada no sábado (3/10), aponta que Leonardo Zucco (PL) tem 52% das intenções de voto e Juliana Brizola, 35% Os eleitores do Rio Grande do Sul foram às urnas para eleger o próximo governador do estado .",
-      "img": "https://images.metroimg.com/2026/07/rio-grande-do-sul.jpg",
-      "url": "https://www.metropoles.com/brasil/politica-brasil/cinco-dos-sete-candidatos-ao-governo-do-rio-grande-do-sul-ja-foram-as-urnas",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "Zagueiro do Grêmio, Wallace discorda de pênalti marcado para o Palmeiras e diz ter sido empurrado",
-      "desc": "Zagueiro do Grêmio, Wallace discorda de pênalti marcado para o Palmeiras e diz ter sido empurrado O zagueiro Wallace contestou a marcação do pênalti que abriu o caminho para a derrota do Grêmio por 2 a 1 para o Palmeiras , neste...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__AGIF878635__v1__MidRes__BrazilianCup2026GremioVsPalmeiras-1.webp",
-      "url": "https://www.gazetaesportiva.com/times/gremio/wallace-contesta-penalti-gremio-palmeiras-final-copa-do-brasil/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "CAGR vs. Média Simples em Código: Por Que a Média Aritmética Superestima o Retorno Real",
-      "desc": "Um dos erros conceituais mais frequentes em relatórios financeiros e scripts de análise de...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe0k8jw0gxj108vab6idi.png",
-      "url": "https://dev.to/miri-calc/cagr-vs-media-simples-em-codigo-por-que-a-media-aritmetica-superestima-o-retorno-real-18m5",
-      "source": "Dev.to Brasil",
-      "date": "Nov 15",
-      "categoria": "Tecnologia"
     },
     {
       "title": "Quanto custa abrir e manter uma LLC nos EUA em 2027 morando no Brasil ou em Portugal (50 estados auditados)",
@@ -258,19 +78,55 @@
       "categoria": "Tecnologia"
     },
     {
-      "title": "Taxa de jovens que não estudam nem trabalham é a menor desde 2012; desigualdade de gênero persiste",
-      "desc": "Uma em cada quatro mulheres jovens (25,0%) estava fora da escola e do mercado de trabalho, quase o dobro dos homens (13,5%) - Foto: Pexels O número de jovens brasileiros que não estudam e não estão ocupados atingiu, em 2025, o...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-jovens_Pexels.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48858-taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012-desigualdade-de-genero-persiste.html",
+      "title": "Raul Gil é internado e passa por procedimento cirúrgico em SP",
+      "desc": "Essa é a segunda internação de Raul este ano, em fevereiro ele deu entrada no hospital para a realização de alguns exames O apresentador Raul Gil, de 85 anos, passou por um procedimento cirurgico na próstata, na manhã de...",
+      "img": "https://images.metroimg.com/2018/11/23153705/Screenshot_12115.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/raul-gil-e-internado-e-passa-por-procedimento-cirurgico-em-sp",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Squads Remotas e a Fadiga de Reuniões: como estimar backlogs sem passar horas em chamadas",
+      "desc": "Como otimizar reuniões de estimativa em times distribuídos eliminando atrito de ferramentas e focando em divergências reais.",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm9yjj4t03a5nxrts0vi2.png",
+      "url": "https://dev.to/geekecia/squads-remotas-e-a-fadiga-de-reunioes-como-estimar-backlogs-sem-passar-horas-em-chamadas-b6p",
+      "source": "Dev.to Brasil",
+      "date": "Nov 24",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 7 a 11 de dezembro",
+      "desc": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (7) a Agenda IBGE para a semana de 7 a 11 de dezembro de 2026.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/Agenda-IBGE_HOME.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48904-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-7-a-11-de-dezembro.html",
+      "source": "IBGE Oficial",
+      "date": "07/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Palmeiras x São Paulo: jogo de volta da semi do Paulistão F terá ingressos gratuitos",
+      "desc": "Palmeiras x São Paulo: jogo de volta da semifinal do Paulistão F terá ingressos gratuitos A equipe feminina do Palmeiras enfrenta o São Paulo neste domingo em jogo de volta da semifinal do Paulistão F.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/torcida-palmeiras.webp",
+      "url": "https://www.gazetaesportiva.com/futebol-feminino/palmeiras-x-sao-paulo-jogo-de-volta-da-semi-do-paulistao-f-tera-ingressos-gratuitos/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8%",
+      "desc": "Na hipótese de não existirem benefícios de programas sociais, a taxa de extrema pobreza teria sido de 11% e de pobreza seria de 30,1% em 2025.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-rendimento_Pexels.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8.html",
       "source": "IBGE Oficial",
       "date": "04/12/2026",
       "categoria": "Finanças"
     },
     {
-      "title": "Abel diz viver sua “melhor versão” após terceiro título do Palmeiras em 2026: “Estou mais leve”",
-      "desc": "Abel Ferreira afirmou que vive sua “melhor versão” como treinador após a conquista da Copa do Brasil, o terceiro título do Palmeiras na temporada de 2026.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/06DEZ2026PALMEIRASXGREMIOFINAL14ABELFERREIRA.webp",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/abel-diz-viver-sua-melhor-versao-apos-terceiro-titulo-do-palmeiras-em-2026-estou-mais-leve/",
+      "title": "Palmeiras inicia protocolo de adaptação para o Intercontinental e embarca para o Catar",
+      "desc": "Palmeiras inicia adaptação para o Intercontinental e embarca para Doha Hora após a conquista do pentacampeonato da Copa do Brasil , o Palmeiras virou a chave e passou a focar na disputa da Copa Intercontinental da Fifa.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/HY8oECqWgAALRPy.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-embarca-catar-adaptacao-intercontinental/",
       "source": "Gazeta Esportiva",
       "date": "Hoje",
       "categoria": "⚽ Esportes"
@@ -285,13 +141,85 @@
       "categoria": "Tecnologia"
     },
     {
-      "title": "Renato Gaúcho avalia fim de ano do Grêmio como positivo e despista sobre renovação",
-      "desc": "Renato Gaúcho avalia fim de ano do Grêmio como positivo e despista sobre renovação Neste domingo, após ser vice-campeão da Copa do Brasil ao perder de 2 a 1 para o Palmeiras na final , em Brasília, o técnico Renato Gaúcho avaliou...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9NJ8DU__v1__MidRes__FblBraCopaDoBrasilGremioPalmeiras.webp",
-      "url": "https://www.gazetaesportiva.com/times/gremio/renato-gaucho-avalia-temporada-gremio-renovacao-2027/",
+      "title": "Leonardo Jardim vai ao CT do Flamengo e se despede: “Muito obrigado”",
+      "desc": "Leonardo Jardim vai ao CT do Flamengo e se despede: \"Muito obrigado\" Leonardo Jardim esteve no Ninho do Urubu nesta segunda-feira para buscar seus últimos pertences e se despedir do Flamengo.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261203__D9BX2GJ__v1__MidRes__FblBraFlamengoChapecoense.webp",
+      "url": "https://www.gazetaesportiva.com/times/flamengo/leonardo-jardim-vai-ao-ct-do-flamengo-e-se-despede-muito-obrigado/",
       "source": "Gazeta Esportiva",
       "date": "Hoje",
       "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Filhos de Gugu divergem sobre união do pai com Rose Miriam",
+      "desc": "Trechos do processo judicial mostram uma discussão entre os filhos do apresentador sobre o reconhecimento da união estável dos pais A briga pela herança de Gugu Liberato , que morreu em 2019, aparentemente está longe de chegar ao...",
+      "img": "https://images.metroimg.com/2022/08/09094552/Gugu-capa-1.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/filhos-de-gugu-divergem-sobre-uniao-do-pai-com-rose-miriam",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Amortização de empréstimo imobiliário em código: Cálculo exato no sistema francês (Tabela Price)",
+      "desc": "O cálculo das prestações de um empréstimo imobiliário pelo sistema francês de amortização (conhecido...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqayjz16hnknzxfcebzy.png",
+      "url": "https://dev.to/miri-calc/amortizacao-de-emprestimo-imobiliario-em-codigo-calculo-exato-no-sistema-frances-tabela-price-3ibe",
+      "source": "Dev.to Brasil",
+      "date": "Nov 19",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Cinco dos sete candidatos ao governo do Rio Grande do Sul já foram às urnas",
+      "desc": "Pesquisa da Quaest, divulgada no sábado (3/10), aponta que Leonardo Zucco (PL) tem 52% das intenções de voto e Juliana Brizola, 35% Os eleitores do Rio Grande do Sul foram às urnas para eleger o próximo governador do estado .",
+      "img": "https://images.metroimg.com/2026/07/rio-grande-do-sul.jpg",
+      "url": "https://www.metropoles.com/brasil/politica-brasil/cinco-dos-sete-candidatos-ao-governo-do-rio-grande-do-sul-ja-foram-as-urnas",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
+    },
+    {
+      "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
+      "desc": "A Nova Zelândia foi o primeiro local a iniciar a votação fora do Brasil: as urnas abriram às 16h de sábado (24/10) Brasileiros que vivem no exterior estão relatando filas para votar em algumas cidades.",
+      "img": "https://images.metroimg.com/2026/10/filavotacaoparis.jpg",
+      "url": "https://www.metropoles.com/brasil/eleicoes-2026-brasileiros-reclamam-de-filas-para-votar-no-exterior",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
+    },
+    {
+      "title": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
+      "desc": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar...",
+      "img": "https://www.nasa.gov/wp-content/plugins/nasa-blocks/assets/images/spacex-orbit.jpg",
+      "url": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
+      "source": "SpaceTech",
+      "date": "2026-12-07",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "Brasil perde para a Itália nos pênaltis e dá adeus ao Mundial sub-17",
+      "desc": "Brasil perde disputa de pênaltis para a Itália e dá adeus ao Mundial Sub-17 Nesta segunda-feira, o Brasil foi derrotado pela Itália por 3 a 2 nos pênaltis, após empate sem gols no tempo regulamentar, e deu adeus à Copa do Mundo...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/derrotabrasil.webp",
+      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-eliminado-italia-copa-mundo-sub-17/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "De 8 a 10/12, Natal será o centro do mundo das estatísticas, geociências e dados",
+      "desc": "Destaques CONFEST/CONFEGE coloca em debate a importância para o IBGE, o Brasil e o mundo, em especial o Sul Global, a reunião de mil especialistas num cenário de grande mudança geopolítica, de inovação e desigualdade na Era...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/capaconfest.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48930-de-8-a-10-12-natal-sera-o-centro-do-mundo-das-estatisticas-geociencias-e-dados.html",
+      "source": "IBGE Oficial",
+      "date": "07/12/2026",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "NASA Heliophysics Prize",
+      "desc": "The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks.",
+      "img": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001435/GSFC_20171208_Archive_e001435~large.jpg",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
+      "source": "SpaceTech",
+      "date": "2026-12-07",
+      "categoria": "Ciência"
     },
     {
       "title": "É hora de dizer até breve ao Metrópoles e partir para um novo desafio",
@@ -303,13 +231,85 @@
       "categoria": "⭐ Famosos"
     },
     {
-      "title": "Aniversariante, Flaco comemora gol em final e exalta ambição do Palmeiras: “Muita fome de vencer”",
-      "desc": "Aniversariante, Flaco comemora gol e título e exalta ambição do Palmeiras Aniversariante deste domingo, o atacante Flaco López foi responsável por abrir o placar na vitória do Palmeiras por 2 a 1 sobre o Grêmio, na final da Copa...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9NJ8F7__v1__MidRes__FblBraCopaDoBrasilGremioPalmeiras.webp",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/aniversariante-flaco-comemora-gol-em-final-e-exalta-ambicao-do-palmeiras-muita-fome-de-vencer/",
+      "title": "Virginia elege vestido luxuoso para festa de Maria Alice. Saiba valor!",
+      "desc": "Além de ser um vestido repleto de detalhes sutis, a peça escolhida por Virginia segue a tendência do momento, o Whitecore Virginia Fonseca e Zé Felipe comemoraram em grande estilo o aniversário de dois anos da filha primogênita...",
+      "img": "https://images.metroimg.com/2023/05/31152902/Design-sem-nome-2023-05-31T152810.884.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/virginia-elege-vestido-luxuoso-para-festa-de-maria-alice-saiba-valor",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+      "desc": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261207_OneWeb-21.jpeg",
+      "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+      "source": "SpaceTech",
+      "date": "2026-12-07",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "Refinamento de Backlog: o guia prático para nunca mais passar de 30 minutos na Sprint Planning",
+      "desc": "Como um refinamento eficiente e ferramentas de estimativa sem atrito reduzem a duração da Sprint Planning para menos de 30 minutos.",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fikqgfn0806ms0tfewlhc.png",
+      "url": "https://dev.to/geekecia/refinamento-de-backlog-o-guia-pratico-para-nunca-mais-passar-de-30-minutos-na-sprint-planning-1093",
+      "source": "Dev.to Brasil",
+      "date": "Nov 16",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "CAGR vs. Média Simples em Código: Por Que a Média Aritmética Superestima o Retorno Real",
+      "desc": "Um dos erros conceituais mais frequentes em relatórios financeiros e scripts de análise de...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe0k8jw0gxj108vab6idi.png",
+      "url": "https://dev.to/miri-calc/cagr-vs-media-simples-em-codigo-por-que-a-media-aritmetica-superestima-o-retorno-real-18m5",
+      "source": "Dev.to Brasil",
+      "date": "Nov 15",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Quase 4 em cada 10 trabalhadores com ensino superior exercem ocupações que não exigem essa formação",
+      "desc": "A sobreeducação ocorre quando uma pessoa possui ensino superior completo, mas trabalha em ocupações para as quais esse nível de escolaridade não costuma ser requerido - Foto: Pexels A expansão da escolaridade da população...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/SIS-educacao_Pexels.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48859-quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao.html",
+      "source": "IBGE Oficial",
+      "date": "04/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Na Bahia, Lula diz a aliados estar preocupado com crise no STF",
+      "desc": "O presidente Lula participou de carreata em Salvador nesta terça-feira junto aos candidatos do PT ao Senado e ao Governo do estado Salvador (BA) – O presidente Lula (PT) participou de uma carreata nesta terça-feira (29) em...",
+      "img": "https://images.metroimg.com/2026/09/foto-lula-salvaor-scaled.jpg",
+      "url": "https://www.metropoles.com/brasil/na-bahia-lula-diz-a-aliados-estar-preocupado-com-crise-no-stf",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
+    },
+    {
+      "title": "Pavlovic ri do seu meme que viralizou nas redes",
+      "desc": "Aleksandar Pavlovic leva na esportiva a trend viral com seu sobrenome e compara a brincadeira ao famoso meme de Leon Goretzka.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/nwcz8wpi-1920Pavlovic.webp",
+      "url": "https://www.gazetaesportiva.com/times/bayern/pavlovic-ri-do-seu-meme-que-viralizou-nas-redes/",
       "source": "Gazeta Esportiva",
       "date": "Hoje",
       "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "João Gomes e Ary Mirelle curtem jantar romântico com Sthe Matos e Kevi Jonny",
+      "desc": "O casal está em Barra de São Miguel acompanhados de Kevi Jonny e Sthe Matos Antes da maratona de shows do período junino, João Gomes e Ary Mirelle decidiram curtir um tempinho de descanso em Barra de São Miguel, em Alagoas.",
+      "img": "https://images.metroimg.com/2023/05/31185334/Design-sem-nome-2023-05-31T185325.578.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/joao-gomes-e-ary-curtem-jantar-romantico-com-sthe-matos-e-kevi-jonny",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Satellites in the Thermosphere",
+      "desc": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar...",
+      "img": "https://www.nasa.gov/wp-content/plugins/nasa-blocks/assets/images/spacex-orbit.jpg",
+      "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
+      "source": "SpaceTech",
+      "date": "2026-12-07",
+      "categoria": "Ciência"
     }
   ]
 }
