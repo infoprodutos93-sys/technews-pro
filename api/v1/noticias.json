@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-09T00:01:28-03:00",
+  "updated_at_brt": "2026-12-09T16:38:10-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,10 +42,91 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Osasco vence União Corinthians e encerra sequência de sete derrotas no NBB",
-      "desc": "Osasco vence União Corinthians e encerra sequência de sete derrotas no NBB O Osasco venceu o União Corinthians por 78 a 71 na noite desta terça-feira, em casa, pelo NBB.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_902372279_18596776498068339_6677491071689110891_n.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/osasco-vence-uniao-corinthians-nbb/",
+      "title": "Erika Hilton recebe ameaça de morte e atrasa ida às urnas por segurança",
+      "desc": "Erika Hilton recebeu um e-mail na manhã deste domingo (4/10) com ofensas e ataques homofóbicos A deputada federal e candidata à reeleição Erika Hilton precisou atrasar a votação neste domingo (4/10) após receber uma ameaça de...",
+      "img": "https://images.metroimg.com/2026/07/sbt-lista-argumentos-para-derrubar-resposta-de-erika-hilton.jpg",
+      "url": "https://www.metropoles.com/brasil/politica-brasil/erika-hilton-recebe-ameaca-de-morte-e-atrasa-ida-as-urnas-por-seguranca",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
+    },
+    {
+      "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
+      "desc": "A Nova Zelândia foi o primeiro local a iniciar a votação fora do Brasil: as urnas abriram às 16h de sábado (24/10) Brasileiros que vivem no exterior estão relatando filas para votar em algumas cidades.",
+      "img": "https://images.metroimg.com/2026/10/filavotacaoparis.jpg",
+      "url": "https://www.metropoles.com/brasil/eleicoes-2026-brasileiros-reclamam-de-filas-para-votar-no-exterior",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
+    },
+    {
+      "title": "Em outubro, indústria recua em 9 dos 15 locais pesquisados",
+      "desc": "Com a queda de 0,2% na produção industrial em outubro de 2026, na série com ajuste sazonal, 9 dos 15 locais pesquisados pelo IBGE acompanharam esse movimento negativo.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/releases/PIM-PF-REGIONAL_Release.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48968-em-outubro-industria-recua-em-9-dos-15-locais-pesquisados.html",
+      "source": "IBGE Oficial",
+      "date": "09/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Quanto custa abrir e manter uma LLC nos EUA em 2027 morando no Brasil ou em Portugal (50 estados auditados)",
+      "desc": "Auditamos as páginas oficiais de todos os 50 estados americanos e de Washington D.C., além dos preços...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F66fl8osl8klddf3lyrja.png",
+      "url": "https://dev.to/llcformation/quanto-custa-abrir-e-manter-uma-llc-nos-eua-em-2027-morando-no-brasil-ou-em-portugal-50-estados-2718",
+      "source": "Dev.to Brasil",
+      "date": "Dec 4",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Palmeiras vence o Toluca com gol de Sosa e vai à semi do Intercontinental",
+      "desc": "Palmeiras vence o Toluca e vai à semifinal do Intercontinental O Palmeiras avançou à semifinal da Copa Intercontinental da Fifa nesta quarta-feira ao vencer o Toluca por 2 a 1 , em duelo disputado no Estádio Jassim Bin Hamad...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/09122026_cg_palmeiras_gol_9817_2.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-toluca-copa-intercontinental-09-12-2026/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Decisivo, Sosa comemora vitória no Intercontinental e destaca esforço do Palmeiras: “A gente merecia”",
+      "desc": "Decisivo, Sosa comemora classificação e destaca esforço do Palmeiras: \"A gente merecia\" Autor do gol da vitória que classificou o Palmeiras para a semifinal da Copa Intercontinental, o atacante Ramón Sosa comemorou o feito e...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261209__D9ZT2NX__v1__MidRes__FblQatFifaPalmeirasToluca.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/decisivo-sosa-comemora-vitoria-no-intercontinental-e-destaca-esforco-do-palmeiras-a-gente-merecia/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Uma vista colorida da Estação Espacial Internacional",
+      "desc": "As luzes coloridas de barcos de pesca e cidades em todo o Sudeste Asiático iluminam esta fotografia de longa exposição de 28 de novembro de 2026 da Estação Espacial Internacional enquanto ela orbitava acima da Terra.",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
+      "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+      "source": "SpaceTech",
+      "date": "2026-12-09",
+      "categoria": "Ciência"
+    },
+    {
+      "title": "Filhos de Gugu divergem sobre união do pai com Rose Miriam",
+      "desc": "Trechos do processo judicial mostram uma discussão entre os filhos do apresentador sobre o reconhecimento da união estável dos pais A briga pela herança de Gugu Liberato , que morreu em 2019, aparentemente está longe de chegar...",
+      "img": "https://images.metroimg.com/2022/08/09094552/Gugu-capa-1.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/filhos-de-gugu-divergem-sobre-uniao-do-pai-com-rose-miriam",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Abel dedica vitória do Palmeiras no Intercontinental à Leila e exalta jogadores: “Elenco comprometido”",
+      "desc": "Abel dedica vitória do Palmeiras à Leila e exalta jogadores: \"Elenco comprometido\" O Palmeiras levantou a taça do Derby das Américas nesta quarta-feira ao vencer o Toluca-MEX por 2 a 1 e avançar à semifinal da Copa...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261209__D9ZH6Z9__v1__MidRes__FblQatFifaPalmeirasToluca.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/abel-ferreira-dedica-vitoria-leila-palmeiras-copa-intercontinental/",
+      "source": "Gazeta Esportiva",
+      "date": "Hoje",
+      "categoria": "⚽ Esportes"
+    },
+    {
+      "title": "Viveros chega à Rússia para realizar exames e fechar com o CSKA Moscou",
+      "desc": "Viveros chega à Rússia para realizar exames e fechar com o CSKA Moscou O atacante colombiano Kevin Viveros desembarcou em Moscou, na Rússia, nesta quarta-feira, para realizar exames médicos e concluir sua transferência do...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/11/2880x1600_VIVEROS-x-Flu-scaled-1.webp",
+      "url": "https://www.gazetaesportiva.com/futebol/mercado/viveros-chega-russia-exames-transferencia-cska-moscou/",
       "source": "Gazeta Esportiva",
       "date": "Hoje",
       "categoria": "⚽ Esportes"
@@ -60,67 +141,13 @@
       "categoria": "Tecnologia"
     },
     {
-      "title": "House Appropriators Introduce CR Through March 19, 2027",
-      "desc": "A liderança bipartidária do Comitê de Dotações da Câmara apresentou hoje uma Resolução Contínua para manter o financiamento do governo até 19 de março de 2027. O CR existente expira na meia-noite de sexta-feira. […]",
-      "img": "https://spacepolicyonline.com/wp-content/uploads/2026/05/tom-cole-May-9-2026-237x300.jpg",
-      "url": "https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/",
+      "title": "Texas A&M University abre instituto espacial perto da NASA Johnson",
+      "desc": "O futuro da exploração espacial está tomando forma em Houston. O Texas A&M University Space Institute foi inaugurado em 20 de novembro no Exploration Park, próximo ao Johnson Space Center da NASA, reunindo parceiros acadêmicos...",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
       "source": "SpaceTech",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "categoria": "Ciência"
-    },
-    {
-      "title": "CONFEST/CONFEGE 2026 conta com palestras silenciosas na abertura da conferência em Natal (RN)",
-      "desc": "A CONFEST/CONFEGE 2026 começou nesta terça-feira (8), em Natal (RN), trazendo para o público um modelo já adotado em grandes eventos internacionais: as palestras silenciosas.",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/confest-confege-audio-fone.jpeg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48967-confest-confege-2026-conta-com-palestras-silenciosas-na-abertura-da-conferencia-em-natal-rn-saiba-como-participar.html",
-      "source": "IBGE Oficial",
-      "date": "08/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
-      "desc": "A Nova Zelândia foi o primeiro local a iniciar a votação fora do Brasil: as urnas abriram às 16h de sábado (24/10) Brasileiros que vivem no exterior estão relatando filas para votar em algumas cidades.",
-      "img": "https://images.metroimg.com/2026/10/filavotacaoparis.jpg",
-      "url": "https://www.metropoles.com/brasil/eleicoes-2026-brasileiros-reclamam-de-filas-para-votar-no-exterior",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "Em outubro, comércio varejista registra variação de 0,1%",
-      "desc": "É o terceiro mês consecutivo de variações positivas próximas de zero (+0,2% em agosto e +0,1% em setembro). No trimestre encerrado em outubro, o comércio variou 0,1%, após o recuo de 0,2% no trimestre encerrado em setembro de...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/releases/PMC_release.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48932-em-outubro-comercio-varejista-registra-variacao-de-0-1.html",
-      "source": "IBGE Oficial",
-      "date": "08/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Raul Gil é internado e passa por procedimento cirúrgico em SP",
-      "desc": "Essa é a segunda internação de Raul este ano, em fevereiro ele deu entrada no hospital para a realização de alguns exames O apresentador Raul Gil, de 85 anos, passou por um procedimento cirurgico na próstata, na manhã de...",
-      "img": "https://images.metroimg.com/2018/11/23153705/Screenshot_12115.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/raul-gil-e-internado-e-passa-por-procedimento-cirurgico-em-sp",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "Brasil enfrenta Alemanha em amistoso de futsal nesta quarta-feira",
-      "desc": "Brasil enfrenta Alemanha em amistoso de futsal nesta quarta-feira A Seleção Brasileira de futsal enfrenta a Alemanha nesta quarta-feira, às 16h15 (de Brasília), em Munique.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/pito-cbf.webp",
-      "url": "https://www.gazetaesportiva.com/mais-esportes/futsal/brasil-alemanha-amistoso-futsal/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "Amortização de empréstimo imobiliário em código: Cálculo exato no sistema francês (Tabela Price)",
-      "desc": "O cálculo das prestações de um empréstimo imobiliário pelo sistema francês de amortização (conhecido...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqayjz16hnknzxfcebzy.png",
-      "url": "https://dev.to/miri-calc/amortizacao-de-emprestimo-imobiliario-em-codigo-calculo-exato-no-sistema-frances-tabela-price-3ibe",
-      "source": "Dev.to Brasil",
-      "date": "Nov 19",
-      "categoria": "Tecnologia"
     },
     {
       "title": "É hora de dizer até breve ao Metrópoles e partir para um novo desafio",
@@ -132,12 +159,21 @@
       "categoria": "⭐ Famosos"
     },
     {
-      "title": "Com Centro de Convenções lotado, IBGE inicia Confest/Confege 2026 em Natal, no Rio Grande do Norte",
-      "desc": "Autoridades e técnicos abriram a convenção, que contou também com apresentações artísticas. Foto: Hiago Martins O IBGE iniciou nesta terça-feira (8) a Conferência Nacional dos Agentes Produtores e Usuários de Dados...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Capa_da_confeste.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48956-ibge-inicia-confest-confege-2026-em-natal-no-rio-grande-do-norte.html",
+      "title": "5 Jogos 3D Grátis no Navegador sem Download na Ant Games: Guia de Estratégia e Dicas",
+      "desc": "Quer jogar títulos 3D completos direto no navegador — grátis, sem download, sem cadastro e sem pagar...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7m3rr6iec18n9ye4iyyk.png",
+      "url": "https://dev.to/antgamesai/5-jogos-3d-gratis-no-navegador-sem-download-na-ant-games-guia-de-estrategia-e-dicas-3jd2",
+      "source": "Dev.to Brasil",
+      "date": "Dec 4",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Número de nascimentos aumenta em 2025 após seis anos de queda",
+      "desc": "O número de registros em cartórios aumentou 3,0%, o equivalente a 70.793 nascimentos em 2025, na comparação com o ano anterior - Foto: Pxhere O País registrou 2.447.694 nascimentos ocorridos em 2025, interrompendo uma sequência...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_11/RegistroCivil_pxhere.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48949-numero-de-nascimentos-aumenta-em-2025-apos-seis-anos-de-queda.html",
       "source": "IBGE Oficial",
-      "date": "08/12/2026",
+      "date": "09/12/2026",
       "categoria": "Finanças"
     },
     {
@@ -150,42 +186,6 @@
       "categoria": "🏛️ Política"
     },
     {
-      "title": "João Gomes e Ary Mirelle curtem jantar romântico com Sthe Matos e Kevi Jonny",
-      "desc": "O casal está em Barra de São Miguel acompanhados de Kevi Jonny e Sthe Matos Antes da maratona de shows do período junino, João Gomes e Ary Mirelle decidiram curtir um tempinho de descanso em Barra de São Miguel, em Alagoas.",
-      "img": "https://images.metroimg.com/2023/05/31185334/Design-sem-nome-2023-05-31T185325.578.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/joao-gomes-e-ary-curtem-jantar-romantico-com-sthe-matos-e-kevi-jonny",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "Aitech e APL juntam-se ao SR-1 Freedom antes da atualização da NASA",
-      "desc": "A missão SR-1 Freedom movida a energia nuclear da NASA está migrando para o hardware, com a Aitech pronta para construir o… A postagem Aitech e APL juntam-se ao SR-1 Freedom antes da atualização da NASA apareceu pela primeira vez...",
-      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-08-22-10-20-908.jpg",
-      "url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-      "source": "SpaceTech",
-      "date": "2026-12-08",
-      "categoria": "Ciência"
-    },
-    {
-      "title": "Corinthians lidera e São Paulo assume vice-liderança do ranking feminino da CBF; confira",
-      "desc": "Com Corinthians na ponta e São Paulo em segundo, CBF divulga ranking feminino de 2027 A Confederação Brasileira de Futebol (CBF) divulgou a edição de 2027 do Ranking Nacional de Clubes (RNC) do futebol feminino.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55592167494_c12980c06d_o.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-lidera-e-sao-paulo-assume-vice-lideranca-do-ranking-feminino-da-cbf-confira/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "Refinamento de Backlog: o guia prático para nunca mais passar de 30 minutos na Sprint Planning",
-      "desc": "Como um refinamento eficiente e ferramentas de estimativa sem atrito reduzem a duração da Sprint Planning para menos de 30 minutos.",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fikqgfn0806ms0tfewlhc.png",
-      "url": "https://dev.to/geekecia/refinamento-de-backlog-o-guia-pratico-para-nunca-mais-passar-de-30-minutos-na-sprint-planning-1093",
-      "source": "Dev.to Brasil",
-      "date": "Nov 16",
-      "categoria": "Tecnologia"
-    },
-    {
       "title": "PT prepara “festa do interior” para visita de Lula à Bahia",
       "desc": "Presidente Lula participa de carreata em Feira de Santana (BA) na terça-feira (29/9), em última rodada pelo Nordeste antes do 1º turno Em sua última rodada de viagens antes do primeiro turno, o presidente Lula (PT) vai retornar...",
       "img": "https://images.metroimg.com/2026/01/lula-bahia.jpg",
@@ -193,6 +193,15 @@
       "source": "Metrópoles Política",
       "date": "Hoje",
       "categoria": "🏛️ Política"
+    },
+    {
+      "title": "Senate Releases CR, NDAA, as Deadline Looms",
+      "desc": "Ontem à noite, o Comitê de Dotações do Senado divulgou sua versão de uma Resolução Contínua (CR) para manter o governo operando após o atual CR expirar na sexta-feira. Mais tarde, à noite, […]",
+      "img": "https://pbs.twimg.com/profile_images/548027983/Website_logo_400x400.jpg",
+      "url": "https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/",
+      "source": "SpaceTech",
+      "date": "2026-12-09",
+      "categoria": "Ciência"
     },
     {
       "title": "Virginia elege vestido luxuoso para festa de Maria Alice. Saiba valor!",
@@ -204,69 +213,6 @@
       "categoria": "⭐ Famosos"
     },
     {
-      "title": "Comércio varia 0,1% em outubro e marca três meses de estabilidade",
-      "desc": "Apenas a atividade de hipermercados e supermercados apresentou alta na passagem de setembro para outubro - Foto: Acervo IBGE O volume de vendas do comércio varejista brasileiro registrou variação de 0,1% em outubro na comparação...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_economicas/2026_12/PMC-Corte2-AcervoIBGE.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48933-comercio-varia-0-1-em-outubro-e-marca-tres-meses-de-estabilidade.html",
-      "source": "IBGE Oficial",
-      "date": "08/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "IBGE lança nova edição do Atlas Nacional Milton Santos na Confest/Confege 2026",
-      "desc": "A publicação reúne mapas acompanhados de análises geográficas. - Foto: Divulgação O Instituto Brasileiro de Geografia e Estatística (IBGE) lança hoje, 8 de dezembro, o Atlas Nacional do Brasil Milton Santos 2026, nova edição de...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/miltoncapa.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48951-ibge-lanca-nova-edicao-do-atlas-nacional-milton-santos-e-amplia-acesso-ao-conhecimento-sobre-o-territorio-brasileiro.html",
-      "source": "IBGE Oficial",
-      "date": "08/12/2026",
-      "categoria": "Finanças"
-    },
-    {
-      "title": "Quanto custa abrir e manter uma LLC nos EUA em 2027 morando no Brasil ou em Portugal (50 estados auditados)",
-      "desc": "Auditamos as páginas oficiais de todos os 50 estados americanos e de Washington D.C., além dos preços...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F66fl8osl8klddf3lyrja.png",
-      "url": "https://dev.to/llcformation/quanto-custa-abrir-e-manter-uma-llc-nos-eua-em-2027-morando-no-brasil-ou-em-portugal-50-estados-2718",
-      "source": "Dev.to Brasil",
-      "date": "Dec 4",
-      "categoria": "Tecnologia"
-    },
-    {
-      "title": "Final do Campeonato Mexicano terá transmissão exclusiva por streaming pela primeira vez",
-      "desc": "Final do Campeonato Mexicano terá transmissão exclusiva por streaming pela primeira vez Chivas de Guadalajara e Cruz Azul disputam, nesta semana, o título do torneio Apertura do Campeonato Mexicano.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9M86ME__v1__HighRes__FblMexCruzAzulToluca.webp",
-      "url": "https://www.gazetaesportiva.com/futebol/futebol-internacional/final-campeonato-mexicano-streaming/",
-      "source": "Gazeta Esportiva",
-      "date": "Hoje",
-      "categoria": "⚽ Esportes"
-    },
-    {
-      "title": "Filhos de Gugu divergem sobre união do pai com Rose Miriam",
-      "desc": "Trechos do processo judicial mostram uma discussão entre os filhos do apresentador sobre o reconhecimento da união estável dos pais A briga pela herança de Gugu Liberato , que morreu em 2019, aparentemente está longe de chegar ao...",
-      "img": "https://images.metroimg.com/2022/08/09094552/Gugu-capa-1.jpg",
-      "url": "https://www.metropoles.com/colunas/leo-dias/filhos-de-gugu-divergem-sobre-uniao-do-pai-com-rose-miriam",
-      "source": "Coluna Famosos",
-      "date": "Hoje",
-      "categoria": "⭐ Famosos"
-    },
-    {
-      "title": "Cinco dos sete candidatos ao governo do Rio Grande do Sul já foram às urnas",
-      "desc": "Pesquisa da Quaest, divulgada no sábado (3/10), aponta que Leonardo Zucco (PL) tem 52% das intenções de voto e Juliana Brizola, 35% Os eleitores do Rio Grande do Sul foram às urnas para eleger o próximo governador do estado .",
-      "img": "https://images.metroimg.com/2026/07/rio-grande-do-sul.jpg",
-      "url": "https://www.metropoles.com/brasil/politica-brasil/cinco-dos-sete-candidatos-ao-governo-do-rio-grande-do-sul-ja-foram-as-urnas",
-      "source": "Metrópoles Política",
-      "date": "Hoje",
-      "categoria": "🏛️ Política"
-    },
-    {
-      "title": "Atualização sobre Perseverança: Ao ouvir cascos, pense… Zebras",
-      "desc": "Escrito por Hayley O'Vell, Ph.D. estudante da Purdue University Data: 7 de dezembro de 2026 Em março deste ano, o Perseverance descobriu listras em vários grãos minúsculos expostos no afloramento “Arathusa”.",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg",
-      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-      "source": "SpaceTech",
-      "date": "2026-12-09",
-      "categoria": "Ciência"
-    },
-    {
       "title": "Squads Remotas e a Fadiga de Reuniões: como estimar backlogs sem passar horas em chamadas",
       "desc": "Como otimizar reuniões de estimativa em times distribuídos eliminando atrito de ferramentas e focando em divergências reais.",
       "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm9yjj4t03a5nxrts0vi2.png",
@@ -276,40 +222,94 @@
       "categoria": "Tecnologia"
     },
     {
-      "title": "Flamengo perde da Ferroviária nos pênaltis e cai na semi da Copinha feminina",
-      "desc": "Ferroviária vence Flamengo nos pênaltis e avança à final da Copinha Feminina O Flamengo foi eliminado da Copinha Feminina nesta terça-feira após perder para a Ferroviária por 5 a 4 nos pênaltis, no Estádio do Canindé.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_948094690_18463705249192436_2433740337778061580_n.webp",
-      "url": "https://www.gazetaesportiva.com/times/flamengo/flamengo-perde-da-ferroviaria-nos-penaltis-e-cai-na-semi-da-copinha-feminina/",
+      "title": "Produção industrial recua em 9 dos 15 locais pesquisados em outubro",
+      "desc": "O Ceará teve a queda mais intensa da produção industrial em outubro, frente a setembro - Foto: Foto: Helene Santos/Governo do Ceará A produção industrial apresentou taxas negativas em 9 dos 15 locais pesquisados pelo IBGE em...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_economicas/2026_12/pimregio.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48969-producao-industrial-recua-em-9-dos-15-locais-pesquisados-em-outubro.html",
+      "source": "IBGE Oficial",
+      "date": "09/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Raul Gil é internado e passa por procedimento cirúrgico em SP",
+      "desc": "Essa é a segunda internação de Raul este ano, em fevereiro ele deu entrada no hospital para a realização de alguns exames O apresentador Raul Gil, de 85 anos, passou por um procedimento cirurgico na próstata, na manhã de...",
+      "img": "https://images.metroimg.com/2018/11/23153705/Screenshot_12115.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/raul-gil-e-internado-e-passa-por-procedimento-cirurgico-em-sp",
+      "source": "Coluna Famosos",
+      "date": "Hoje",
+      "categoria": "⭐ Famosos"
+    },
+    {
+      "title": "Refinamento de Backlog: o guia prático para nunca mais passar de 30 minutos na Sprint Planning",
+      "desc": "Como um refinamento eficiente e ferramentas de estimativa sem atrito reduzem a duração da Sprint Planning para menos de 30 minutos.",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fikqgfn0806ms0tfewlhc.png",
+      "url": "https://dev.to/geekecia/refinamento-de-backlog-o-guia-pratico-para-nunca-mais-passar-de-30-minutos-na-sprint-planning-1093",
+      "source": "Dev.to Brasil",
+      "date": "Nov 16",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "Amortização de empréstimo imobiliário em código: Cálculo exato no sistema francês (Tabela Price)",
+      "desc": "O cálculo das prestações de um empréstimo imobiliário pelo sistema francês de amortização (conhecido...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqayjz16hnknzxfcebzy.png",
+      "url": "https://dev.to/miri-calc/amortizacao-de-emprestimo-imobiliario-em-codigo-calculo-exato-no-sistema-frances-tabela-price-3ibe",
+      "source": "Dev.to Brasil",
+      "date": "Nov 19",
+      "categoria": "Tecnologia"
+    },
+    {
+      "title": "IBGE lança Base Cartográfica Contínua do Rio Grande do Norte na escala 1:100.000",
+      "desc": "O IBGE lança hoje a Base Cartográfica Vetorial Contínua do Estado do Rio Grande do Norte (BC100_RN), na escala 1:100.000.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/basern.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48973-ibge-lanca-base-cartografica-continua-do-rio-grande-do-norte-na-escala-1-100-000.html",
+      "source": "IBGE Oficial",
+      "date": "09/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Nova gestão do Corinthians terá delegado aposentado como diretor de combate à corrupção",
+      "desc": "Nova gestão do Corinthians terá delegado aposentado como diretor de combate à corrupção O presidente eleito do Corinthians , Sergio Janikian , anunciou nesta quarta-feira a contratação do delegado aposentado da Polícia Federal...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Arquivo-Pessoal-_-Marcelo-Borsio-5.webp",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/nova-gestao-do-corinthians-tera-delegado-aposentado-como-diretor-de-combate-a-corrupcao/",
       "source": "Gazeta Esportiva",
       "date": "Hoje",
       "categoria": "⚽ Esportes"
     },
     {
-      "title": "Erika Hilton recebe ameaça de morte e atrasa ida às urnas por segurança",
-      "desc": "Erika Hilton recebeu um e-mail na manhã deste domingo (4/10) com ofensas e ataques homofóbicos A deputada federal e candidata à reeleição Erika Hilton precisou atrasar a votação neste domingo (4/10) após receber uma ameaça de...",
-      "img": "https://images.metroimg.com/2026/07/sbt-lista-argumentos-para-derrubar-resposta-de-erika-hilton.jpg",
-      "url": "https://www.metropoles.com/brasil/politica-brasil/erika-hilton-recebe-ameaca-de-morte-e-atrasa-ida-as-urnas-por-seguranca",
-      "source": "Metrópoles Política",
+      "title": "João Gomes e Ary Mirelle curtem jantar romântico com Sthe Matos e Kevi Jonny",
+      "desc": "O casal está em Barra de São Miguel acompanhados de Kevi Jonny e Sthe Matos Antes da maratona de shows do período junino, João Gomes e Ary Mirelle decidiram curtir um tempinho de descanso em Barra de São Miguel, em Alagoas.",
+      "img": "https://images.metroimg.com/2023/05/31185334/Design-sem-nome-2023-05-31T185325.578.jpg",
+      "url": "https://www.metropoles.com/colunas/leo-dias/joao-gomes-e-ary-curtem-jantar-romantico-com-sthe-matos-e-kevi-jonny",
+      "source": "Coluna Famosos",
       "date": "Hoje",
-      "categoria": "🏛️ Política"
+      "categoria": "⭐ Famosos"
     },
     {
-      "title": "HASC Releases Final FY2027 NDAA",
-      "desc": "O Comitê de Serviços Armados da Câmara divulgou hoje a versão final da Lei de Autorização de Defesa Nacional (NDAA) para o ano fiscal de 2027.",
-      "img": "https://pbs.twimg.com/profile_images/548027983/Website_logo_400x400.jpg",
-      "url": "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/",
+      "title": "Missões da NASA beneficiam a economia dos EUA com empregos e novas tecnologias",
+      "desc": "As atividades da NASA geraram mais de US$ 73,7 bilhões em produção econômica total e apoiaram cerca de 271.315 empregos nos Estados Unidos durante o ano fiscal de 2025 (EF25), de acordo com um novo relatório divulgado na...",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-fy25-eir-brochure-cb3-cover-12-9-26.jpg",
+      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
       "source": "SpaceTech",
       "date": "2026-12-09",
       "categoria": "Ciência"
     },
     {
-      "title": "5 Jogos 3D Grátis no Navegador sem Download na Ant Games: Guia de Estratégia e Dicas",
-      "desc": "Quer jogar títulos 3D completos direto no navegador — grátis, sem download, sem cadastro e sem pagar...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7m3rr6iec18n9ye4iyyk.png",
-      "url": "https://dev.to/antgamesai/5-jogos-3d-gratis-no-navegador-sem-download-na-ant-games-guia-de-estrategia-e-dicas-3jd2",
-      "source": "Dev.to Brasil",
-      "date": "Dec 4",
-      "categoria": "Tecnologia"
+      "title": "IBGE lança plataforma colaborativa para preparar o 1º Censo Nacional da População em Situação de Rua",
+      "desc": "Sociedade poderá contribuir. - Foto: Divulgação O Instituto Brasileiro de Geografia e Estatística (IBGE) lança, nesta quarta-feira (9), durante a Conferência Nacional de Estatística (CONFEST), a plataforma SOMAR, Sistema de...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/somarlog.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48976-ibge-lanca-plataforma-de-mapeamento-colaborativo-para-preparar-o-1-censo-nacional-da-populacao-em-situacao-de-rua.html",
+      "source": "IBGE Oficial",
+      "date": "09/12/2026",
+      "categoria": "Finanças"
+    },
+    {
+      "title": "Cinco dos sete candidatos ao governo do Rio Grande do Sul já foram às urnas",
+      "desc": "Pesquisa da Quaest, divulgada no sábado (3/10), aponta que Leonardo Zucco (PL) tem 52% das intenções de voto e Juliana Brizola, 35% Os eleitores do Rio Grande do Sul foram às urnas para eleger o próximo governador do estado .",
+      "img": "https://images.metroimg.com/2026/07/rio-grande-do-sul.jpg",
+      "url": "https://www.metropoles.com/brasil/politica-brasil/cinco-dos-sete-candidatos-ao-governo-do-rio-grande-do-sul-ja-foram-as-urnas",
+      "source": "Metrópoles Política",
+      "date": "Hoje",
+      "categoria": "🏛️ Política"
     }
   ]
 }
