@@ -332,6 +332,13 @@
             </div>
         </div>
     </header>
+    <!-- TECHNEWS LOOP 2026-12-12: blog -> pagina (trafego de volta) -->
+    <div id="tn-follow-bar" style="position:sticky;top:0;z-index:9999;display:flex;gap:.7rem;align-items:center;justify-content:center;flex-wrap:wrap;padding:.65rem 1rem;background:linear-gradient(90deg,#b91c1c,#111827);color:#fff;font-weight:800;font-size:.92rem;text-align:center">
+      <span id="tn-follow-text">🚨 As notícias que bombam na página, completas aqui no blog</span>
+      <a href="https://www.facebook.com/profile.php?id=61595764085996&utm_source=blog&utm_medium=follow_bar&utm_campaign=technews_loop" target="_blank" rel="noopener" style="background:#1877f2;color:#fff;padding:.5rem 1rem;border-radius:999px;text-decoration:none;font-weight:900">▶ Seguir TechNews PRO no Facebook</a>
+      <a href="https://api.whatsapp.com/send?text=TechNews%20PRO%20%7C%20not%C3%ADcias%20em%20tempo%20real%20https%3A%2F%2Finfoprodutos93-sys.github.io%2Ftechnews-pro%2F%3Futm_source%3Dwhatsapp%26utm_medium%3Dshare" target="_blank" rel="noopener" style="background:#25d366;color:#fff;padding:.5rem 1rem;border-radius:999px;text-decoration:none;font-weight:900">Compartilhar no WhatsApp</a>
+    </div>
+
 
     <div class="tags-bar">
         <span style="font-size:0.72rem; font-weight:800; color:var(--primary); text-transform:uppercase; flex-shrink:0;">Silos de Autoridade SEO:</span>
@@ -989,5 +996,13 @@
 
     <!-- SOCIAL BAR FLUTUANTE ADSTERRA -->
     <script data-cfasync="false" src="https://bicea.org/14/7843682dc41b2077e8d78d48efd6360a"></script>
+
+    <script>
+    // TECHNEWS LOOP: quem veio do Facebook ve a manchete do reel; quem veio do blog volta pra pagina
+    (function(){var q=new URLSearchParams(location.search);var t=document.getElementById('tn-follow-text');
+      if(q.get('utm_source')==='facebook'&&t){t.textContent='👋 Você veio do reel da TechNews PRO — a matéria completa está abaixo. Segue a página para não perder a próxima:';}
+      document.querySelectorAll('a[href*="facebook.com"]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('tn_loop_fb_click',Date.now())}catch(e){}})});
+    })();
+    </script>
 </body>
 </html>
