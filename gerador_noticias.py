@@ -461,6 +461,8 @@ HTML_TEMPLATE_INDEX = """<!DOCTYPE html>
     .header-actions{padding:.3rem 4%!important}
     .ad-banner-top{display:none!important}
     .gooey-blob,.gooey-filter-layer{display:none!important}
+
+    .nav-links .active{background:#b91c1c!important;color:#fff!important}
     </style>
 {ga4}
     <style id="tn-redesign-2026">

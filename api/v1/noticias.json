@@ -3,11 +3,11 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-12T16:02:09-03:00",
+  "updated_at_brt": "2026-12-12T16:06:54-03:00",
   "market_rates": {
     "USD_BRL": 5.7445,
     "EUR_BRL": 6.1941,
-    "BTC_BRL": 275992.0
+    "BTC_BRL": 276942.0
   },
   "brasileirao_serie_a_top4": [
     {
@@ -82,6 +82,46 @@
       "materia": "materia/o-que-vem-a-seguir-para-a-agencia-de-desenvolvimento-espacial.html"
     },
     {
+      "title": "EUA enviaram US$ 550 milhões em dinheiro vivo à Venezuela após captura de Maduro",
+      "desc": "Notas foram levadas de avião com recursos obtidos da venda de petróleo venezuelano, hoje sob controle do governo Trump",
+      "img": "https://veja.abril.com.br/wp-content/uploads/2026/01/GettyImages-2252639540.jpg?crop=1&resize=1212,909",
+      "url": "https://veja.abril.com.br/mundo/eua-enviaram-us-550-milhoes-em-dinheiro-vivo-a-venezuela-apos-captura-de-maduro/",
+      "source": "Abril.com.br",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/eua-enviaram-us-550-milhoes-em-dinheiro-vivo-a-venezuela-apos-captura.html"
+    },
+    {
+      "title": "Ata do Copom e decisões de juros marcam a última semana cheia do ano",
+      "desc": "Após manter a Selic em 13,75% ao ano, Banco Central divulga os detalhes da última reunião do Copom de 2026",
+      "img": "https://veja.abril.com.br/wp-content/uploads/2025/01/brasil-campeao-juros-reais-altos-ranking-paises-maiores-taxas-juro-copom-selic.jpg?crop=1&resize=1212,909",
+      "url": "https://veja.abril.com.br/coluna/macro-intelligence/ata-do-copom-e-decisoes-de-juros-marcam-a-ultima-semana-cheia-do-ano/",
+      "source": "Abril.com.br",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/ata-do-copom-e-decisoes-de-juros-marcam-a-ultima-semana-cheia-do-ano.html"
+    },
+    {
+      "title": "O que é a Cide-Digital? Entenda a taxa de 5% sobre big techs",
+      "desc": "O Projeto de Lei (PL) nº 6.155/2026, conhecido como Cide-Digital, foi aprovado pelo Poder Legislativo e aguarda sanção do presidente Luiz Inácio Lula da Silva (PT).",
+      "img": "https://s2-valor.glbimg.com/YCLD7inJNO9zDt8dkmqoWFHzn90=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/K/K/njIWk5QByetkxLncNUOw/pexels-markusspiske-1921326.jpg",
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/11/o-que-e-a-cide-digital-entenda-a-taxa-de-5percent-sobre-big-techs.ghtml",
+      "source": "Globo",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/o-que-e-a-cide-digital-entenda-a-taxa-de-5-sobre-big-techs.html"
+    },
+    {
+      "title": "Engenheiro do Google pede demissão por “ritmo irresponsável” de desenvolvimento da IA",
+      "desc": "Jeff Klingner, que é um pesquisador importante e estava há 14 anos na empresa, diz que ela quebrou promessa sobre uso militar e opta por caminho perigoso ao buscar IAs capazes de se auto aperfeiçoar",
+      "img": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_demissao-avanco-IA-google_site.jpg?crop=1&resize=1212,909",
+      "url": "https://super.abril.com.br/coluna/bruno-garattoni/engenheiro-do-google-pede-demissao-por-ritmo-irresponsavel-de-desenvolvimento-da-ia/",
+      "source": "Abril.com.br",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/engenheiro-do-google-pede-demissao-por-ritmo-irresponsavel-de-desenvol.html"
+    },
+    {
       "title": "Firjan critica pacote de ajuste fiscal do governo aprovado pelo Congresso",
       "desc": "A Federação das Indústrias do Estado do Rio de Janeiro (Firjan) criticou o pacote de ajuste fiscal do governo federal, que reúne medidas para reduzir despesas públicas e aumentar a arrecadação.",
       "img": "https://s2-valor.glbimg.com/WKZLhArinGNrFW5x79XMd0RIY-I=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2024/E/i/5BzML1RTKcKIi5LVDVpw/calculator-820330-1920.jpeg",
@@ -130,46 +170,6 @@
       "date": "2026-12-11",
       "categoria": "🏛️ Política",
       "materia": "materia/governo-confirma-salario-minimo-de-r-1-743-em-2027-veja-o-que-muda-com.html"
-    },
-    {
-      "title": "Tecnologia é um dos maiores desafios no combate ao crime organizado, diz presidente do Coaf",
-      "desc": "O presidente do Conselho de Controle de Atividades Financeiras (Coaf), Ricardo Saadi, disse que um dos maiores desafios para o combate ao crime organizado, especialmente o monitoramento do fluxo financeiro, está na tecnologia.",
-      "img": "https://s2-valor.glbimg.com/OBYQPAVQvsuaHj98bxP2my8QkKE=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/9/u/HU734qRtaSWpGd8QB9Hg/1777547895077.png",
-      "url": "https://valor.globo.com/brasil/noticia/2026/12/11/tecnologia-um-dos-maiores-desafios-no-combate-ao-crime-organizado-diz-presidente-do-coaf.ghtml",
-      "source": "Globo",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/tecnologia-e-um-dos-maiores-desafios-no-combate-ao-crime-organizado-di.html"
-    },
-    {
-      "title": "EXCLUSIVO: estudo Ipsos revela virada na visão do brasileiro sobre China, EUA e livre comércio",
-      "desc": "Entrevistados veem Pequim com mais otimismo que Washington e marcam salto recorde na defesa da liberdade comercial em meio a tarifaço de Trump",
-      "img": "https://veja.abril.com.br/wp-content/uploads/2026/11/gettyimages-2305675598-594x594-1.jpg?crop=1&resize=1212,909",
-      "url": "https://veja.abril.com.br/mundo/exclusivo-estudo-ipsos-revela-virada-na-visao-do-brasileiro-sobre-china-eua-e-livre-comercio/",
-      "source": "Abril.com.br",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/exclusivo-estudo-ipsos-revela-virada-na-visao-do-brasileiro-sobre-chin.html"
-    },
-    {
-      "title": "Programas de estágio e trainee para 2027 seguem com inscrições abertas; veja prazos",
-      "desc": "Corteva, Hydro e CSU Digital divulgaram o número de vagas; inscrições para seleções da FSB Holding e da Scania também terminam em dezembro",
-      "img": "https://veja.abril.com.br/wp-content/uploads/2026/02/GettyImages-1383549815.jpg?crop=1&resize=1212,909",
-      "url": "https://veja.abril.com.br/economia/programas-de-estagio-e-trainee-para-2027-seguem-com-inscricoes-abertas-veja-prazos/",
-      "source": "Abril.com.br",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/programas-de-estagio-e-trainee-para-2027-seguem-com-inscricoes-abertas.html"
-    },
-    {
-      "title": "Amazon 12.12: Bundle do Nintendo Switch 2 com Sports Resort está com 16% de desconto",
-      "desc": "Oferta exclusiva para assinantes Prime garante R$ 800 de desconto e inclui Nintendo Switch Sports Resort no pacote.",
-      "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-11-152620-1126x845.jpg",
-      "url": "https://www.hardware.com.br/hardware-indica/amazon-1212-bundle-nintendo-switch-2-sports-resort-desconto/",
-      "source": "Hardware.com.br",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/amazon-12-12-bundle-do-nintendo-switch-2-com-sports-resort-esta-com-16.html"
     },
     {
       "title": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
