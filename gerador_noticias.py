@@ -76,10 +76,14 @@ def barra_seguir_html():
         "if(q.get('utm_source')==='facebook'&&t){t.textContent='👋 Você veio do reel da TechNews PRO — a matéria completa está abaixo. Segue a página para não perder a próxima:';}})();</script>"
     )
 
+ADSENSE_CLIENT = "ca-pub-5803100034055611"  # conta existente, reativada 2026-12-12
+
 def ga4_html():
+    adsense = (f'<meta name="google-adsense-account" content="{ADSENSE_CLIENT}">'
+               f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>')
     if not GA4_ID:
-        return ""
-    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>'
+        return adsense
+    return adsense + (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>'
             f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
             f"gtag('js',new Date());gtag('config','{GA4_ID}');</script>")
 
