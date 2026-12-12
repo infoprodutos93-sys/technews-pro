@@ -3,11 +3,11 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-12T14:41:06-03:00",
+  "updated_at_brt": "2026-12-12T14:52:20-03:00",
   "market_rates": {
-    "USD_BRL": 5.7445,
-    "EUR_BRL": 6.1941,
-    "BTC_BRL": 276637.0
+    "USD_BRL": 5.7458,
+    "EUR_BRL": 6.179,
+    "BTC_BRL": 269134.0
   },
   "brasileirao_serie_a_top4": [
     {
@@ -80,6 +80,26 @@
       "date": "2026-12-12",
       "categoria": "Ciência",
       "materia": "materia/o-que-vem-a-seguir-para-a-agencia-de-desenvolvimento-espacial.html"
+    },
+    {
+      "title": "6 presentes de Natal para adolescentes difíceis de agradar",
+      "desc": "Confira seis ideias criativas e certeiras de presentes de Natal para agradar e surpreender os adolescentes da família",
+      "img": "https://claudia.abril.com.br/wp-content/uploads/2026/12/presentes-para-adolescentes-6.jpg?crop=1&resize=1212,909",
+      "url": "https://claudia.abril.com.br/lifestyle/presentes-de-natal-para-adolescentes-dificeis-de-agradar/",
+      "source": "Abril.com.br",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/6-presentes-de-natal-para-adolescentes-dificeis-de-agradar.html"
+    },
+    {
+      "title": "OpenAI cria primeira subsidiária na China continental",
+      "desc": "Movimento ocorre em meio à expansão da criadora do ChatGPT para o setor de eletrônicos de consumo",
+      "img": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-11T155509Z_1_LYNXMPEMBA1EX_RTROPTP_4_ANTHROPIC-OPENAI-CHINA_red.jpg",
+      "url": "https://www.infomoney.com.br/business/openai-cria-primeira-subsidiaria-na-china-continental/",
+      "source": "InfoMoney",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/openai-cria-primeira-subsidiaria-na-china-continental.html"
     },
     {
       "title": "No Ceará, porto bate recordes e amplia as conexões do Nordeste com o mundo",
@@ -160,26 +180,6 @@
       "date": "2026-12-11",
       "categoria": "Tecnologia",
       "materia": "materia/bolsas-caem-na-europa-com-peso-dos-setores-bancario-e-de-petroleo.html"
-    },
-    {
-      "title": "Por que o Ray Tracing pesa tanto no desempenho dos jogos? Entenda como a tecnologia funciona",
-      "desc": "Entenda como a simulação realista de iluminação exige muito mais da GPU.",
-      "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/cyberpunk-2077-h-1200x900.webp",
-      "url": "https://www.hardware.com.br/games/por-que-o-ray-tracing-pesa-tanto-no-desempenho-dos-jogos/",
-      "source": "Hardware.com.br",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/por-que-o-ray-tracing-pesa-tanto-no-desempenho-dos-jogos-entenda-como.html"
-    },
-    {
-      "title": "Oferta 12.12: Smart TV LG 4K de 55 polegadas está com 21% de desconto na Amazon",
-      "desc": "Modelo conta com HDR10 Pro, resolução 4K e tela grande.",
-      "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-11-140942-1077x808.jpg",
-      "url": "https://www.hardware.com.br/hardware-indica/smart-tv-lg-4k-de-55-polegadas-esta-com-21-de-desconto-na-amazon/",
-      "source": "Hardware.com.br",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/oferta-12-12-smart-tv-lg-4k-de-55-polegadas-esta-com-21-de-desconto-na.html"
     },
     {
       "title": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",

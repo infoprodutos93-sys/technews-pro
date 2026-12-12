@@ -57,7 +57,7 @@ CAMINHO_API_JSON = "api/v1/noticias.json"
 # ==============================================================================
 URL_PORTAL_OFICIAL = "https://infoprodutos93-sys.github.io/technews-pro/"
 URL_PAGINA_FACEBOOK = "https://www.facebook.com/profile.php?id=61595764085996"
-GA4_ID = os.getenv("GA4_ID", "")  # defina nos GitHub Secrets para medir o trafego
+GA4_ID = os.getenv("GA4_ID", "G-8YDK4EHG6F")  # TechNews PRO, criado 2026-12-12
 
 def barra_seguir_html():
     """Loop blog -> pagina: barra fixa em todas as paginas geradas."""
