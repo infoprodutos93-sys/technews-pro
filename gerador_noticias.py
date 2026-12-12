@@ -443,6 +443,14 @@ HTML_TEMPLATE_INDEX = """<!DOCTYPE html>
             .feed-grid { grid-template-columns: 1fr; }
         }
 
+
+    /* v3 pos-analise visual: noticia na primeira tela */
+    .tags-bar{display:none!important}
+    .market-ticker{font-size:.78rem!important;padding:.35rem 4%!important}
+    .tn-follow-bar{padding:.55rem 4%!important}
+    .tn-follow-bar a{padding:.45rem .9rem!important;font-size:.85rem!important}
+    .sidebar{position:sticky;top:1rem}
+    ::-webkit-scrollbar{height:0;width:8px}
     </style>
 {ga4}
     <style id="tn-redesign-2026">

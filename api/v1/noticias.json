@@ -3,11 +3,11 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-12T15:56:53-03:00",
+  "updated_at_brt": "2026-12-12T16:00:03-03:00",
   "market_rates": {
     "USD_BRL": 5.7445,
     "EUR_BRL": 6.1941,
-    "BTC_BRL": 276600.0
+    "BTC_BRL": 275839.0
   },
   "brasileirao_serie_a_top4": [
     {
@@ -39,7 +39,7 @@
       "vitorias": 18
     }
   ],
-  "total_articles": 35,
+  "total_articles": 34,
   "articles": [
     {
       "title": "ESA confirma que o primeiro teste de voo Themis não ocorrerá em 2026",
@@ -82,6 +82,36 @@
       "materia": "materia/o-que-vem-a-seguir-para-a-agencia-de-desenvolvimento-espacial.html"
     },
     {
+      "title": "Firjan critica pacote de ajuste fiscal do governo aprovado pelo Congresso",
+      "desc": "A Federação das Indústrias do Estado do Rio de Janeiro (Firjan) criticou o pacote de ajuste fiscal do governo federal, que reúne medidas para reduzir despesas públicas e aumentar a arrecadação.",
+      "img": "https://s2-valor.glbimg.com/WKZLhArinGNrFW5x79XMd0RIY-I=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2024/E/i/5BzML1RTKcKIi5LVDVpw/calculator-820330-1920.jpeg",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/11/firjan-critica-pacote-de-ajuste-fiscal-do-governo-aprovado-pelo-congresso.ghtml",
+      "source": "Globo",
+      "date": "2026-12-11",
+      "categoria": "🏛️ Política",
+      "materia": "materia/firjan-critica-pacote-de-ajuste-fiscal-do-governo-aprovado-pelo-congre.html"
+    },
+    {
+      "title": "'Sans AI': universidade australiana cria fonte tipográfica que dificulta cópia de textos por IA; entenda",
+      "desc": "Uma universidade australiana desenvolveu uma fonte que pode dificultar a atuação de robôs rastreadores de inteligência artificial (IA) na coleta de textos publicados na internet.",
+      "img": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png",
+      "url": "https://valor.globo.com/inovacao/noticia/2026/12/11/sans-ai-universidade-australiana-cria-fonte-tipografica-que-dificulta-copia-de-textos-por-ia-entenda.ghtml",
+      "source": "Globo",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/sans-ai-universidade-australiana-cria-fonte-tipografica-que-dificulta.html"
+    },
+    {
+      "title": "Alemanha tem nova alta de empresas quebradas",
+      "desc": "Apesar de sinais de retomada econômica, mais empresas entraram com pedidos de insolvência em ...",
+      "img": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/11/1779753498-75213390354.jpg",
+      "url": "https://www.terra.com.br/economia/alemanha-tem-nova-alta-de-empresas-quebradas,3d1f025482ff4f0e4b29a861c63dd2d05rhn5yxs.html",
+      "source": "Terra.com.br",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/alemanha-tem-nova-alta-de-empresas-quebradas.html"
+    },
+    {
       "title": "André Carrillo tem salário milionário no Corinthians, revela portal",
       "desc": "O Corinthians pode perder um dos jogadores mais experientes do elenco nos próximos dias. André ...",
       "img": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/11/558463876-andre-carrillo-pelo-corinthians.png",
@@ -93,23 +123,13 @@
     },
     {
       "title": "Governo confirma salário mínimo de R$ 1.743 em 2027; veja o que muda com o novo piso",
-      "desc": "Valor ficará R$ 122 acima do patamar atual e vai alterar pagamentos de seguro-desemprego, benefícios do INSS, abono salarial do PIS/Pasep e indenizações de quem ganha ações nos Juizados Especiais The post Governo confirma...",
+      "desc": "Valor ficará R$ 122 acima do patamar atual e vai alterar pagamentos de seguro-desemprego, benefícios do INSS, abono salarial do PIS/Pasep e indenizações de quem ganha ações nos Juizados Especiais The post Governo confirma salário...",
       "img": "https://www.infomoney.com.br/wp-content/uploads/2025/12/daniel-dan-MFKO_qsfFJ8-unsplash-2.jpg",
       "url": "https://oglobo.globo.com/economia/noticia/2026/12/11/salario-minimo-sera-de-r-1743-em-2027-veja-o-que-vai-mudar-com-o-novo-piso-nacional.ghtml",
       "source": "Globo",
       "date": "2026-12-11",
       "categoria": "🏛️ Política",
       "materia": "materia/governo-confirma-salario-minimo-de-r-1-743-em-2027-veja-o-que-muda-com.html"
-    },
-    {
-      "title": "Alemanha tem nova alta de empresas quebradas",
-      "desc": "Apesar de sinais de retomada econômica, mais empresas entraram com pedidos de insolvência em 2026 do que em qualquer outra época nos últimos 15 anos. Dados revelam aumento de 7,3% em relação ao mesmo período de 2025.",
-      "img": "https://static.dw.com/image/75213390_804.jpg",
-      "url": "https://www.dw.com/pt-br/alemanha-tem-nova-alta-de-empresas-quebradas/a-80204922",
-      "source": "DW (English)",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/alemanha-tem-nova-alta-de-empresas-quebradas.html"
     },
     {
       "title": "Tecnologia é um dos maiores desafios no combate ao crime organizado, diz presidente do Coaf",
@@ -150,36 +170,6 @@
       "date": "2026-12-11",
       "categoria": "Tecnologia",
       "materia": "materia/amazon-12-12-bundle-do-nintendo-switch-2-com-sports-resort-esta-com-16.html"
-    },
-    {
-      "title": "BYD recarrega carros elétricos em 12 minutos a −30 °C",
-      "desc": "Demonstração na cidade chinesa de Mohe coloca à prova a bateria Blade de segunda geração e a tecnologia de recarga de até 1,5 MW.",
-      "img": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/11/179305857-byd-bateria-blade-recarga-ultrarrapida-carros-eletricos-eletromobilidade-tecnologia-automotiva-3.jpg",
-      "url": "https://www.terra.com.br/mobilidade/byd-recarrega-carros-eletricos-em-12-minutos-a-30-c,2e4dd11ed6bf5c056babc8cd7fce7215ratqvfnk.html",
-      "source": "Terra.com.br",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/byd-recarrega-carros-eletricos-em-12-minutos-a-30-c.html"
-    },
-    {
-      "title": "Tesouro dos EUA ajuda Venezuela a regularizar quase US$ 3 bi em dívida com o BID, diz agência",
-      "desc": "O Departamento do Tesouro dos Estados Unidos concedeu nesta sexta-feira (11) um empréstimo de curto prazo à Venezuela para que o país regularizasse uma dívida de quase US$ 3 bilhões com o Banco Interamericano de Desenvolvimento...",
-      "img": "https://s2-valor.glbimg.com/dcq8yy4aTc9v7-0kWEnJRBJ2azw=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/s/Y/J9LkOXS1GuSxBKB8iJ6g/404991068.jpg",
-      "url": "https://valor.globo.com/mundo/noticia/2026/12/11/tesouro-dos-eua-ajuda-venezuela-a-pagar-quase-us-3-bi-em-dvida-com-o-bid-diz-agncia.ghtml",
-      "source": "Globo",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/tesouro-dos-eua-ajuda-venezuela-a-regularizar-quase-us-3-bi-em-divida.html"
-    },
-    {
-      "title": "Filipe Arges Cursage e a inteligência de mercado na indústria de lubrificantes",
-      "desc": "A capacidade de interpretar mudanças no comportamento dos consumidores e antecipar necessidades industriais tornou-se um componente estratégico para empresas que atuam em mercados de elevada complexidade tecnológica.",
-      "img": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png",
-      "url": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/11/filipe-arges-cursage-e-a-inteligencia-de-mercado-na-industria-de-lubrificantes-1.ghtml",
-      "source": "Globo",
-      "date": "2026-12-11",
-      "categoria": "Finanças",
-      "materia": "materia/filipe-arges-cursage-e-a-inteligencia-de-mercado-na-industria-de-lubri.html"
     },
     {
       "title": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
@@ -348,7 +338,8 @@
       "url": "https://dev.to/loapress/uma-lista-de-leitura-gratuita-de-classicos-em-portugues-com-12-linhas-de-python-sem-chave-de-api-2dhg",
       "source": "Dev.to Brasil",
       "date": "Dec 10",
-      "categoria": "Tecnologia"
+      "categoria": "Tecnologia",
+      "materia": "materia/uma-lista-de-leitura-gratuita-de-classicos-em-portugues-com-12-linhas.html"
     },
     {
       "title": "Cache do navegador: o que é e como deixa seu site mais rápido",
