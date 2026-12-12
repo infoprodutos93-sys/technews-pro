@@ -56,6 +56,33 @@ CAMINHO_API_JSON = "api/v1/noticias.json"
 # LINKS OFICIAIS DE MONETIZAÇÃO E FUNIL (V10.4)
 # ==============================================================================
 URL_PORTAL_OFICIAL = "https://infoprodutos93-sys.github.io/technews-pro/"
+URL_PAGINA_FACEBOOK = "https://www.facebook.com/profile.php?id=61595764085996"
+GA4_ID = os.getenv("GA4_ID", "")  # defina nos GitHub Secrets para medir o trafego
+
+def barra_seguir_html():
+    """Loop blog -> pagina: barra fixa em todas as paginas geradas."""
+    fb = URL_PAGINA_FACEBOOK + "&utm_source=blog&utm_medium=follow_bar&utm_campaign=technews_loop"
+    zap = "https://api.whatsapp.com/send?text=" + urllib.parse.quote(
+        "TechNews PRO | notícias em tempo real " + URL_PORTAL_OFICIAL + "?utm_source=whatsapp&utm_medium=share")
+    return (
+        '<div id="tn-follow-bar" style="position:sticky;top:0;z-index:9999;display:flex;gap:.7rem;'
+        'align-items:center;justify-content:center;flex-wrap:wrap;padding:.65rem 1rem;'
+        'background:linear-gradient(90deg,#b91c1c,#111827);color:#fff;font-weight:800;font-size:.92rem;text-align:center">'
+        '<span id="tn-follow-text">🚨 As notícias que bombam na página, completas aqui no blog</span>'
+        f'<a href="{fb}" target="_blank" rel="noopener" style="background:#1877f2;color:#fff;padding:.5rem 1rem;border-radius:999px;text-decoration:none;font-weight:900">▶ Seguir TechNews PRO no Facebook</a>'
+        f'<a href="{zap}" target="_blank" rel="noopener" style="background:#25d366;color:#fff;padding:.5rem 1rem;border-radius:999px;text-decoration:none;font-weight:900">Compartilhar no WhatsApp</a>'
+        '</div>'
+        "<script>(function(){var q=new URLSearchParams(location.search);var t=document.getElementById('tn-follow-text');"
+        "if(q.get('utm_source')==='facebook'&&t){t.textContent='👋 Você veio do reel da TechNews PRO — a matéria completa está abaixo. Segue a página para não perder a próxima:';}})();</script>"
+    )
+
+def ga4_html():
+    if not GA4_ID:
+        return ""
+    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>'
+            f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
+            f"gtag('js',new Date());gtag('config','{GA4_ID}');</script>")
+
 SMARTLINK_ADSTERRA = "https://asiafilm.org/4/78ed9deb10feac05c15347b414e171ab"
 SYSTEME_OPTIN_URL = "https://devanildobeeny146.systeme.io/3ed9605c"
 
@@ -81,14 +108,14 @@ IMAGENS_FALLBACK_CATEGORIA = {
 def obter_url_hub_por_categoria(categoria):
     c = (categoria or "").lower()
     if "esporte" in c or "futebol" in c:
-        return f"{URL_PORTAL_OFICIAL}futebol.html"
+        return f"{URL_PORTAL_OFICIAL}futebol.html?utm_source=facebook&utm_medium=reel&utm_campaign=esportes"
     elif "política" in c or "politica" in c:
-        return f"{URL_PORTAL_OFICIAL}politica.html"
+        return f"{URL_PORTAL_OFICIAL}politica.html?utm_source=facebook&utm_medium=reel&utm_campaign=politica"
     elif "famosos" in c:
-        return f"{URL_PORTAL_OFICIAL}famosos.html"
+        return f"{URL_PORTAL_OFICIAL}famosos.html?utm_source=facebook&utm_medium=reel&utm_campaign=famosos"
     elif "finanças" in c or "financas" in c or "mercado" in c:
-        return f"{URL_PORTAL_OFICIAL}cotacao-agora.html"
-    return f"{URL_PORTAL_OFICIAL}inteligencia-artificial.html"
+        return f"{URL_PORTAL_OFICIAL}cotacao-agora.html?utm_source=facebook&utm_medium=reel&utm_campaign=financas"
+    return f"{URL_PORTAL_OFICIAL}inteligencia-artificial.html?utm_source=facebook&utm_medium=reel&utm_campaign=tecnologia"
 
 # ==============================================================================
 # GERADOR DINÂMICO DE FAQ (MÁQUINA DE VENDAS <DETAILS> + JSON-LD RICH SNIPPETS)
@@ -412,7 +439,7 @@ HTML_TEMPLATE_INDEX = """<!DOCTYPE html>
             .feed-grid { grid-template-columns: 1fr; }
         }
     </style>
-</head>
+{ga4}</head>
 <body>
     <!-- SVG FILTERS (LIQUID GOOEY) -->
     <svg style="width:0;height:0;position:absolute;" aria-hidden="true">
@@ -528,6 +555,7 @@ HTML_TEMPLATE_INDEX = """<!DOCTYPE html>
             </div>
         </div>
     </header>
+    {barra_seguir}
 
     <div class="tags-bar">
         <span style="font-size:0.72rem; font-weight:800; color:var(--primary); text-transform:uppercase; flex-shrink:0;">Silos de Autoridade SEO:</span>
@@ -797,7 +825,7 @@ HTML_TEMPLATE_INDEX = """<!DOCTYPE html>
             document.getElementById('r-source').innerText = art.source + " • " + art.categoria;
             document.getElementById('r-title').innerText = art.title;
             document.getElementById('r-desc').innerHTML = aplicarTeiaSEO(art.desc);
-            document.getElementById('r-url').href = art.url;
+            document.getElementById('r-url').href = art.materia || art.url;
             document.getElementById('reader-modal').style.display = 'flex';
         }
         function fecharReader() {
@@ -876,7 +904,7 @@ HTML_TEMPLATE_INDEX = """<!DOCTYPE html>
                         <div class="hero-actions">
                             <button onclick="abrirReader(${globalIdx})" class="cta-btn">⚡ Síntese Executiva IA</button>
                             <button onclick="falarNoticia(${globalIdx}, event)" class="btn-outline" style="background:rgba(255,255,255,0.08); color:#fff;">🔊 Ouvir</button>
-                            <a href="${slide.url}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="background:rgba(255,255,255,0.14); color:#fff;">Fonte Oficial &rarr;</a>
+                            <a href="${slide.materia || slide.url}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="background:rgba(255,255,255,0.14); color:#fff;">Fonte Oficial &rarr;</a>
                         </div>
                     </div>
                 </div>
@@ -972,7 +1000,7 @@ HTML_TEMPLATE_INDEX = """<!DOCTYPE html>
                         <p class="card-desc">${aplicarTeiaSEO(art.desc)}</p>
                         <div class="card-footer-btns">
                             <button onclick="abrirReader(${globalIdx})" class="btn-outline">⚡ Resumo IA</button>
-                            <a href="${art.url}" target="_blank" rel="noopener noreferrer" class="read-btn">Ler Fonte &rarr;</a>
+                            <a href="${art.materia || art.url}" target="_blank" rel="noopener noreferrer" class="read-btn">Ler Fonte &rarr;</a>
                         </div>
                     </div>
                 </article>
@@ -1057,7 +1085,7 @@ HTML_TEMPLATE_INDEX = """<!DOCTYPE html>
         setTimeout(function() {
             var honeypot = document.getElementById('ad-honeypot');
             if (!honeypot || honeypot.offsetHeight === 0 || window.getComputedStyle(honeypot).display === 'none') {
-                document.getElementById('adblock-modal').style.display = 'flex';
+                /* anti-adblock removido 2026-12-12 */
             }
             moverGooeyBlob(document.querySelector('.nav-links button.active'));
         }, 1800);
@@ -1066,42 +1094,11 @@ HTML_TEMPLATE_INDEX = """<!DOCTYPE html>
         document.addEventListener('mouseleave', function(e) {
             if (e.clientY < 0 && !exitMostrado) {
                 exitMostrado = true;
-                document.getElementById('exit-modal').style.display = 'flex';
+                /* exit-intent removido 2026-12-12 */
             }
         });
 
-        (function() {
-            try {
-                if (!sessionStorage.getItem('tn_back_vip')) {
-                    window.history.pushState({ page: 'tn_entry' }, '', window.location.href);
-                    window.addEventListener('popstate', function() {
-                        if (!sessionStorage.getItem('tn_back_vip')) {
-                            sessionStorage.setItem('tn_back_vip', '1');
-                            window.location.href = "{link_kiwify_1}";
-                        }
-                    });
-                }
-            } catch (e) {}
-        })();
 
-        const mensagensToast = [
-            "Lucas M. (SP) acabou de acessar o treinamento de Desenvolvimento Pessoal",
-            "Fernanda R. (RJ) desbloqueou o sistema LUMI — Ofertas com IA",
-            "Rafael S. (MG) garantiu acesso ao método Posts Virais ©"
-        ];
-        let toastIdx = 0;
-        function dispararToastCiclo() {
-            const toast = document.getElementById('social-proof-toast');
-            const txt = document.getElementById('toast-text');
-            if (toast && txt) {
-                txt.innerText = mensagensToast[toastIdx % mensagensToast.length];
-                toastIdx++;
-                toast.classList.add('show');
-                setTimeout(() => { toast.classList.remove('show'); }, 6000);
-            }
-        }
-        setTimeout(dispararToastCiclo, 4000);
-        setInterval(dispararToastCiclo, 28000);
 
         // Inicializa a Home focada em IA, Tecnologia, Finanças e Ciência (Alto CPM)
         renderizarLista(obterNoticiasEliteHome());
@@ -1449,6 +1446,7 @@ def gerar_pagina_futebol(tabela, todas_noticias, dados_cot, data_fmt, data_iso, 
             <a href="{LINK_KIWIFY_1}" target="_blank" style="background:#ef4444; color:#fff; padding:0.5rem 1rem; border-radius:8px; font-weight:800; text-decoration:none; font-size:0.82rem;">💎 Área VIP</a>
         </div>
     </header>
+    {barra_seguir_html()}
 
     <div class="ad-top">
         <script>atOptions={{'key':'06959dfe796ac17610a3027d9ede544f','format':'iframe','height':90,'width':728,'params':{{}}}};</script>
@@ -1532,6 +1530,7 @@ def gerar_pagina_dolar_hoje(dados_cot, data_fmt, data_iso, ano_fmt, lista_faqs, 
             <a href="{LINK_KIWIFY_1}" target="_blank" style="background:#ef4444; color:#fff; padding:0.5rem 1rem; border-radius:8px; font-weight:800; text-decoration:none; font-size:0.82rem;">💎 Área VIP</a>
         </div>
     </header>
+    {barra_seguir_html()}
     <main class="container">
         <div class="hero-dolar">
             <span style="background:#10b981; color:#03060c; padding:4px 12px; border-radius:20px; font-size:0.72rem; font-weight:900;">💵 CÂMBIO COMERCIAL AO VIVO</span>
@@ -2168,6 +2167,8 @@ def fetch_rss_massa():
                     tit_el = item.find("title")
                     link_el = item.find("link")
                     desc_el = item.find("description")
+                    pub_el = item.find("pubDate")
+                    data_pub = (pub_el.text or "").strip() if pub_el is not None else ""
                     titulo = (tit_el.text or "").strip() if tit_el is not None else ""
                     link = (link_el.text or "#").strip() if link_el is not None else "#"
                     desc_html = (desc_el.text or "") if desc_el is not None else ""
@@ -2184,7 +2185,7 @@ def fetch_rss_massa():
                             "img": img_url,
                             "url": link,
                             "source": f_cfg["source"],
-                            "date": "Hoje",
+                            "date": data_pub or "Hoje",
                             "categoria": f_cfg["cat"]
                         })
         except Exception as e:
@@ -2429,6 +2430,7 @@ def gerar_hub_ia(todas_noticias, dados_cot, cotacoes_html, data_fmt, data_iso, a
             <a href="{LINK_KIWIFY_1}" target="_blank" style="background:#ef4444; color:#fff; padding:0.5rem 1rem; border-radius:8px; font-weight:800; text-decoration:none; font-size:0.82rem;">💎 Área VIP</a>
         </div>
     </header>
+    {barra_seguir_html()}
 
     <div class="ad-top">
         <script>atOptions={{'key':'06959dfe796ac17610a3027d9ede544f','format':'iframe','height':90,'width':728,'params':{{}}}};</script>
@@ -2612,6 +2614,7 @@ def gerar_pagina_cotacoes(dados_cot, cotacoes_html, data_fmt, data_iso, ano_fmt,
             <a href="{LINK_KIWIFY_1}" target="_blank" style="background:#ef4444; color:#fff; padding:0.5rem 1rem; border-radius:8px; font-weight:800; text-decoration:none; font-size:0.82rem;">💎 Área VIP</a>
         </div>
     </header>
+    {barra_seguir_html()}
 
     <div class="ad-top">
         <script>atOptions={{'key':'06959dfe796ac17610a3027d9ede544f','format':'iframe','height':90,'width':728,'params':{{}}}};</script>
@@ -2809,6 +2812,7 @@ def gerar_paginas_programaticas(todas_noticias, dados_cot, data_fmt, data_iso, a
             <a href="{LINK_KIWIFY_1}" target="_blank" style="background:#ef4444; color:#fff; padding:0.5rem 1rem; border-radius:8px; font-weight:800; text-decoration:none; font-size:0.82rem;">💎 Área VIP</a>
         </div>
     </header>
+    {barra_seguir_html()}
 
     <div class="ad-top">
         <script>atOptions={{'key':'06959dfe796ac17610a3027d9ede544f','format':'iframe','height':90,'width':728,'params':{{}}}};</script>
@@ -2856,6 +2860,60 @@ def garantir_verificacao_google():
 # ==============================================================================
 # FLUXO PRINCIPAL DE GERAÇÃO DO ECOSSISTEMA V10.4 MASTER AUDITADA
 # ==============================================================================
+def _slug_materia(titulo):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", str(titulo or "materia")).encode("ascii", "ignore").decode()
+    t = re.sub(r"[^a-zA-Z0-9]+", "-", t).strip("-").lower()[:70].strip("-")
+    return t or "materia"
+
+def gerar_paginas_materias(todas_noticias, data_fmt):
+    """Pagina propria por materia (URL unica): onde o clique do reel pousa."""
+    os.makedirs("materia", exist_ok=True)
+    urls = []
+    for n in todas_noticias[:30]:
+        slug = _slug_materia(n.get("title"))
+        n["materia"] = f"materia/{slug}.html"
+        url_materia = URL_PORTAL_OFICIAL + n["materia"]
+        titulo = html.escape(str(n.get("title") or ""))
+        desc = html.escape(str(n.get("desc") or ""))
+        fonte = html.escape(str(n.get("source") or "Fonte original"))
+        img = html.escape(str(n.get("img") or ""), quote=True)
+        url_fonte = html.escape(str(n.get("url") or "#"), quote=True)
+        zap = "https://api.whatsapp.com/send?text=" + urllib.parse.quote(titulo + " " + url_materia + "?utm_source=whatsapp&utm_medium=share")
+        relacionadas = "".join(
+            f'<li><a href="{html.escape(o.get("materia","#"), quote=True).split("/")[-1]}">{html.escape(str(o.get("title") or ""))}</a></li>'
+            for o in todas_noticias[:6] if o is not n)
+        schema = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle",
+            "headline": str(n.get("title") or ""), "description": str(n.get("desc") or "")[:200],
+            "image": [str(n.get("img") or "")], "datePublished": str(n.get("date") or ""),
+            "author": {"@type": "Organization", "name": "TechNews PRO"},
+            "publisher": {"@type": "Organization", "name": "TechNews PRO"},
+            "mainEntityOfPage": url_materia}, ensure_ascii=False)
+        pagina = f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{titulo} | TechNews PRO</title>
+<meta name="description" content="{desc[:160]}">
+<link rel="canonical" href="{url_materia}">
+<meta property="og:type" content="article"><meta property="og:title" content="{titulo}">
+<meta property="og:description" content="{desc[:200]}"><meta property="og:image" content="{img}">
+<meta property="og:url" content="{url_materia}">
+<script type="application/ld+json">{schema}</script>{ga4_html()}
+<style>body{{font-family:system-ui,sans-serif;margin:0;background:#0b1220;color:#e5e7eb}}main{{max-width:760px;margin:0 auto;padding:1.2rem}}h1{{line-height:1.25}}img.capa{{width:100%;border-radius:14px}}a{{color:#38bdf8}}.meta{{color:#94a3b8;font-size:.9rem}}.btn{{display:inline-block;padding:.7rem 1.1rem;border-radius:999px;color:#fff;text-decoration:none;font-weight:800;margin:.3rem .3rem .3rem 0}}</style>
+</head><body>{barra_seguir_html()}<main>
+<p class="meta"><a href="../index.html">TechNews PRO</a> · {html.escape(str(n.get('categoria') or ''))} · Atualizado em {data_fmt}</p>
+<h1>{titulo}</h1><img class="capa" src="{img}" alt="{titulo}">
+<p>{desc}</p>
+<p class="meta">Fonte: {fonte}. Resumo e curadoria TechNews PRO.</p>
+<p><a class="btn" style="background:#b91c1c" href="{url_fonte}" target="_blank" rel="noopener noreferrer">Ler na fonte original</a>
+<a class="btn" style="background:#25d366" href="{zap}" target="_blank" rel="noopener">Compartilhar no WhatsApp</a></p>
+<h2>Continue lendo</h2><ul>{relacionadas}</ul>
+</main></body></html>"""
+        with open(os.path.join("materia", slug + ".html"), "w", encoding="utf-8") as f:
+            f.write(pagina)
+        urls.append(url_materia)
+    return urls
+
+
 def gerar_portal(apenas_site=False):
     brutas = []
     brutas.extend(fetch_devto_pt())
@@ -2870,7 +2928,15 @@ def gerar_portal(apenas_site=False):
     if len(todas_noticias) < 4:
         todas_noticias.extend(FALLBACK_NEWS)
     else:
-        random.shuffle(todas_noticias)
+        def _ts(n):
+            d = str(n.get("date") or "")
+            for fmt in ("%a, %d %b %Y %H:%M:%S %z", "%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d", "%d/%m/%Y"):
+                try:
+                    return datetime.strptime(d[:31].strip(), fmt).timestamp()
+                except Exception:
+                    continue
+            return 0
+        todas_noticias.sort(key=_ts, reverse=True)
 
     # 1. Escolhe uma notícia inédita de QUALQUER editoria para o Disparo Viral Omnichannel (Facebook/Telegram/OneSignal)
     noticia_social = escolher_noticia_inedita(todas_noticias)
@@ -2910,6 +2976,7 @@ def gerar_portal(apenas_site=False):
     cotacoes_html, dados_cot = obter_dados_cotacoes()
     tabela_futebol = obter_tabela_brasileirao()
     widget_futebol_html = gerar_widget_futebol_html(tabela_futebol)
+    urls_materias = gerar_paginas_materias(todas_noticias, data_fmt)
     noticias_json_str = json.dumps(todas_noticias, ensure_ascii=False).replace("</", "<\\/")
 
     exportar_api_publica_json(todas_noticias, dados_cot, tabela_futebol, data_iso)
@@ -2938,6 +3005,8 @@ def gerar_portal(apenas_site=False):
         .replace("{link_kiwify_2}", LINK_KIWIFY_2)
         .replace("{link_kiwify_3}", LINK_KIWIFY_3)
         .replace("{onesignal_id}", ONESIGNAL_APP_ID)
+        .replace("{barra_seguir}", barra_seguir_html())
+        .replace("{ga4}", ga4_html())
     )
 
     with open("index.html", "w", encoding="utf-8") as f:
@@ -2948,7 +3017,7 @@ def gerar_portal(apenas_site=False):
     gerar_pagina_dolar_hoje(dados_cot, data_fmt, data_iso, ano_fmt, lista_faqs, faq_section_html)
     gerar_pagina_futebol(tabela_futebol, todas_noticias, dados_cot, data_fmt, data_iso, ano_fmt, lista_faqs)
     urls_extras = gerar_paginas_programaticas(todas_noticias, dados_cot, data_fmt, data_iso, ano_fmt, lista_faqs)
-    gerar_sitemap_xml(urls_extras)
+    gerar_sitemap_xml(urls_extras + urls_materias)
     gerar_rss(todas_noticias)
     garantir_verificacao_google()
 
