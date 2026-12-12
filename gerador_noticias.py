@@ -443,7 +443,23 @@ HTML_TEMPLATE_INDEX = """<!DOCTYPE html>
             .feed-grid { grid-template-columns: 1fr; }
         }
     </style>
-{ga4}</head>
+{ga4}
+    <style id="tn-redesign-2026">
+    /* TechNews PRO redesign 2026-12-12: portal limpo, hierarquia de jornal */
+    body{font-family:'Inter',system-ui,sans-serif!important;letter-spacing:-.01em}
+    .tags-bar{opacity:.85;scrollbar-width:none}.tags-bar::-webkit-scrollbar{display:none}
+    .ad-banner-top{max-width:728px;margin:.8rem auto;opacity:.92}
+    .section-title{font-size:clamp(1.5rem,3.4vw,2.2rem)!important;font-weight:900!important;letter-spacing:-.03em;line-height:1.12}
+    .feed-grid{gap:1.4rem!important}
+    .news-card,.card{border-radius:18px!important;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease}
+    .news-card:hover,.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+    .news-card h3,.card h3{font-size:1.12rem!important;line-height:1.32!important;font-weight:800!important;letter-spacing:-.02em}
+    .faq-seo-section{display:none!important}
+    #exit-modal,#adblock-modal,#social-proof-toast{display:none!important}
+    .newsletter-box{border-radius:20px!important}
+    @media(max-width:640px){.section-title{font-size:1.45rem!important}.ad-banner-top{display:none}}
+    </style>
+</head>
 <body>
     <!-- SVG FILTERS (LIQUID GOOEY) -->
     <svg style="width:0;height:0;position:absolute;" aria-hidden="true">
@@ -2902,7 +2918,7 @@ def gerar_paginas_materias(todas_noticias, data_fmt):
 <meta property="og:description" content="{desc[:200]}"><meta property="og:image" content="{img}">
 <meta property="og:url" content="{url_materia}">
 <script type="application/ld+json">{schema}</script>{ga4_html()}
-<style>body{{font-family:system-ui,sans-serif;margin:0;background:#0b1220;color:#e5e7eb}}main{{max-width:760px;margin:0 auto;padding:1.2rem}}h1{{line-height:1.25}}img.capa{{width:100%;border-radius:14px}}a{{color:#38bdf8}}.meta{{color:#94a3b8;font-size:.9rem}}.btn{{display:inline-block;padding:.7rem 1.1rem;border-radius:999px;color:#fff;text-decoration:none;font-weight:800;margin:.3rem .3rem .3rem 0}}</style>
+<style>body{{font-family:system-ui,sans-serif;margin:0;background:#0b1220;color:#e5e7eb}}main{{max-width:760px;margin:0 auto;padding:1.4rem 1.2rem 3rem}}h1{{line-height:1.18;font-size:clamp(1.7rem,5vw,2.6rem);letter-spacing:-.03em}}main p{{font-size:1.08rem;line-height:1.75}}img.capa{{width:100%;border-radius:14px}}a{{color:#38bdf8}}.meta{{color:#94a3b8;font-size:.9rem}}.btn{{display:inline-block;padding:.7rem 1.1rem;border-radius:999px;color:#fff;text-decoration:none;font-weight:800;margin:.3rem .3rem .3rem 0}}</style>
 </head><body>{barra_seguir_html()}<main>
 <p class="meta"><a href="../index.html">TechNews PRO</a> · {html.escape(str(n.get('categoria') or ''))} · Atualizado em {data_fmt}</p>
 <h1>{titulo}</h1><img class="capa" src="{img}" alt="{titulo}">

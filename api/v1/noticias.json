@@ -3,11 +3,11 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-12T14:58:45-03:00",
+  "updated_at_brt": "2026-12-12T15:38:44-03:00",
   "market_rates": {
     "USD_BRL": 5.7445,
     "EUR_BRL": 6.1941,
-    "BTC_BRL": 276537.0
+    "BTC_BRL": 278809.0
   },
   "brasileirao_serie_a_top4": [
     {
@@ -82,6 +82,96 @@
       "materia": "materia/o-que-vem-a-seguir-para-a-agencia-de-desenvolvimento-espacial.html"
     },
     {
+      "title": "Programas de estágio e trainee para 2027 seguem com inscrições abertas; veja prazos",
+      "desc": "Corteva, Hydro e CSU Digital divulgaram o número de vagas; inscrições para seleções da FSB Holding e da Scania também terminam em dezembro",
+      "img": "https://veja.abril.com.br/wp-content/uploads/2026/02/GettyImages-1383549815.jpg?crop=1&resize=1212,909",
+      "url": "https://veja.abril.com.br/economia/programas-de-estagio-e-trainee-para-2027-seguem-com-inscricoes-abertas-veja-prazos/",
+      "source": "Abril.com.br",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/programas-de-estagio-e-trainee-para-2027-seguem-com-inscricoes-abertas.html"
+    },
+    {
+      "title": "Amazon 12.12: Bundle do Nintendo Switch 2 com Sports Resort está com 16% de desconto",
+      "desc": "Oferta exclusiva para assinantes Prime garante R$ 800 de desconto e inclui Nintendo Switch Sports Resort no pacote.",
+      "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-11-152620-1126x845.jpg",
+      "url": "https://www.hardware.com.br/hardware-indica/amazon-1212-bundle-nintendo-switch-2-sports-resort-desconto/",
+      "source": "Hardware.com.br",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/amazon-12-12-bundle-do-nintendo-switch-2-com-sports-resort-esta-com-16.html"
+    },
+    {
+      "title": "BYD recarrega carros elétricos em 12 minutos a −30 °C",
+      "desc": "Demonstração na cidade chinesa de Mohe coloca à prova a bateria Blade de segunda geração e a tecnologia de recarga de até 1,5 MW.",
+      "img": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/11/179305857-byd-bateria-blade-recarga-ultrarrapida-carros-eletricos-eletromobilidade-tecnologia-automotiva-3.jpg",
+      "url": "https://www.terra.com.br/mobilidade/byd-recarrega-carros-eletricos-em-12-minutos-a-30-c,2e4dd11ed6bf5c056babc8cd7fce7215ratqvfnk.html",
+      "source": "Terra.com.br",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/byd-recarrega-carros-eletricos-em-12-minutos-a-30-c.html"
+    },
+    {
+      "title": "Tesouro dos EUA ajuda Venezuela a regularizar quase US$ 3 bi em dívida com o BID, diz agência",
+      "desc": "O Departamento do Tesouro dos Estados Unidos concedeu nesta sexta-feira (11) um empréstimo de curto prazo à Venezuela para que o país regularizasse uma dívida de quase US$ 3 bilhões com o Banco Interamericano de Desenvolvimento...",
+      "img": "https://s2-valor.glbimg.com/dcq8yy4aTc9v7-0kWEnJRBJ2azw=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2023/s/Y/J9LkOXS1GuSxBKB8iJ6g/404991068.jpg",
+      "url": "https://valor.globo.com/mundo/noticia/2026/12/11/tesouro-dos-eua-ajuda-venezuela-a-pagar-quase-us-3-bi-em-dvida-com-o-bid-diz-agncia.ghtml",
+      "source": "Globo",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/tesouro-dos-eua-ajuda-venezuela-a-regularizar-quase-us-3-bi-em-divida.html"
+    },
+    {
+      "title": "Filipe Arges Cursage e a inteligência de mercado na indústria de lubrificantes",
+      "desc": "A capacidade de interpretar mudanças no comportamento dos consumidores e antecipar necessidades industriais tornou-se um componente estratégico para empresas que atuam em mercados de elevada complexidade tecnológica.",
+      "img": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png",
+      "url": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/11/filipe-arges-cursage-e-a-inteligencia-de-mercado-na-industria-de-lubrificantes-1.ghtml",
+      "source": "Globo",
+      "date": "2026-12-11",
+      "categoria": "Finanças",
+      "materia": "materia/filipe-arges-cursage-e-a-inteligencia-de-mercado-na-industria-de-lubri.html"
+    },
+    {
+      "title": "FromSoftware anuncia Armored Core: Prisoner’s Vigil com modo cooperativo e crossplay para 2027",
+      "desc": "Novo jogo promete ser o maior da história da franquia, com centenas de peças de personalização e uma narrativa com diferentes caminhos",
+      "img": "https://www.hardware.com.br/wp-content/uploads/2026/12/FromSoftware-anuncia-Armored-Core-Prisoners-Vigil-com-modo-cooperativo-e-crossplay-para-2027-1200x900.jpg",
+      "url": "https://www.hardware.com.br/games/fromsoftware-armored-core-prisoners-vigil/",
+      "source": "Hardware.com.br",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/fromsoftware-anuncia-armored-core-prisoners-vigil-com-modo-cooperativo.html"
+    },
+    {
+      "title": "HUAWEI WATCH 6 com IA para saúde chega ao Brasil no dia 12",
+      "desc": "A Huawei inicia neste sábado, 12 de dezembro, as vendas do HUAWEI WATCH 6 no mercado brasileiro. O novo smartwatch integra inteligência artificial (IA) aos recursos de monitoramento de saúde e bem-estar, oferecendo análises...",
+      "img": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png",
+      "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/11/huawei-watch-6-com-ia-para-saude-chega-ao-brasil-no-dia-12-1.ghtml",
+      "source": "Globo",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/huawei-watch-6-com-ia-para-saude-chega-ao-brasil-no-dia-12.html"
+    },
+    {
+      "title": "Startups: Meta exclui concorrente no WhatsApp enquanto expande o próprio agente de IA",
+      "desc": "Desenvolvedora do Instinct, avaliada em US$ 10 bilhões, prepara alternativas para manter o serviço ativo, enquanto a Meta amplia a presença do Muse em novos mercados The post Startups: Meta exclui concorrente no WhatsApp enquanto...",
+      "img": "https://www.infomoney.com.br/wp-content/uploads/2026/12/1320-X-768-29.webp",
+      "url": "https://startups.com.br/negocios/inteligencia-artificial/meta-bloqueia-instinct-no-whatsapp-enquanto-expande-o-proprio-agente-de-ia/",
+      "source": "Startups.com.br",
+      "date": "2026-12-11",
+      "categoria": "Finanças",
+      "materia": "materia/startups-meta-exclui-concorrente-no-whatsapp-enquanto-expande-o-propri.html"
+    },
+    {
+      "title": "Meta amplia Muse no WhatsApp enquanto bloqueia agentes de IA rivais",
+      "desc": "Meta amplia a distribuição do Muse, seu próprio agente de IA, em diferentes mercados, incluindo o Brasil",
+      "img": "https://olhardigital.com.br/wp-content/uploads/2026/12/whatsapp-3.jpg",
+      "url": "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/meta-amplia-muse-no-whatsapp-enquanto-bloqueia-agentes-de-ia-rivais/",
+      "source": "Olhardigital.com.br",
+      "date": "2026-12-11",
+      "categoria": "Tecnologia",
+      "materia": "materia/meta-amplia-muse-no-whatsapp-enquanto-bloqueia-agentes-de-ia-rivais.html"
+    },
+    {
       "title": "Dicas de segurança e planejamento para viajar sozinha",
       "desc": "Pesquisa do Ministério do Turismo revela que 60,6% das viajantes solo já vivenciaram situações de insegurança",
       "img": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/11/683277680-low-angle-woman-sunset-mountain-scaled.jpg",
@@ -90,96 +180,6 @@
       "date": "2026-12-11",
       "categoria": "Tecnologia",
       "materia": "materia/dicas-de-seguranca-e-planejamento-para-viajar-sozinha.html"
-    },
-    {
-      "title": "Bill Gates prevê ataques cibernéticos semanais com avanço da IA",
-      "desc": "Casos na DoorDash e na Suíça, além do uso da ferramenta ARTEX, ilustram como recursos de IA já entram em incidentes de segurança digital",
-      "img": "https://img.odcdn.com.br/wp-content/uploads/2026/12/bill-gates.jpg",
-      "url": "https://olhardigital.com.br/2026/12/11/seguranca/bill-gates-preve-ataques-ciberneticos-semanais-com-avanco-da-ia/",
-      "source": "Olhardigital.com.br",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/bill-gates-preve-ataques-ciberneticos-semanais-com-avanco-da-ia.html"
-    },
-    {
-      "title": "6 presentes de Natal para adolescentes difíceis de agradar",
-      "desc": "Confira seis ideias criativas e certeiras de presentes de Natal para agradar e surpreender os adolescentes da família",
-      "img": "https://claudia.abril.com.br/wp-content/uploads/2026/12/presentes-para-adolescentes-6.jpg?crop=1&resize=1212,909",
-      "url": "https://claudia.abril.com.br/lifestyle/presentes-de-natal-para-adolescentes-dificeis-de-agradar/",
-      "source": "Abril.com.br",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/6-presentes-de-natal-para-adolescentes-dificeis-de-agradar.html"
-    },
-    {
-      "title": "OpenAI cria primeira subsidiária na China continental",
-      "desc": "Movimento ocorre em meio à expansão da criadora do ChatGPT para o setor de eletrônicos de consumo",
-      "img": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-11T155509Z_1_LYNXMPEMBA1EX_RTROPTP_4_ANTHROPIC-OPENAI-CHINA_red.jpg",
-      "url": "https://www.infomoney.com.br/business/openai-cria-primeira-subsidiaria-na-china-continental/",
-      "source": "InfoMoney",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/openai-cria-primeira-subsidiaria-na-china-continental.html"
-    },
-    {
-      "title": "No Ceará, porto bate recordes e amplia as conexões do Nordeste com o mundo",
-      "desc": "Complexo do Pecém avança com ferrovia, data centers e hidrogênio verde, colocando o Ceará no centro de grandes projetos de infraestrutura",
-      "img": "https://i.metroimg.com/YaTzz_IoZfpQTa2ELH8bHl9TdrlFszxgxvH9X4SrO24/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/portodopecem05-1-1.jpg",
-      "url": "https://www.metropoles.com/conteudo-especial/porto-de-pecem-ceara",
-      "source": "Metropoles.com",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/no-ceara-porto-bate-recordes-e-amplia-as-conexoes-do-nordeste-com-o-mu.html"
-    },
-    {
-      "title": "Pacote tira contas do vermelho em 2027, mas não estanca alta da dívida pública",
-      "desc": "Projeções de XP e Morgan Stanley indicam equilíbrio ou superávit primário no próximo ano, mas cobram reformas estruturais para conter despesas e abrir espaço para queda dos juros.",
-      "img": "https://www.infomoney.com.br/wp-content/uploads/2026/12/img20261211110124930MED.jpg?fit=1000%2C667&quality=70&strip=all",
-      "url": "https://www.infomoney.com.br/economia/pacote-ajuste-fiscal-2027-divida-publica/",
-      "source": "InfoMoney",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/pacote-tira-contas-do-vermelho-em-2027-mas-nao-estanca-alta-da-divida.html"
-    },
-    {
-      "title": "Quem ganhou e quem perdeu no teste de fogo de Lula",
-      "desc": "Presidente e aliados colheram vitórias, mas não debelaram a principal ameaça ao próximo mandato",
-      "img": "https://veja.abril.com.br/wp-content/uploads/2025/05/Design-sem-nome-5.jpg?crop=1&resize=1212,909",
-      "url": "https://veja.abril.com.br/politica/quem-ganhou-e-quem-perdeu-no-teste-de-fogo-de-lula/",
-      "source": "Abril.com.br",
-      "date": "2026-12-11",
-      "categoria": "🏛️ Política",
-      "materia": "materia/quem-ganhou-e-quem-perdeu-no-teste-de-fogo-de-lula.html"
-    },
-    {
-      "title": "Quem ganhou e quem perdeu com as mudanças do Senado e da Câmara no pacote de ajuste fiscal",
-      "desc": "O governo conseguiu preservar parte das medidas previstas no pacote de ajuste fiscal, mas precisou fazer concessões importantes para viabilizar a aprovação no Congresso - e viu o impacto encolher.",
-      "img": "https://s2-valor.glbimg.com/XV5_9ai1pbe_KiSS-eT3HC7nhEQ=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2022/B/9/eTB7TPQzu126gshDCxvQ/52567426489-5155f499b0-k.jpg",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/11/quem-ganhou-e-quem-perdeu-com-as-mudancas-do-senado-e-da-camara-no-pacote-de-ajuste-fiscal.ghtml",
-      "source": "Globo",
-      "date": "2026-12-11",
-      "categoria": "🏛️ Política",
-      "materia": "materia/quem-ganhou-e-quem-perdeu-com-as-mudancas-do-senado-e-da-camara-no-pac.html"
-    },
-    {
-      "title": "CS55 PHEV: SUV da CAOA Changan se posiciona bem entre os híbridos",
-      "desc": "Com motorização híbrida plug-in flex, bom desempenho e tecnologia, SUV tem pacote forte para encarar o segmento de eletrificados no mercado nacional",
-      "img": "https://i0.statig.com.br/bancodeimagens/al/wu/rm/alwurm8tbls47ax202ytamsi2.jpg",
-      "url": "https://carros.ig.com.br/colunas/bene-gomes/2026-12-11/cs55-phev--suv-da-caoa-changan-se-posiciona-bem-entre-os-hibridos.html",
-      "source": "Ig.com.br",
-      "date": "2026-12-11",
-      "categoria": "Tecnologia",
-      "materia": "materia/cs55-phev-suv-da-caoa-changan-se-posiciona-bem-entre-os-hibridos.html"
-    },
-    {
-      "title": "Ajuste fiscal: veja as medidas previstas na PEC e o que mudou no texto",
-      "desc": "Texto estabelece gatilhos para conter despesas, altera regras de precatórios e muda limites para doações empresariais às campanhas",
-      "img": "https://i.metroimg.com/GOFLdB0nVARsUYmAbYHj-N1dOq-lhaJVDCw7-qZDqEM/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/camara-deputados-1.jpg",
-      "url": "https://www.metropoles.com/brasil/ajuste-fiscal-veja-as-medidas-previstas-na-pec-e-o-que-mudou-no-texto",
-      "source": "Metropoles.com",
-      "date": "2026-12-11",
-      "categoria": "🏛️ Política",
-      "materia": "materia/ajuste-fiscal-veja-as-medidas-previstas-na-pec-e-o-que-mudou-no-texto.html"
     },
     {
       "title": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
