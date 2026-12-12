@@ -442,6 +442,14 @@ HTML_TEMPLATE_INDEX = """<!DOCTYPE html>
             .hero-actions .cta-btn, .hero-actions .btn-outline { width: 100%; justify-content: center; }
             .feed-grid { grid-template-columns: 1fr; }
         }
+
+    /* v2 visivel: portal claro estilo jornal, mantendo vermelho da marca */
+    :root[data-theme="dark"]{--bg-color:#f8fafc!important;--card-bg:#ffffff!important;--text-main:#0f172a!important;--text-muted:#64748b!important;--neon:#b91c1c!important;--border:#e2e8f0!important;--glass:rgba(255,255,255,.96)!important}
+    body{background:#f8fafc!important;color:#0f172a!important}
+    header{background:#fff!important;border-bottom:4px solid #b91c1c!important;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+    .news-card,.card{background:#fff!important;border:1px solid #e2e8f0!important;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+    .section-title{color:#0f172a!important;border-left:6px solid #b91c1c;padding-left:.7rem}
+    .tags-bar a{color:#334155!important}
     </style>
 {ga4}
     <style id="tn-redesign-2026">
