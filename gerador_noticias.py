@@ -451,6 +451,16 @@ HTML_TEMPLATE_INDEX = """<!DOCTYPE html>
     .tn-follow-bar a{padding:.45rem .9rem!important;font-size:.85rem!important}
     .sidebar{position:sticky;top:1rem}
     ::-webkit-scrollbar{height:0;width:8px}
+
+    /* v4 cirurgia no topo: manchete na primeira tela */
+    .logo{font-size:1.7rem!important}
+    .logo-badge{display:none!important}
+    .nav-container{padding:.35rem 4%!important}
+    .nav-links{gap:.4rem!important}
+    .nav-links a,.nav-links button{padding:.35rem .7rem!important;font-size:.85rem!important}
+    .header-actions{padding:.3rem 4%!important}
+    .ad-banner-top{display:none!important}
+    .gooey-blob,.gooey-filter-layer{display:none!important}
     </style>
 {ga4}
     <style id="tn-redesign-2026">
