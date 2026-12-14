@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-13T23:52:25-03:00",
+  "updated_at_brt": "2026-12-14T20:50:08-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,94 +42,114 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Náutico anuncia três reforços para 2027 e confirma Derley como coordenador técnico",
-      "desc": "Náutico anuncia três reforços e apresenta Derley como coordenador técnico O Náutico anunciou três reforços para a temporada de 2027 neste domingo.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/b33a457a-c315-4502-853e-369ad892fb37-1536x864-1.webp",
-      "url": "https://www.gazetaesportiva.com/times/nautico/nautico-anuncia-reforcos-derley-coordenador-tecnico-2027/",
+      "title": "Ex-Palmeiras e Mirassol, Carlos Eduardo é anunciado pela Fúria Novorizontino",
+      "desc": "Ex-Palmeiras e Mirassol, Carlos Eduardo é anunciado pelo Fúria Novorizontino A Fúria Novorizontino anunciou na noite desta segunda-feira a contratação do atacante Carlos Eduardo , de 30 anos, ex-Palmeiras e Mirassol, como...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/HZiJYEkWoAEhvqN.webp",
+      "url": "https://www.gazetaesportiva.com/times/gremio-novorizontino/ex-palmeiras-e-mirassol-carlos-eduardo-e-anunciado-pelo-furia-novorizontino/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 14 Dec 2026 02:36:24 +0000",
+      "date": "Mon, 14 Dec 2026 23:43:51 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/nautico-anuncia-tres-reforcos-para-2027-e-confirma-derley-como-coorden.html"
+      "materia": "materia/ex-palmeiras-e-mirassol-carlos-eduardo-e-anunciado-pela-furia-novorizo.html"
     },
     {
-      "title": "“É o mais importante da carreira”, diz Guerrero sobre título pelo Alianza",
-      "desc": "\"É o mais importante da carreira\", diz Guerrero sobre título pelo Alianza O Alianza Lima , do veterano atacante Paolo Guerrero , sagrou-se neste domingo campeão peruano de futebol de 2026 ao vencer o arquirrival Universitario...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261214__E2EQ6EN__v1__HighRes__FblPerAlianzaUniversitario.webp",
-      "url": "https://www.gazetaesportiva.com/futebol/futebol-internacional/paolo-guerrero-titulo-alianza-lima-campeonato-peruano/",
+      "title": "Vitor Roque destaca desafios pessoais em temporada “quase perfeita” do Palmeiras e projeta 2027",
+      "desc": "Vitor Roque cita desafios em temporada \"quase perfeita\" do Palmeiras A temporada do Palmeiras terminou no último sábado com a queda na Copa Intercontinental da Fifa.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/12122026_cg_palmeiras_2421_141.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/vitor-roque-destaca-desafios-pessoais-em-temporada-quase-perfeita-do-palmeiras-e-projeta-2027/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 14 Dec 2026 02:27:31 +0000",
+      "date": "Mon, 14 Dec 2026 23:30:18 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/e-o-mais-importante-da-carreira-diz-guerrero-sobre-titulo-pelo-alianza.html"
+      "materia": "materia/vitor-roque-destaca-desafios-pessoais-em-temporada-quase-perfeita-do-p.html"
     },
     {
-      "title": "Livre no mercado, Rodrigo Caetano não será diretor do Corinthians",
-      "desc": "Corinthians descarta contratação de Rodrigo Caetano; saiba detalhes *Por Tiago Salazar Eleito para assumir a presidência do Corinthians em 2027, Sergio Janikian já trabalha na contratação de profissionais para compor o...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/54744590744-b3ac9eaa6d-k.jpg.avif",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-rodrigo-caetano-departamento-futebol/",
+      "title": "Filho de Lleyton Hewitt recebe convite para disputar o Aberto da Austrália",
+      "desc": "Filho de Lleyton Hewitt recebe convite para disputar o Aberto da Austrália O tenista australiano Cruz Hewitt, filho adolescente do ex-número um do mundo Lleyton Hewitt, recebeu nesta terça-feira (15, data local) um convite para...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/cruz-hewitt.webp",
+      "url": "https://www.gazetaesportiva.com/mais-esportes/tenis/cruz-hewitt-convite-aberto-australia/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 14 Dec 2026 02:19:07 +0000",
+      "date": "Mon, 14 Dec 2026 23:09:26 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/livre-no-mercado-rodrigo-caetano-nao-sera-diretor-do-corinthians.html"
+      "materia": "materia/filho-de-lleyton-hewitt-recebe-convite-para-disputar-o-aberto-da-austr.html"
     },
     {
-      "title": "Roberto Melo projeta reconstrução do Internacional: “Teremos decisões muito duras”",
-      "desc": "Roberto Melo projeta decisões duras para reconstruir o Internacional O presidente eleito do Internacional , Roberto Melo , afirmou que a nova gestão precisará tomar decisões duras para enfrentar o endividamento do clube...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/HZWiisgWgAAET-Z.webp",
-      "url": "https://www.gazetaesportiva.com/times/internacional/roberto-melo-decisoes-reconstrucao-internacional/",
+      "title": "Corinthians x Athletico-PR: veja onde assistir à final da Supercopa Sub-17",
+      "desc": "Corinthians x Athletico-PR: veja onde assistir à final da Supercopa Sub-17 Nesta terça-feira, o Corinthians enfrenta o Athletico-PR pela Supercopa sub-17.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/250736-1.webp",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-x-athletico-pr-veja-onde-assistir-a-final-da-supercopa-sub-17/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 14 Dec 2026 02:00:18 +0000",
+      "date": "Mon, 14 Dec 2026 23:00:22 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/roberto-melo-projeta-reconstrucao-do-internacional-teremos-decisoes-mu.html"
+      "materia": "materia/corinthians-x-athletico-pr-veja-onde-assistir-a-final-da-supercopa-sub.html"
     },
     {
-      "title": "Roger Machado é internado e passa por cateterismo após mal-estar",
-      "desc": "Roger Machado é internado e passa por cateterismo após mal-estar O técnico Roger Machado foi submetido a um procedimento de cateterismo no último sábado, em Porto Alegre , após apresentar um mal-estar .",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55267747272_11913cf3e4_o-Roger.webp",
-      "url": "https://www.gazetaesportiva.com/futebol/roger-machado-cateterismo-mal-estar/",
+      "title": "Real Zaragoza x Barcelona: veja as prováveis escalações e onde assistir ao jogo pela Copa do Rei",
+      "desc": "O Barcelona visita o Real Zaragoza nesta terça-feira, às 17h (de Brasília), no Ibercaja Estadio, pelos 16 avos de final da Copa do Rei. Confira onde assistir, as prováveis escalações e como chegam as equipes.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261208__D9WL72A__v1__HighRes__FblEurC1BarcelonaManCity.webp",
+      "url": "https://www.gazetaesportiva.com/times/barcelona/real-zaragoza-x-barcelona-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-pela-copa-do-rei/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 14 Dec 2026 01:21:01 +0000",
+      "date": "Mon, 14 Dec 2026 23:00:03 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/roger-machado-e-internado-e-passa-por-cateterismo-apos-mal-estar.html"
+      "materia": "materia/real-zaragoza-x-barcelona-veja-as-provaveis-escalacoes-e-onde-assistir.html"
     },
     {
-      "title": "Cobertura ao vivo: SpaceX lançará satélites para a Força Espacial para ajudar no rastreamento de alvos aéreos",
-      "desc": "A missão é a quarta em apoio ao programa Indicador de Alvos Móveis Aerotransportados Baseados no Espaço (SB-AMTI) da Força Espacial dos EUA.",
-      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Vertical.jpg",
-      "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+      "title": "Após conferência em Natal, IBGE fecha agenda anual com eventos no Rio e em Vitória",
+      "desc": "Após a CONFEST/CONFEGE, realizada no Rio Grande do Norte (8 a 10/12), com recordes de mesas, grupos de trabalho, oficinas, palestrantes e participantes, a última semana de eventos do ano do IBGE terá atividades em duas cidades...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/abertura/cof15.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49050-apos-conferencia-em-natal-ibge-fecha-agenda-anual-com-eventos-no-rio-brasilia-sao-paulo-e-vitoria.html",
+      "source": "IBGE Oficial",
+      "date": "14/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/apos-conferencia-em-natal-ibge-fecha-agenda-anual-com-eventos-no-rio-e.html"
+    },
+    {
+      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 14 a 18 de dezembro ",
+      "desc": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (14) a Agenda IBGE para a semana de 14 a 18 de dezembro de 2026.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Agenda-IBGE_HOME.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49037-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-14-a-18-de-dezembro.html",
+      "source": "IBGE Oficial",
+      "date": "14/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-14-a-1.html"
+    },
+    {
+      "title": "Prévia do lançamento: missões para SatNet, Starlink e Amazon Leo agendadas durante a movimentada semana de lançamento",
+      "desc": "Dez lançamentos orbitais e um lançamento suborbital estão programados para a semana de 14 de dezembro… A postagem Prévia do lançamento: missões para SatNet, Starlink e Amazon Leo agendadas durante a movimentada semana de...",
+      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-2.jpeg",
+      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
       "source": "SpaceTech",
       "date": "2026-12-14",
       "categoria": "Ciência",
-      "materia": "materia/cobertura-ao-vivo-spacex-lancara-satelites-para-a-forca-espacial-para.html"
+      "materia": "materia/previa-do-lancamento-missoes-para-satnet-starlink-e-amazon-leo-agendad.html"
     },
     {
-      "title": "O que está acontecendo na política espacial de 13 a 19 de dezembro de 2026",
-      "desc": "Aqui está a lista de eventos de política espacial do SpacePolicyOnline.com para a semana de 13 a 19 de dezembro de 2026 e qualquer visão que possamos oferecer sobre eles. A Câmara e o Senado estão em sessão […]",
-      "img": "https://spacepolicyonline.com/wp-content/uploads/2025/11/Mike-Johnson-official-photo-200x300.jpg",
-      "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/",
+      "title": "NASA convida a mídia para o lançamento do Starliner da Boeing",
+      "desc": "O credenciamento da mídia está agora aberto para o lançamento da missão Boeing Starliner-1 da NASA para a Estação Espacial Internacional.",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
       "source": "SpaceTech",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "categoria": "Ciência",
-      "materia": "materia/o-que-esta-acontecendo-na-politica-espacial-de-13-a-19-de-dezembro-de.html"
+      "materia": "materia/nasa-convida-a-midia-para-o-lancamento-do-starliner-da-boeing.html"
     },
     {
-      "title": "Cazaquistão adere aos acordos Artemis enquanto NASA atinge ano recorde de assinaturas",
-      "desc": "A República do Cazaquistão tornou-se no domingo o 79º signatário dos Acordos Artemis, expandindo a coligação de nações com ideias semelhantes que trabalham ao lado dos Estados Unidos para promover a exploração espacial segura e...",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg",
-      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "title": "SpaceX define próximo voo da Starship para domingo, com ajustes para receber reforço",
+      "desc": "\"O propulsor foi feito para pousar com pequenos resíduos.\"",
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954.jpg",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
       "source": "SpaceTech",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "categoria": "Ciência",
-      "materia": "materia/cazaquistao-adere-aos-acordos-artemis-enquanto-nasa-atinge-ano-recorde.html"
+      "materia": "materia/spacex-define-proximo-voo-da-starship-para-domingo-com-ajustes-para-re.html"
     },
     {
-      "title": "Starship Flight 16 conclui testes pré-voo quando o Booster 24 chega ao KSC",
-      "desc": "A SpaceX está pressionando para que o vôo 16 seja lançado antes do final do ano, com… A postagem Starship Flight 16 conclui testes pré-voo quando o Booster 24 chega ao KSC apareceu pela primeira vez em NASASpaceFlight.com.",
-      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-13-13-20-00-244.jpg",
-      "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+      "title": "Duas das próximas três missões privadas de astronautas da NASA não têm viagem para o espaço",
+      "desc": "Apenas a Vast Space garantiu transporte para sua missão na ISS.",
+      "img": "https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k.jpg",
+      "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
       "source": "SpaceTech",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "categoria": "Ciência",
-      "materia": "materia/starship-flight-16-conclui-testes-pre-voo-quando-o-booster-24-chega-ao.html"
+      "materia": "materia/duas-das-proximas-tres-missoes-privadas-de-astronautas-da-nasa-nao-tem.html"
     },
     {
       "title": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
@@ -160,26 +180,6 @@
       "date": "11/12/2026",
       "categoria": "Finanças",
       "materia": "materia/ipca-fica-em-0-36-em-novembro.html"
-    },
-    {
-      "title": "Espírito Santo realiza seminário \"Meu Parceiro, Meu Brasil, Nosso IBGE\" ",
-      "desc": "O estado do Espírito Santo recebe, no dia 14 de dezembro, o Seminário \"Meu Espírito Santo, Meu Brasil, Nosso IBGE\".",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_10/locales.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48374-espirito-santo-realiza-seminario-meu-parceiro-meu-brasil-nosso-ibge.html",
-      "source": "IBGE Oficial",
-      "date": "10/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/espirito-santo-realiza-seminario-meu-parceiro-meu-brasil-nosso-ibge.html"
-    },
-    {
-      "title": "Moradores de um em cada cinco domicílios do Brasil viajaram em 2025",
-      "desc": "Apesar da queda, destinos de sol e praia permaneceram como principal tipo de lazer - Foto: Licia Rubinstein/Agência IBGE Notícias Em 2025, foram registradas 21,5 milhões de viagens realizadas por moradores de domicílios...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_12/PNADTUR_LiciaRubinstein_Agencia.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48977-moradores-de-um-em-cada-cinco-domicilios-do-brasil-viajaram-em-2025.html",
-      "source": "IBGE Oficial",
-      "date": "10/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/moradores-de-um-em-cada-cinco-domicilios-do-brasil-viajaram-em-2025.html"
     },
     {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
@@ -282,64 +282,64 @@
       "materia": "materia/virginia-elege-vestido-luxuoso-para-festa-de-maria-alice-saiba-valor.html"
     },
     {
-      "title": "Jogo de construir pontes grátis: guia para iniciantes de PONTE SOB PRESSÃO (cores, materiais e três estrelas)",
-      "desc": "Se você procura um jogo de construir pontes grátis que rode direto no navegador, PONTE SOB PRESSÃO...",
-      "img": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flcb6o9mrio3yvqe3gwtv.jpg",
-      "url": "https://dev.to/antgamesai/jogo-de-construir-pontes-gratis-guia-para-iniciantes-de-ponte-sob-pressao-cores-materiais-e-tres-39nb",
+      "title": "Aspire no .NET: o que é e como começar",
+      "desc": "Entenda o Aspire no .NET: AppHost, ServiceDefaults, dashboard e um exemplo com o starter oficial, sem confundir desenvolvimento com produção.",
+      "img": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fzocate.li%2Fposts%2F2026%2Fnet-aspire-o-que-e-como-implementar%2Fimages%2Fcover_hu_5b608a38d67d320f.jpg",
+      "url": "https://dev.to/lzocate-li/aspire-no-net-o-que-e-e-como-comecar-4dk6",
       "source": "Dev.to Brasil",
-      "date": "Dec 12",
+      "date": "Dec 14",
       "categoria": "Tecnologia",
-      "materia": "materia/jogo-de-construir-pontes-gratis-guia-para-iniciantes-de-ponte-sob-pres.html"
+      "materia": "materia/aspire-no-net-o-que-e-e-como-comecar.html"
     },
     {
-      "title": "Uma lista de leitura gratuita de clássicos em português, com 12 linhas de Python (sem chave de API)",
-      "desc": "Ler livros de verdade é uma das melhores formas de aprender ou praticar um idioma. O difícil é achar...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2afpnlaosecy29wn39li.png",
-      "url": "https://dev.to/loapress/uma-lista-de-leitura-gratuita-de-classicos-em-portugues-com-12-linhas-de-python-sem-chave-de-api-2dhg",
+      "title": "Channels no .NET: filas, backpressure e cancelamento",
+      "desc": "Aprenda System.Threading.Channels no .NET: produtor-consumidor, backpressure, descarte, cancelamento e conclusão com exemplo e testes.",
+      "img": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fzocate.li%2Fposts%2F2026%2Fsystem-threading-channels%2Fimages%2Fcover_hu_383ac6a7bf131b98.jpg",
+      "url": "https://dev.to/lzocate-li/channels-no-net-filas-backpressure-e-cancelamento-53p8",
       "source": "Dev.to Brasil",
-      "date": "Dec 10",
+      "date": "Dec 14",
       "categoria": "Tecnologia",
-      "materia": "materia/uma-lista-de-leitura-gratuita-de-classicos-em-portugues-com-12-linhas.html"
+      "materia": "materia/channels-no-net-filas-backpressure-e-cancelamento.html"
     },
     {
-      "title": "Cache do navegador: o que é e como deixa seu site mais rápido",
-      "desc": "Transparência: artigo escrito pela equipe SOUINIHOSTING, empresa de hospedagem sediada no...",
-      "img": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fih63zu8s8ynu54to62jx.png",
-      "url": "https://dev.to/souinihosting/cache-do-navegador-o-que-e-e-como-deixa-seu-site-mais-rapido-4nhj",
+      "title": "ASP.NET Core: trate erros com ProblemDetails",
+      "desc": "Padronize erros em APIs ASP.NET Core com ProblemDetails e RFC 9457. Separe validação, conflitos e exceções, proteja dados e teste o contrato HTTP.",
+      "img": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fzocate.li%2Fposts%2F2026%2Ftratamento-erros-api-aspnet-core-problemdetails%2Fimages%2Fcover_hu_e0e66135ad97c127.jpg",
+      "url": "https://dev.to/lzocate-li/aspnet-core-trate-erros-com-problemdetails-1mke",
       "source": "Dev.to Brasil",
-      "date": "Dec 10",
+      "date": "Dec 14",
       "categoria": "Tecnologia",
-      "materia": "materia/cache-do-navegador-o-que-e-e-como-deixa-seu-site-mais-rapido.html"
+      "materia": "materia/asp-net-core-trate-erros-com-problemdetails.html"
     },
     {
-      "title": "Melhor Humanizador de Texto IA Grátis em Português + Limpador de Marca d'Água Unicode (2026)",
-      "desc": "Quem escreve artigos, trabalhos acadêmicos ou e-mails em português com apoio de ChatGPT ou Gemini...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff35w79wf8sl3kjghwpdz.png",
-      "url": "https://dev.to/voztune/melhor-humanizador-de-texto-ia-gratis-em-portugues-limpador-de-marca-dagua-unicode-2026-4kge",
+      "title": "5 perguntas antes de trocar de gerenciador de arquivos",
+      "desc": "Todo gerenciador de arquivos parece igual numa captura de tela. As diferenças aparecem no terceiro...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjq0jp40rtjs0i652yomd.png",
+      "url": "https://dev.to/_c5679ef7c86ab2dfdde7d/5-perguntas-antes-de-trocar-de-gerenciador-de-arquivos-3jnd",
       "source": "Dev.to Brasil",
-      "date": "Dec 12",
+      "date": "Dec 13",
       "categoria": "Tecnologia",
-      "materia": "materia/melhor-humanizador-de-texto-ia-gratis-em-portugues-limpador-de-marca-d.html"
+      "materia": "materia/5-perguntas-antes-de-trocar-de-gerenciador-de-arquivos.html"
     },
     {
-      "title": "Quanto custa abrir e manter uma LLC nos EUA em 2027 morando no Brasil ou em Portugal (50 estados auditados)",
-      "desc": "Auditamos as páginas oficiais de todos os 50 estados americanos e de Washington D.C., além dos preços...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F66fl8osl8klddf3lyrja.png",
-      "url": "https://dev.to/llcformation/quanto-custa-abrir-e-manter-uma-llc-nos-eua-em-2027-morando-no-brasil-ou-em-portugal-50-estados-2718",
+      "title": "Decalque de Tatuagem Térmico (203 vs 300 DPI): Como Converter Foto em Decalque 1:1 Sem Borrar no Papel Spirit",
+      "desc": "Transformar a foto de referência de um cliente — retrato realista, pet, leão, rosa escura ou traço...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffhddzhnxziqcwffyd7ug.png",
+      "url": "https://dev.to/scalpanalysis/decalque-de-tatuagem-termico-203-vs-300-dpi-como-converter-foto-em-decalque-11-sem-borrar-no-38d8",
       "source": "Dev.to Brasil",
-      "date": "Dec 4",
+      "date": "Dec 13",
       "categoria": "Tecnologia",
-      "materia": "materia/quanto-custa-abrir-e-manter-uma-llc-nos-eua-em-2027-morando-no-brasil.html"
+      "materia": "materia/decalque-de-tatuagem-termico-203-vs-300-dpi-como-converter-foto-em-dec.html"
     },
     {
-      "title": "Squads Remotas e a Fadiga de Reuniões: como estimar backlogs sem passar horas em chamadas",
-      "desc": "Como otimizar reuniões de estimativa em times distribuídos eliminando atrito de ferramentas e focando em divergências reais.",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm9yjj4t03a5nxrts0vi2.png",
-      "url": "https://dev.to/geekecia/squads-remotas-e-a-fadiga-de-reunioes-como-estimar-backlogs-sem-passar-horas-em-chamadas-b6p",
+      "title": "Código de convite do Muse (Meta): como resgatar 1 bilhão de tokens em 48h — passo a passo",
+      "desc": "O Muse é o agente pessoal de IA da Meta: ele navega na web, cria páginas e vídeos, organiza agenda e...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuhkv61vqupvbkcx5yvbb.png",
+      "url": "https://dev.to/brunaojr13-dev/codigo-de-convite-do-muse-meta-como-resgatar-1-bilhao-de-tokens-em-48h-passo-a-passo-30ek",
       "source": "Dev.to Brasil",
-      "date": "Nov 24",
+      "date": "Dec 13",
       "categoria": "Tecnologia",
-      "materia": "materia/squads-remotas-e-a-fadiga-de-reunioes-como-estimar-backlogs-sem-passar.html"
+      "materia": "materia/codigo-de-convite-do-muse-meta-como-resgatar-1-bilhao-de-tokens-em-48h.html"
     }
   ]
 }
