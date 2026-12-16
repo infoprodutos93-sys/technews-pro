@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-15T14:31:53-03:00",
+  "updated_at_brt": "2026-12-16T05:15:25-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -39,97 +39,147 @@
       "vitorias": 18
     }
   ],
-  "total_articles": 25,
+  "total_articles": 30,
   "articles": [
     {
-      "title": "Luis Enrique projeta final contra o Mamelodi Sundowns: “Temos que ter cuidado”",
-      "desc": "O técnico do PSG, Luis Enrique, espera um duelo difícil na final da Copa Intercontinental de 2026 contra o Mamelodi Sundowns após analisar a vitória da equipe sobre o Palmeiras na semifinal.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/d6cqrnh3-1920Luis-Enrique.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/copa-intercontinental/luis-enrique-projeta-final-contra-o-mamelodi-sundowns-temos-que-ter-cuidado/",
+      "title": "Santos vê cenário positivo para renovação de quarteto e prega cautela com Gabigol",
+      "desc": "Santos avança por renovações e adota cautela com Gabigol O Santos intensificou as movimentações para preservar a base do elenco que conquistou a classificação para a fase preliminar da Copa Libertadores.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55578092279_6f3da4d88f_3k.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-quarteto-gabigol-2027/",
       "source": "Gazeta Esportiva",
-      "date": "Tue, 15 Dec 2026 17:29:52 +0000",
+      "date": "Wed, 16 Dec 2026 08:00:18 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/luis-enrique-projeta-final-contra-o-mamelodi-sundowns-temos-que-ter-cu.html"
+      "materia": "materia/santos-ve-cenario-positivo-para-renovacao-de-quarteto-e-prega-cautela.html"
     },
     {
-      "title": "Messi é eleito melhor jogador da MLS pelo terceiro ano consecutivo",
-      "desc": "Lionel Messi foi eleito o Jogador Mais Valioso (MVP) da MLS pela terceira temporada consecutiva, estabelecendo um recorde inédito na história da liga norte-americana.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/HYs5L1dXAAAmCqJ.webp",
-      "url": "https://www.gazetaesportiva.com/messi/messi-conquista-terceiro-mvp-consecutivo-da-mls-e-faz-historia/",
+      "title": "Justiça marca julgamento de Janikian, e Corinthians pode ter nova eleição",
+      "desc": "Justiça marca julgamento de Janikian, e Corinthians pode ter nova eleição O Corinthians pode ter novas eleições presidenciais caso Sergio Janikian seja novamente condenado em segunda instância por crime contra a ordem tributária.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/17959108599ef2ed4b7fd2c810847ffa5fa85bce38.webp",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-novas-eleicoes-condenacao-sergio-janikian/",
       "source": "Gazeta Esportiva",
-      "date": "Tue, 15 Dec 2026 17:06:46 +0000",
+      "date": "Wed, 16 Dec 2026 07:00:46 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/messi-e-eleito-melhor-jogador-da-mls-pelo-terceiro-ano-consecutivo.html"
+      "materia": "materia/justica-marca-julgamento-de-janikian-e-corinthians-pode-ter-nova-eleic.html"
     },
     {
-      "title": "Messi celebra terceiro prêmio seguido de MVP da MLS",
-      "desc": "Astro do Inter Miami, Lionel Messi agradece aos companheiros, ao clube e à torcida após conquistar seu terceiro prêmio consecutivo de melhor jogador da MLS.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/ejfli3ze-1920mss.webp",
-      "url": "https://www.gazetaesportiva.com/messi/messi-celebra-terceiro-premio-seguido-de-mvp-da-mls/",
+      "title": "Corinthians bate Flamengo de virada e vence a sexta seguida pelo NBB",
+      "desc": "Corinthians bate Flamengo de virada e chega à sexta vitória consecutiva no NBB O Corinthians venceu o Flamengo por 82 a 80 nesta terça-feira, no Maracanãzinho, no Rio de Janeiro, pela 10ª rodada do Novo Basquete Brasil (NBB)...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/776120-Flamengo-x-Corinthians-NBB-Basquete-Maracanazinho-15-12-2026-Foto_-Julliana-Nascimento-_-CRF-768x960-1.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/corinthians-vence-flamengo-virada-sexta-vitoria-seguida-nbb/",
       "source": "Gazeta Esportiva",
-      "date": "Tue, 15 Dec 2026 16:56:09 +0000",
+      "date": "Wed, 16 Dec 2026 03:06:14 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/messi-celebra-terceiro-premio-seguido-de-mvp-da-mls.html"
+      "materia": "materia/corinthians-bate-flamengo-de-virada-e-vence-a-sexta-seguida-pelo-nbb.html"
     },
     {
-      "title": "Iraola confirma desfalques de Van Dijk e Gravenberch na Copa da Liga",
-      "desc": "O técnico do Liverpool, Andoni Iraola, confirma que Virgil van Dijk e Ryan Gravenberch estão fora das quartas de final da Copa da Liga Inglesa contra o Bournemouth.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/k1whl9t0-1920Iraola.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/premier-league/iraola-confirma-desfalques-de-van-dijk-e-gravenberch-na-copa-da-liga/",
+      "title": "Mackenzie supera Londrina e chega à quarta vitória consecutiva na Superliga Feminina",
+      "desc": "Mackenzie vence Londrina e chega à quarta vitória consecutiva na Superliga Feminina Nesta terça-feira, o Mackenzie venceu o Londrina por 3 sets a 0 , com parciais de 25/20, 25/18 e 25/23 , no Ginásio de Esportes Moringão, em...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_958901746_18659884729013024_6011033119324749782_n.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/superliga-feminina-de-volei/mackenzie-vence-londrina-quarta-vitoria-seguida-superliga-feminina/",
       "source": "Gazeta Esportiva",
-      "date": "Tue, 15 Dec 2026 16:42:18 +0000",
+      "date": "Wed, 16 Dec 2026 02:47:03 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/iraola-confirma-desfalques-de-van-dijk-e-gravenberch-na-copa-da-liga.html"
+      "materia": "materia/mackenzie-supera-londrina-e-chega-a-quarta-vitoria-consecutiva-na-supe.html"
     },
     {
-      "title": "2026: o ano em que o tênis aprendeu a sentir falta de Alcaraz e Sinner",
-      "desc": "2026: o ano em que o tênis aprendeu a sentir falta de Alcaraz e Sinner Apenas um confronto entre o espanhol Carlos Alcaraz e o italiano Jannik Sinner em todo o ano de 2026 resume com clareza uma temporada de tênis em declínio...",
-      "img": "https://static.gazetaesportiva.com/uploads/2025/07/sinner_alcaraz_130725.webp",
-      "url": "https://www.gazetaesportiva.com/mais-esportes/tenis/2026-o-ano-em-que-o-tenis-aprendeu-a-sentir-falta-de-alcaraz-e-sinner/",
+      "title": "Hamilton lamenta saída de Vasseur da Ferrari: “Sempre serei grato”",
+      "desc": "Hamilton lamenta saída de Vasseur da Ferrari: “Sempre serei grato” Um dia após a saída de Frédéric Vasseur do comando da Ferrari, o piloto britânico Lewis Hamilton afirmou que “sempre” será grato ao francês “por ter acreditado”...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261214__E2FF263__v1__HighRes__FilesAutoPrixF1VasseurFerrari.webp",
+      "url": "https://www.gazetaesportiva.com/motor/formula-1/hamilton-agradece-vasseur-apos-saida-da-ferrari/",
       "source": "Gazeta Esportiva",
-      "date": "Tue, 15 Dec 2026 16:41:35 +0000",
+      "date": "Wed, 16 Dec 2026 02:15:50 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/2026-o-ano-em-que-o-tenis-aprendeu-a-sentir-falta-de-alcaraz-e-sinner.html"
+      "materia": "materia/hamilton-lamenta-saida-de-vasseur-da-ferrari-sempre-serei-grato.html"
     },
     {
-      "title": "Garça-grande na NASA Kennedy",
-      "desc": "Uma garça-grande voa em 24 de novembro de 2026, sobre os pântanos do Merritt Island Wildlife Refuge. O refúgio faz fronteira com o Centro Espacial Kennedy da NASA, na Flórida.",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
-      "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+      "title": "As instalações de testes e lançamento de Alcaraz, no valor de 220 milhões de euros, em Espanha, são mais ambição do que realidade?",
+      "desc": "No início de dezembro, o governo regional de Castela-La Mancha anunciou o seu apoio a uma proposta de instalação de testes e lançamento de 220 milhões de euros no interior de Espanha.",
+      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Is-Spains-220M-Euro-Alcaraz-Testing-and-Launch-Facility-More-Ambition-than-Reality.webp",
+      "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
       "source": "SpaceTech",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "categoria": "Ciência",
-      "materia": "materia/garca-grande-na-nasa-kennedy.html"
+      "materia": "materia/as-instalacoes-de-testes-e-lancamento-de-alcaraz-no-valor-de-220-milho.html"
     },
     {
-      "title": "Protegido: o próximo salto gigante da indústria espacial começa em Purdue",
-      "desc": "Não há trecho porque esta é uma postagem protegida. A postagem Protegida: o próximo salto gigante da indústria espacial começa em Purdue apareceu pela primeira vez em SpaceNews.",
-      "img": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/PodcastEp107-AstronautPanel-16x9-Hero.jpg?fit=1024%2C576&ssl=1",
-      "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+      "title": "APOD: 2026, 16 de dezembro – LBN 777: a Nebulosa Águia Bebê",
+      "desc": "APOD Science APOD APOD: 2026 16 de dezembro – LBN… Arquivo APOD de hoje Índice de envios Pesquisar Calendário RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
       "source": "SpaceTech",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "categoria": "Ciência",
-      "materia": "materia/protegido-o-proximo-salto-gigante-da-industria-espacial-comeca-em-purd.html"
+      "materia": "materia/apod-2026-16-de-dezembro-lbn-777-a-nebulosa-aguia-bebe.html"
     },
     {
-      "title": "Tantos satélites, tão poucos foguetes: 6 ideias para resolver a crise de lançamento",
-      "desc": "Apesar do excesso de satélites, ninguém está pronto para substituir a SpaceX.",
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1753423348.jpg",
-      "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+      "title": "Aqua Satellite Eyes Incêndios em Punjab",
+      "desc": "A mudança de órbita do satélite envelhecido proporcionou um vislumbre incomum dos incêndios agrícolas no final da tarde no norte da Índia.",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg",
+      "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
       "source": "SpaceTech",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "categoria": "Ciência",
-      "materia": "materia/tantos-satelites-tao-poucos-foguetes-6-ideias-para-resolver-a-crise-de.html"
+      "materia": "materia/aqua-satellite-eyes-incendios-em-punjab.html"
     },
     {
-      "title": "Multimídia: NASA encontra novas estruturas nos limites do sistema solar",
-      "desc": "Durante os primeiros seis meses de sua missão, o IMAP (Interstellar Mapping and Acceleration Probe) da NASA encontrou novas estruturas e detalhes sobre o formato da heliosfera — a bolha gigante em forma de biruta criada pelo Sol...",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg",
-      "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "title": "ESA toma “decisão histórica” para futuros voos espaciais",
+      "desc": "Numa “decisão histórica”, os 23 Estados-Membros da Agência Espacial Europeia concordaram hoje em desenvolver a sua própria capacidade para colocar astronautas no espaço e realizar outros voos espaciais humanos e robóticos […]",
+      "img": "https://spacepolicyonline.com/wp-content/uploads/2026/12/ESA-IMM26-press-release-300x166.jpg",
+      "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
       "source": "SpaceTech",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "categoria": "Ciência",
-      "materia": "materia/multimidia-nasa-encontra-novas-estruturas-nos-limites-do-sistema-solar.html"
+      "materia": "materia/esa-toma-decisao-historica-para-futuros-voos-espaciais.html"
+    },
+    {
+      "title": "Brasil registra queda no abate de bovinos no 3º trimestre e recorde no de suínos e frangos",
+      "desc": "No 3º trimestre de 2026, foram abatidas 9,82 milhões de cabeças de bovinos, valor que representa queda de 13,4% em relação ao mesmo período em 2025 e de 9,1% na comparação com o 2° trimestre de 2026.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/releases/TriPecuaria_Release.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49058-brasil-registra-queda-no-abate-de-bovinos-no-3-trimestre-e-recorde-no-de-suinos-e-frangos.html",
+      "source": "IBGE Oficial",
+      "date": "15/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/brasil-registra-queda-no-abate-de-bovinos-no-3o-trimestre-e-recorde-no.html"
+    },
+    {
+      "title": "Abate de bovinos recua no 3º trimestre, enquanto suínos e frangos atingem recorde da série histórica",
+      "desc": "No terceiro trimestre de 2026, 9,82 milhões de cabeças de bovinos foram abatidas, queda de 13,4% na base de comparação anual - Foto: Licia Rubinstein/Agência IBGE Notícias No terceiro trimestre de 2026, 9,82 milhões de cabeças de...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_economicas/2026_12/TriPecuaria_HOME_LiciaRubinstein.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49059-abate-de-bovinos-recua-no-3-trimestre-enquanto-suinos-e-frangos-atingem-recorde-da-serie-historica.html",
+      "source": "IBGE Oficial",
+      "date": "15/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/abate-de-bovinos-recua-no-3o-trimestre-enquanto-suinos-e-frangos-ating.html"
+    },
+    {
+      "title": "Segundo prognóstico indica queda de 2% na safra de 2027, totalizando 348, 9 milhões de toneladas",
+      "desc": "Nova estimativa representa avanço de 0,6% ante o primeiro prognóstico - Foto: Roberto Kazuhiko/Embrapa A safra nacional de grãos (cereais, leguminosas e oleaginosas) para 2027 deve somar 348,9 milhões de toneladas.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_economicas/2026_12/soja_Embrapa_Roberto-Kazuhiko.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49062-segundo-prognostico-indica-queda-de-2-na-safra-de-2027-totalizando-348-9-milhoes-de-toneladas.html",
+      "source": "IBGE Oficial",
+      "date": "15/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/segundo-prognostico-indica-queda-de-2-na-safra-de-2027-totalizando-348.html"
+    },
+    {
+      "title": "IBGE prevê safra de 348,9 milhões de toneladas para 2027, queda de 2,0% frente a 2026",
+      "desc": "O segundo prognóstico da produção nacional de grãos (cereais, leguminosas e oleaginosas) para 2027 realizado pelo IBGE indica uma safra de 348,9 milhões de toneladas, declínio de 2,0% em relação a 2026 (ou 7,0 milhões de...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/releases/LSPA_Release.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49060-ibge-preve-safra-de-348-9-milhoes-de-toneladas-para-2027-queda-de-2-0-frente-a-2026.html",
+      "source": "IBGE Oficial",
+      "date": "15/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/ibge-preve-safra-de-348-9-milhoes-de-toneladas-para-2027-queda-de-2-0.html"
+    },
+    {
+      "title": "Após conferência em Natal, IBGE fecha agenda anual com eventos no Rio e em Vitória",
+      "desc": "Após a CONFEST/CONFEGE, realizada no Rio Grande do Norte (8 a 10/12), com recordes de mesas, grupos de trabalho, oficinas, palestrantes e participantes, a última semana de eventos do ano do IBGE terá atividades em duas cidades...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/abertura/cof15.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49050-apos-conferencia-em-natal-ibge-fecha-agenda-anual-com-eventos-no-rio-brasilia-sao-paulo-e-vitoria.html",
+      "source": "IBGE Oficial",
+      "date": "14/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/apos-conferencia-em-natal-ibge-fecha-agenda-anual-com-eventos-no-rio-e.html"
     },
     {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
