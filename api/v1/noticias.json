@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-17T00:50:47-03:00",
+  "updated_at_brt": "2026-12-17T09:03:11-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -39,147 +39,97 @@
       "vitorias": 18
     }
   ],
-  "total_articles": 30,
+  "total_articles": 25,
   "articles": [
     {
-      "title": "Jair Ventura projeta reformulação de até 80% do elenco do Inter para 2027",
-      "desc": "Jair Ventura projeta reformulação de até 80% do elenco do Internacional para 2027 O técnico Jair Ventura chegou a Porto Alegre nesta quarta-feira e revelou que o Internacional deve passar por uma ampla reformulação no elenco...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/02/55067410353_2398bba557_o.webp",
-      "url": "https://www.gazetaesportiva.com/times/internacional/jair-ventura-projeta-reformulacao-de-ate-80-do-elenco-do-inter-para-2027/",
+      "title": "Iraola explica como Muñoz pode fazer a diferença atuando como centroavante do Liverpool",
+      "desc": "Iraola explica como Muñoz pode fazer a diferença atuando como centroavante do Liverpool Andoni Iraola, técnico do Liverpool FC, avaliou o impacto de Victor Muñoz na posição de centroavante após a vitória por 4 a 2 sobre o...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/k1whl9t0-1920Iraola.webp",
+      "url": "https://www.gazetaesportiva.com/times/liverpool/iraola-explica-como-munoz-pode-fazer-a-diferenca-atuando-como-centroavante-do-liverpool/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 17 Dec 2026 03:37:50 +0000",
+      "date": "Thu, 17 Dec 2026 11:50:16 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/jair-ventura-projeta-reformulacao-de-ate-80-do-elenco-do-inter-para-20.html"
+      "materia": "materia/iraola-explica-como-munoz-pode-fazer-a-diferenca-atuando-como-centroav.html"
     },
     {
-      "title": "Brasil terá duas etapas do Mundial de surfe pela primeira vez em 2027",
-      "desc": "Mundial de Surfe retorna a São Paulo após 35 anos e terá novo formato em 2027 O Brasil receberá duas etapas do Championship Tour (CT), principal circuito do surfe mundial, em uma mesma temporada pela primeira vez em 2027.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/20261214_wslbrasil_dudabairros_0278.webp",
-      "url": "https://www.gazetaesportiva.com/mais-esportes/surfe/mundial-surfe-2027-sao-paulo-novo-formato/",
+      "title": "Atlético de Madrid estreia na Copa do Rei com goleada por 5 a 0; confira os lances",
+      "desc": "Atlético estreia na Copa do Rei com goleada por 5 a 0; confira os lances Confira os melhores momentos da estreia do Atlético de Madrid na Copa do Rei 2026/27, com uma vitória expressiva por 5 a 0 sobre o Arosa, equipe da quarta...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Copa-do-R.webp",
+      "url": "https://www.gazetaesportiva.com/times/atletico-de-madrid/atletico-de-madrid-estreia-na-copa-do-rei-com-goleada-por-5-a-0-confira-os-lances/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 17 Dec 2026 03:25:29 +0000",
+      "date": "Thu, 17 Dec 2026 11:35:26 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/brasil-tera-duas-etapas-do-mundial-de-surfe-pela-primeira-vez-em-2027.html"
+      "materia": "materia/atletico-de-madrid-estreia-na-copa-do-rei-com-goleada-por-5-a-0-confir.html"
     },
     {
-      "title": "Osasco supera Brusque e conquista sétima vitória na Superliga feminina",
-      "desc": "Osasco supera Brusque e conquista sétima vitória na Superliga Feminina Na noite desta quarta-feira, o Osasco venceu o Brusque por 3 sets a 1, com parciais de 25/23, 15/25, 25/15 e 25/22, no Ginásio José Liberatti, pela 10ª...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/952327543_18662440966000878_637459070294460856_n-1-1.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/superliga-feminina-de-volei/osasco-vence-brusque-sobe-quarto-superliga-feminina/",
+      "title": "Valencia segue vivo na Copa do Rei após vitória sobre o Sant Andreu; confira",
+      "desc": "Valencia segue vivo na Copa do Rei após vitória sobre o Sant Andreu; confira Confira todos os gols da vitória do Valencia CF por 2 a 1 fora de casa sobre o UE Sant Andreu, resultado que garantiu a classificação para as oitavas...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Valen.webp",
+      "url": "https://www.gazetaesportiva.com/times/valencia/valencia-segue-vivo-na-copa-do-rei-apos-vitoria-sobre-o-sant-andreu-confira/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 17 Dec 2026 03:20:24 +0000",
+      "date": "Thu, 17 Dec 2026 11:12:19 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/osasco-supera-brusque-e-conquista-setima-vitoria-na-superliga-feminina.html"
+      "materia": "materia/valencia-segue-vivo-na-copa-do-rei-apos-vitoria-sobre-o-sant-andreu-co.html"
     },
     {
-      "title": "Ex-atacante da Inter de Milão assume seleção da Macedônia do Norte",
-      "desc": "Ex-atacante da Inter de Milão assume seleção da Macedônia do Norte O ex-atacante Goran Pandev é o novo técnico da seleção da Macedônia do Norte, anunciou a federação do país (FFM) nesta quarta-feira.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_653872718_18132097846527070_2833967773276347631_n.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/eurocopa/goran-pandev-tecnico-macedonia-do-norte/",
+      "title": "Alison dos Santos dita ritmo do esporte latino-americano em 2026",
+      "desc": "Alison dos Santos dita ritmo do esporte latino-americano em 2026 Alison dos Santos, o ‘Piu’, voou nos 400 metros com barreiras, Leyanis Pérez confirmou que é a nova rainha do salto triplo e Lucas Pinheiro Braathen conquistou o...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261217__E2J3363__v1__MidRes__FilesYearender2026AthleticsBra.webp",
+      "url": "https://www.gazetaesportiva.com/mais-esportes/destaques-esporte-latino-americano-2026/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 17 Dec 2026 02:03:20 +0000",
+      "date": "Thu, 17 Dec 2026 11:10:48 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/ex-atacante-da-inter-de-milao-assume-selecao-da-macedonia-do-norte.html"
+      "materia": "materia/alison-dos-santos-dita-ritmo-do-esporte-latino-americano-em-2026.html"
     },
     {
-      "title": "Cruzeiro vence a primeira, e Campinas dá adeus ao Mundial de Clubes",
-      "desc": "Cruzeiro conquista primeira vitória, e Campinas se despede do Mundial de Clubes de Vôlei Nesta quarta-feira, Sada Cruzeiro e Vôlei Renata Campinas entraram em quadra pela segunda rodada do Mundial de Clubes disputado na Polônia.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/dff2852a-36ab-43c9-9f51-a9a60e12c2dc.webp",
-      "url": "https://www.gazetaesportiva.com/mais-esportes/volei/cruzeiro-vence-a-primeira-e-campinas-da-adeus-ao-mundial-de-clubes/",
+      "title": "Filipe Luís pede foco ao Monaco para garantir liderança na Conference League",
+      "desc": "Filipe Luís pede foco ao Monaco para garantir liderança na Conference League O treinador brasileiro do Monaco pede concentração e respeito ao Lincoln Red Imps, de Gibraltar, adversário da equipe monegasca na última rodada da...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/10/116071844-monacos-brazilian-head-coach-filipe-luis-looks-on-during-the-french-l1-football-match.avif",
+      "url": "https://www.gazetaesportiva.com/times/monaco/filipe-luis-pede-foco-ao-monaco-para-garantir-lideranca-na-conference-league/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 17 Dec 2026 02:01:02 +0000",
+      "date": "Thu, 17 Dec 2026 11:01:21 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/cruzeiro-vence-a-primeira-e-campinas-da-adeus-ao-mundial-de-clubes.html"
+      "materia": "materia/filipe-luis-pede-foco-ao-monaco-para-garantir-lideranca-na-conference.html"
     },
     {
-      "title": "IBGE encerra coleta da Pesquisa Nacional de Saúde 2026 com mais de 140 mil domicílios visitados no país",
-      "desc": "O Instituto Brasileiro de Geografia e Estatística (IBGE) encerrou, nesta terça-feira (15), a etapa de entrevistas da Pesquisa Nacional de Saúde (PNS 2026).",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_06/pnstrei.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49113-ibge-encerra-coleta-da-pesquisa-nacional-de-saude-2026-com-mais-de-140-mil-domicilios-visitados-no-pais.html",
-      "source": "IBGE Oficial",
-      "date": "16/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/ibge-encerra-coleta-da-pesquisa-nacional-de-saude-2026-com-mais-de-140.html"
+      "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
+      "desc": "The Italian financial markets regulator CONSOB has temporarily suspended its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio and has requested additional information before...",
+      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Temporarily-Suspends-Review-of-ICEYEs-2-Billion-Euros-Avio-Takeover-Bid.webp",
+      "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
+      "source": "SpaceTech",
+      "date": "2026-12-17",
+      "categoria": "Ciência",
+      "materia": "materia/italian-regulator-suspends-review-of-iceyes-2-billion-avio-takeover-bi.html"
     },
     {
-      "title": "Portal do IBGE e do MPO reúne dados de 2,6 mil municípios das Rotas de Integração Sul-Americana",
-      "desc": "Tela inicial do portal Rotas de Integração Sul-Americana, que reúne dados do IBGE sobre os municípios das cinco rotas - Foto: Imagem: Reprodução/IBGE O IBGE e o Ministério do Planejamento e Orçamento (MPO) lançam nesta...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/geociencias/2026_12/caparota.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49092-portal-do-ibge-e-do-mpo-reune-dados-de-2-6-mil-municipios-das-rotas-de-integracao-sul-americana.html",
-      "source": "IBGE Oficial",
-      "date": "16/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/portal-do-ibge-e-do-mpo-reune-dados-de-2-6-mil-municipios-das-rotas-de.html"
+      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+      "desc": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+      "source": "SpaceTech",
+      "date": "2026-12-17",
+      "categoria": "Ciência",
+      "materia": "materia/apod-2026-december-17-geminids-between-winter-walnut-trees.html"
     },
     {
-      "title": "Mulheres gastaram 12 horas semanais a mais que os homens com trabalho doméstico e de cuidado em 2025",
-      "desc": "Mulheres pretas apresentaram a maior taxa de realização de trabalho doméstico não remunerado - Foto: Gabriel Frank/Pexels Em 2025, cerca de oito em cada dez pessoas de 14 anos ou mais de idade (80,5%) realizaram trabalho...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_12/capapnadoutras.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49093-mulheres-gastaram-12-horas-semanais-a-mais-que-os-homens-com-trabalho-domestico-e-de-cuidado-em-2025.html",
-      "source": "IBGE Oficial",
-      "date": "16/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/mulheres-gastaram-12-horas-semanais-a-mais-que-os-homens-com-trabalho.html"
+      "title": "Terra’s Parting Shot",
+      "desc": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20000224.jpg",
+      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "source": "SpaceTech",
+      "date": "2026-12-17",
+      "categoria": "Ciência",
+      "materia": "materia/terras-parting-shot.html"
     },
     {
-      "title": "IBGE passa a divulgar dados de calçadas, iluminação e arborização por trecho de rua",
-      "desc": "Recorte da área urbana de município com as faces de quadra em azul com rampa para cadeirante - CD2022 - Foto: Divulgação IBGE Calçadas, iluminação pública, arborização, pavimentação e outros seis itens da infraestrutura urbana do...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_12/capaentorno.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49089-ibge-passa-a-divulgar-dados-de-calcadas-iluminacao-e-arborizacao-por-trecho-de-rua.html",
-      "source": "IBGE Oficial",
-      "date": "16/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/ibge-passa-a-divulgar-dados-de-calcadas-iluminacao-e-arborizacao-por-t.html"
-    },
-    {
-      "title": "IBGE publica nova versão da Base Cartográfica Contínua do Estado do Rio de Janeiro ",
-      "desc": "Visão aproximada da BC25_RJ para a região compreendida entre os municípios do Rio de Janeiro e Niterói O Instituto Brasileiro de Geografia e Estatística (IBGE) publica nesta quarta-feira (16) a versão 2026 da Base Cartográfica...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/capario.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49069-ibge-publica-nova-versao-da-base-cartografica-continua-do-estado-do-rio-de-janeiro.html",
-      "source": "IBGE Oficial",
-      "date": "16/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/ibge-publica-nova-versao-da-base-cartografica-continua-do-estado-do-ri.html"
-    },
-    {
-      "title": "ESA desenvolverá transporte de tripulação em busca de maior autonomia espacial, busca novo uso para hardware Gateway",
-      "desc": "A Agência Espacial Europeia (ESA) recebeu um mandato político para começar a desenvolver seres humanos independentes… A postagem ESA desenvolverá transporte de tripulação em busca de maior autonomia espacial, busca novo uso para...",
+      "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+      "desc": "The European Space Agency (ESA) has received a political mandate to begin developing independent human…",
       "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Artist_s_impression_of_a_potential_European-led_orbital_station_2_3.png",
       "url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
       "source": "SpaceTech",
       "date": "2026-12-16",
       "categoria": "Ciência",
-      "materia": "materia/esa-desenvolvera-transporte-de-tripulacao-em-busca-de-maior-autonomia.html"
-    },
-    {
-      "title": "Atualização do Perseverance: trinta cientistas, dois mapas, uma borda de cratera",
-      "desc": "Escrito por Margaret Deahn, Ph.D. candidato na Purdue University 7 de dezembro de 2026 Em agosto de 2024, o rover Mars 2020 Perseverance da NASA começou a atravessar a borda da cratera Jezero.",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg",
-      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "source": "SpaceTech",
-      "date": "2026-12-16",
-      "categoria": "Ciência",
-      "materia": "materia/atualizacao-do-perseverance-trinta-cientistas-dois-mapas-uma-borda-de.html"
-    },
-    {
-      "title": "O Telescópio Espacial Romano da NASA revela suas primeiras imagens na próxima semana – e você pode reivindicar um pixel!",
-      "desc": "Resumo rápido: Clique aqui para as PRIMEIRAS IMAGENS de Roman!! Novas vistas extraordinárias: Com o seu amplo campo de visão, as novas vistas de Roman revelam o cosmos com detalhes panorâmicos de tirar o fôlego e nunca antes...",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png",
-      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-      "source": "SpaceTech",
-      "date": "2026-12-16",
-      "categoria": "Ciência",
-      "materia": "materia/o-telescopio-espacial-romano-da-nasa-revela-suas-primeiras-imagens-na.html"
-    },
-    {
-      "title": "MVPCU: a unidade de condicionamento de energia centralizada revolucionária",
-      "desc": "Projetado para suportar todo o espectro de plataformas de satélite, desde satélites SmallGEO de baixo custo e altamente adaptáveis até plataformas de telecomunicações BigGEO de grande escala, constelações multi-órbitas e...",
-      "img": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/AIRBUS_Blue.png?fit=1024%2C1024&ssl=1",
-      "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-      "source": "SpaceTech",
-      "date": "2026-12-16",
-      "categoria": "Ciência",
-      "materia": "materia/mvpcu-a-unidade-de-condicionamento-de-energia-centralizada-revoluciona.html"
+      "materia": "materia/esa-to-develop-crew-transport-in-search-of-increased-space-autonomy-se.html"
     },
     {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
