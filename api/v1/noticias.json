@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-18T00:05:36-03:00",
+  "updated_at_brt": "2026-12-18T08:44:55-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,68 +42,98 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Santos anuncia renovação de contrato com Everton Cebolinha até 2029",
-      "desc": "Santos anuncia renovação de contrato com Everton Cebolinha até 2029 O Santos anunciou nesta quinta-feira a renovação de contrato com o atacante Everton Cebolinha por mais três temporadas, até o fim de 2029.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55686222602_3dac5eccce_k.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/santos-anuncia-renovacao-de-contrato-com-everton-cebolinha-ate-2029/",
+      "title": "Terceiro título mundial do São Paulo completa 21 anos: relembre a festa!",
+      "desc": "Terceiro título mundial do São Paulo completa 21 anos: relembre a festa!",
+      "img": "https://static.gazetaesportiva.com/uploads/2020/12/1.webp",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/terceiro-titulo-mundial-do-tricolor-completa-21-anos-relembre-a-festa/",
       "source": "Gazeta Esportiva",
-      "date": "Fri, 18 Dec 2026 01:27:11 +0000",
+      "date": "Fri, 18 Dec 2026 11:17:22 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/santos-anuncia-renovacao-de-contrato-com-everton-cebolinha-ate-2029.html"
+      "materia": "materia/terceiro-titulo-mundial-do-sao-paulo-completa-21-anos-relembre-a-festa.html"
     },
     {
-      "title": "Abel celebra ano histórico do Palmeiras e projeta 2027: “Tudo terá de ser conquistado novamente”",
-      "desc": "Abel celebra ano histórico do Palmeiras e projeta 2027: “Tudo terá de ser conquistado novamente” Em publicação nas redes sociais, o técnico Abel Ferreira fez um balanço da temporada de 2026 do Palmeiras , marcada pela conquista...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Abel-Ferreira-scaled-aspect-ratio-512-320.webp",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/abel-celebra-ano-historico-do-palmeiras-e-projeta-2027-tudo-tera-de-ser-conquistado-novamente/",
+      "title": "Assista ao gol salvador de Milinković-Savić, para o Al-Hilal em meio à confusão na área do Abha",
+      "desc": "Assista ao gol salvador de Milinković-Savić, para o Al-Hilal em meio à confusão na área do Abha Assista ao gol salvador de Milinković-Savić, para o Al-Hilal em meio à confusão na área do Abha",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Milinkovic-S.webp",
+      "url": "https://www.gazetaesportiva.com/liga-saudita/assista-ao-gol-salvador-de-milinkovic-savic-para-o-al-hilal-em-meio-a-confusao-na-area-do-abha/",
       "source": "Gazeta Esportiva",
-      "date": "Fri, 18 Dec 2026 01:18:19 +0000",
+      "date": "Fri, 18 Dec 2026 11:03:50 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/abel-celebra-ano-historico-do-palmeiras-e-projeta-2027-tudo-tera-de-se.html"
+      "materia": "materia/assista-ao-gol-salvador-de-milinkovic-savic-para-o-al-hilal-em-meio-a.html"
     },
     {
-      "title": "NBB: Corinthians vence Botafogo, Flamengo supera Paulistano e União Corinthians bate São José",
-      "desc": "O Corinthians venceu o Botafogo e chegou à sétima vitória consecutiva no NBB. Flamengo e União Corinthians encerraram sequências negativas ao superarem Paulistano e São José, respectivamente.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/flamengo.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/nbb-corinthians-vence-botafogo-flamengo-supera-paulistano-e-uniao-corinthians-bate-sao-jose/",
+      "title": "Santos tem apenas dois remanescentes da última participação na Libertadores",
+      "desc": "Santos tem dois remanescentes da Libertadores de 2021 O retorno do Santos à Copa Libertadores evidenciará a profunda transformação pela qual o elenco alvinegro passou nos últimos anos.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/51147050889_c4e0ac0ebb_o.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/santos-remanescentes-libertadores-2021-elenco-2027/",
       "source": "Gazeta Esportiva",
-      "date": "Fri, 18 Dec 2026 01:00:29 +0000",
+      "date": "Fri, 18 Dec 2026 10:00:46 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/nbb-corinthians-vence-botafogo-flamengo-supera-paulistano-e-uniao-cori.html"
+      "materia": "materia/santos-tem-apenas-dois-remanescentes-da-ultima-participacao-na-liberta.html"
     },
     {
-      "title": "Netflix confirma compra dos direitos para os EUA das próximas duas Copas do Mundo",
-      "desc": "A Netflix adquiriu os direitos de transmissão das Copas do Mundo de 2030 e 2034 nos Estados Unidos. A plataforma exibirá todos os 104 jogos de cada edição.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261213__E2EA3E6__v1__HighRes__FblQatWcFifaU172026EspItaPodium.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/copa-do-mundo/netflix-confirma-compra-dos-direitos-para-os-eua-das-proximas-duas-copas-do-mundo/",
+      "title": "Convocação da Seleção Brasileira sub-20 desfalca Palmeiras no Paulista e na Copinha; entenda",
+      "desc": "Convocação da Seleção Brasileira sub-20 desfalca Palmeiras no Paulista e na Copinha O Palmeiras terá dois desfalques para o início da temporada de 2027 por conta da convocação da Seleção Brasileira sub-20 .",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/WhatsApp-Image-2026-12-17-at-19.06.08.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-selecao-sub-20-desfalques-paulista-copinha/",
       "source": "Gazeta Esportiva",
-      "date": "Fri, 18 Dec 2026 00:15:09 +0000",
+      "date": "Fri, 18 Dec 2026 10:00:26 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/netflix-confirma-compra-dos-direitos-para-os-eua-das-proximas-duas-cop.html"
+      "materia": "materia/convocacao-da-selecao-brasileira-sub-20-desfalca-palmeiras-no-paulista.html"
     },
     {
-      "title": "SpaceX coloca o primeiro impulsionador Starship na plataforma de lançamento da Flórida antes dos testes",
-      "desc": "A SpaceX transferiu o primeiro impulsionador da Starship construído para um lançamento na Flórida para o Complexo de Lançamento 39A do Centro Espacial Kennedy na manhã de quinta-feira, marcando a primeira vez que um...",
-      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
-      "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+      "title": "Arboleda pode deixar São Paulo como estrangeiro com mais jogos do clube no Brasileirão",
+      "desc": "Arboleda pode deixar São Paulo como estrangeiro com mais jogos do clube no Brasileirão O zagueiro Robert Arboleda pode encerrar sua trajetória no São Paulo deixando uma marca histórica no clube.",
+      "img": "https://static.gazetaesportiva.com/uploads/2025/06/54526770393_5538cc790f_o.webp",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/arboleda-sao-paulo-estrangeiro-mais-jogos-brasileirao/",
+      "source": "Gazeta Esportiva",
+      "date": "Fri, 18 Dec 2026 10:00:20 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/arboleda-pode-deixar-sao-paulo-como-estrangeiro-com-mais-jogos-do-club.html"
+    },
+    {
+      "title": "Atualização do Perseverance: O grafiteiro marciano",
+      "desc": "Escrito por Alex Jones, Ph.D. estudante do Imperial College London 18 de dezembro de 2026 Desde o pouso em 2021, o Perseverance tem usado sua confiável ferramenta de abrasão para expor superfícies rochosas frescas para os...",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg",
+      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
       "source": "SpaceTech",
       "date": "2026-12-18",
       "categoria": "Ciência",
-      "materia": "materia/spacex-coloca-o-primeiro-impulsionador-starship-na-plataforma-de-lanca.html"
+      "materia": "materia/atualizacao-do-perseverance-o-grafiteiro-marciano.html"
     },
     {
-      "title": "Everton goleia Fleetwood Town e enfrentará Manchester City na semifinal da Copa da Liga Inglesa",
-      "desc": "O Everton goleou o Fleetwood Town, da quarta divisão inglesa, por 4 a 0 e garantiu vaga na semifinal da Copa da Liga Inglesa, na qual enfrentará o Manchester City.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261217__E2VN66Z__v1__HighRes__776602349.webp",
-      "url": "https://www.gazetaesportiva.com/everton/everton-goleia-fleetwood-town-e-enfrentara-manchester-city-na-semifinal-da-copa-da-liga-inglesa/",
-      "source": "Gazeta Esportiva",
-      "date": "Thu, 17 Dec 2026 23:23:48 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/everton-goleia-fleetwood-town-e-enfrentara-manchester-city-na-semifina.html"
+      "title": "ESA cancela um módulo de gateway e explora o papel da superfície lunar para outro",
+      "desc": "A Agência Espacial Europeia fechou o contrato para o desenvolvimento do seu módulo de reabastecimento para o Lunar Gateway liderado pela NASA e está a explorar a possibilidade de reaproveitar o seu módulo de habitação para...",
+      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Cancels-One-Gateway-Module-and-Explores-Lunar-Surface-Role-for-Another.webp",
+      "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/",
+      "source": "SpaceTech",
+      "date": "2026-12-18",
+      "categoria": "Ciência",
+      "materia": "materia/esa-cancela-um-modulo-de-gateway-e-explora-o-papel-da-superficie-lunar.html"
+    },
+    {
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "desc": "APOD Science APOD APOD: 2026 18 de dezembro –… Arquivo APOD de hoje Índice de envios Pesquisar Calendário RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+      "source": "SpaceTech",
+      "date": "2026-12-18",
+      "categoria": "Ciência",
+      "materia": "materia/apod-2026-december-18-candidate-grb-lens-pair.html"
+    },
+    {
+      "title": "Uma visão dourada do planeta azul",
+      "desc": "Depois de voar ao redor da Terra, uma espaçonave ESCAPADE tirou fotos de despedida enquanto se dirigia para o Planeta Vermelho.",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+      "source": "SpaceTech",
+      "date": "2026-12-18",
+      "categoria": "Ciência",
+      "materia": "materia/uma-visao-dourada-do-planeta-azul.html"
     },
     {
       "title": "Lei da Mata Atlântica ganha mapa com detalhamento 20 vezes maior",
-      "desc": "Mangue na Barra do Rio, em Extremoz/RN, ecossistema associado abrangido pela Lei da Mata Atlântica - Foto: Liane Barreto Alves Pinheiro/IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulga hoje (17), em...",
+      "desc": "Mangue na Barra do Rio, em Extremoz/RN, ecossistema associado abrangido pela Lei da Mata Atlântica - Foto: Liane Barreto Alves Pinheiro/IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulga hoje (17), em parceria...",
       "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/geociencias/2026_12/mataatlcapa.jpg",
       "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49115-lei-da-mata-atlantica-ganha-mapa-com-detalhamento-20-vezes-maior.html",
       "source": "IBGE Oficial",
@@ -140,36 +170,6 @@
       "date": "17/12/2026",
       "categoria": "Finanças",
       "materia": "materia/ibge-lanca-novas-funcionalidades-da-rede-maregrafica-permanente-para-g.html"
-    },
-    {
-      "title": "Líderes da NASA, Gene Kranz, discutirão o controle da missão da base lunar",
-      "desc": "Durante um bate-papo ao lado da NASA, a NASA compartilhará a visão de apoiar a Base Lunar da agência e os programas Artemis às 10h30 EST na segunda-feira, 21 de dezembro, ao vivo do Centro Espacial Johnson da agência em Houston.",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg",
-      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-      "source": "SpaceTech",
-      "date": "2026-12-17",
-      "categoria": "Ciência",
-      "materia": "materia/lideres-da-nasa-gene-kranz-discutirao-o-controle-da-missao-da-base-lun.html"
-    },
-    {
-      "title": "Cobertura ao vivo: Foguete europeu Ariane 6 lançará satélite meteorológico em órbita polar",
-      "desc": "A missão é a segunda do primeiro par de satélites Metop de segunda geração. A decolagem de Kourou, na Guiana Francesa, está marcada para as 21h36. Horário de Kourou (19h36 EST / 0036 UTC).",
-      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
-      "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
-      "source": "SpaceTech",
-      "date": "2026-12-17",
-      "categoria": "Ciência",
-      "materia": "materia/cobertura-ao-vivo-foguete-europeu-ariane-6-lancara-satelite-meteorolog.html"
-    },
-    {
-      "title": "Ariane 6 lançará satélite meteorológico MetOp-SGB1",
-      "desc": "Em meio a uma semana movimentada para os voos espaciais europeus, o foguete Ariane 6 da Arianespace lançará o MetOp-SGB1 da EUMETSAT… A postagem Ariane 6 lançará o satélite meteorológico MetOp-SGB1 apareceu pela primeira vez em...",
-      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-sentinel-1d.jpg",
-      "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-      "source": "SpaceTech",
-      "date": "2026-12-17",
-      "categoria": "Ciência",
-      "materia": "materia/ariane-6-lancara-satelite-meteorologico-metop-sgb1.html"
     },
     {
       "title": "IBGE encerra coleta da Pesquisa Nacional de Saúde 2026 com mais de 140 mil domicílios visitados no país",
