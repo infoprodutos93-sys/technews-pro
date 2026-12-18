@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-17T18:37:16-03:00",
+  "updated_at_brt": "2026-12-18T00:05:36-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -39,57 +39,67 @@
       "vitorias": 18
     }
   ],
-  "total_articles": 29,
+  "total_articles": 30,
   "articles": [
     {
-      "title": "Internacional oferece Alan Patrick ao Corinthians em negociação por Gui Negão",
-      "desc": "Inter oferece Alan Patrick ao Corinthians em negociação por Gui Negão O Internacional está disposto a envolver o meia Alan Patrick na negociação pela contratação de Gui Negão, do Corinthians.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55447763700_efd57c9dce_k.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/internacional-alan-patrick-gui-negao-corinthians-troca/",
+      "title": "Santos anuncia renovação de contrato com Everton Cebolinha até 2029",
+      "desc": "Santos anuncia renovação de contrato com Everton Cebolinha até 2029 O Santos anunciou nesta quinta-feira a renovação de contrato com o atacante Everton Cebolinha por mais três temporadas, até o fim de 2029.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55686222602_3dac5eccce_k.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/santos-anuncia-renovacao-de-contrato-com-everton-cebolinha-ate-2029/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 17 Dec 2026 21:03:49 +0000",
+      "date": "Fri, 18 Dec 2026 01:27:11 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/internacional-oferece-alan-patrick-ao-corinthians-em-negociacao-por-gu.html"
+      "materia": "materia/santos-anuncia-renovacao-de-contrato-com-everton-cebolinha-ate-2029.html"
     },
     {
-      "title": "Palmeiras x Boca Juniors: Conmebol define datas e horários da Recopa Sul-Americana",
-      "desc": "Palmeiras x Boca Juniors: Conmebol define detalhes da Recopa Sul-Americana A Conmebol definiu nesta quinta-feira as datas dos jogos da Recopa Sul-Americana , que será disputado entre Palmeiras e Boca Juniors .",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/GDgVaCjWMAAGWM4.jpg.webp",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-boca-juniors-conmebol-define-detalhes-da-recopa-sul-americana/",
+      "title": "Abel celebra ano histórico do Palmeiras e projeta 2027: “Tudo terá de ser conquistado novamente”",
+      "desc": "Abel celebra ano histórico do Palmeiras e projeta 2027: “Tudo terá de ser conquistado novamente” Em publicação nas redes sociais, o técnico Abel Ferreira fez um balanço da temporada de 2026 do Palmeiras , marcada pela conquista...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Abel-Ferreira-scaled-aspect-ratio-512-320.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/abel-celebra-ano-historico-do-palmeiras-e-projeta-2027-tudo-tera-de-ser-conquistado-novamente/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 17 Dec 2026 20:54:26 +0000",
+      "date": "Fri, 18 Dec 2026 01:18:19 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/palmeiras-x-boca-juniors-conmebol-define-datas-e-horarios-da-recopa-su.html"
+      "materia": "materia/abel-celebra-ano-historico-do-palmeiras-e-projeta-2027-tudo-tera-de-se.html"
     },
     {
-      "title": "Janikian anuncia Celso Campello como novo diretor administrativo financeiro do Corinthians",
-      "desc": "Janikian anuncia Celso Campello como novo diretor administrativo financeiro do Corinthians Presidente eleito do Corinthians , Sergio Janikian anunciou, nesta quinta-feira, Celso Campello como novo diretor administrativo...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Acervo-Pessoal-3.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-celso-campello-novo-diretor-financeiro/",
+      "title": "NBB: Corinthians vence Botafogo, Flamengo supera Paulistano e União Corinthians bate São José",
+      "desc": "O Corinthians venceu o Botafogo e chegou à sétima vitória consecutiva no NBB. Flamengo e União Corinthians encerraram sequências negativas ao superarem Paulistano e São José, respectivamente.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/flamengo.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/nbb-corinthians-vence-botafogo-flamengo-supera-paulistano-e-uniao-corinthians-bate-sao-jose/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 17 Dec 2026 20:31:22 +0000",
+      "date": "Fri, 18 Dec 2026 01:00:29 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/janikian-anuncia-celso-campello-como-novo-diretor-administrativo-finan.html"
+      "materia": "materia/nbb-corinthians-vence-botafogo-flamengo-supera-paulistano-e-uniao-cori.html"
     },
     {
-      "title": "NBA multa Nikola Jokic e Ja Morant após confusão em jogo entre Nuggets e Blazers",
-      "desc": "NBA multa Nikola Jokic e Ja Morant após confusão em jogo A NBA aplicou, nesta quinta-feira, multas de 25 mil dólares (cerca de R$ 142 mil na cotação atual) a Nikola Jokic e Ja Morant , destaques do Denver Nuggets e do Portland...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261216__2310117120__v1__HighRes__DenverNuggetsVPortlandTrailBlazers.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/nba/nba-multa-jokic-ja-morant-confusao-nuggets-trail-blazers/",
+      "title": "Netflix confirma compra dos direitos para os EUA das próximas duas Copas do Mundo",
+      "desc": "A Netflix adquiriu os direitos de transmissão das Copas do Mundo de 2030 e 2034 nos Estados Unidos. A plataforma exibirá todos os 104 jogos de cada edição.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261213__E2EA3E6__v1__HighRes__FblQatWcFifaU172026EspItaPodium.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/copa-do-mundo/netflix-confirma-compra-dos-direitos-para-os-eua-das-proximas-duas-copas-do-mundo/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 17 Dec 2026 20:21:51 +0000",
+      "date": "Fri, 18 Dec 2026 00:15:09 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/nba-multa-nikola-jokic-e-ja-morant-apos-confusao-em-jogo-entre-nuggets.html"
+      "materia": "materia/netflix-confirma-compra-dos-direitos-para-os-eua-das-proximas-duas-cop.html"
     },
     {
-      "title": "Napoli faz nova proposta e se aproxima de acordo com o Corinthians por André",
-      "desc": "Napoli faz nova proposta e se aproxima de acordo com o Corinthians por André O Napoli, da Itália, apresentou uma nova proposta pela contratação do volante André, do Corinthians , e se aproximou de um acordo.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/251224.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-napoli-nova-proposta-andre-negociacao/",
+      "title": "SpaceX coloca o primeiro impulsionador Starship na plataforma de lançamento da Flórida antes dos testes",
+      "desc": "A SpaceX transferiu o primeiro impulsionador da Starship construído para um lançamento na Flórida para o Complexo de Lançamento 39A do Centro Espacial Kennedy na manhã de quinta-feira, marcando a primeira vez que um...",
+      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
+      "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+      "source": "SpaceTech",
+      "date": "2026-12-18",
+      "categoria": "Ciência",
+      "materia": "materia/spacex-coloca-o-primeiro-impulsionador-starship-na-plataforma-de-lanca.html"
+    },
+    {
+      "title": "Everton goleia Fleetwood Town e enfrentará Manchester City na semifinal da Copa da Liga Inglesa",
+      "desc": "O Everton goleou o Fleetwood Town, da quarta divisão inglesa, por 4 a 0 e garantiu vaga na semifinal da Copa da Liga Inglesa, na qual enfrentará o Manchester City.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261217__E2VN66Z__v1__HighRes__776602349.webp",
+      "url": "https://www.gazetaesportiva.com/everton/everton-goleia-fleetwood-town-e-enfrentara-manchester-city-na-semifinal-da-copa-da-liga-inglesa/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 17 Dec 2026 20:21:30 +0000",
+      "date": "Thu, 17 Dec 2026 23:23:48 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/napoli-faz-nova-proposta-e-se-aproxima-de-acordo-com-o-corinthians-por.html"
+      "materia": "materia/everton-goleia-fleetwood-town-e-enfrentara-manchester-city-na-semifina.html"
     },
     {
       "title": "Lei da Mata Atlântica ganha mapa com detalhamento 20 vezes maior",
@@ -132,34 +142,34 @@
       "materia": "materia/ibge-lanca-novas-funcionalidades-da-rede-maregrafica-permanente-para-g.html"
     },
     {
-      "title": "Terran R atinge grandes testes e marcos na Flórida antes da estreia em 2027",
-      "desc": "A Relativity Space está encerrando 2026 com seu primeiro booster Terran R acoplado em Long… O post Terran R atinge os principais testes e os marcos da Flórida antes da estreia em 2027 apareceu pela primeira vez em...",
-      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3327.jpeg",
-      "url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+      "title": "Líderes da NASA, Gene Kranz, discutirão o controle da missão da base lunar",
+      "desc": "Durante um bate-papo ao lado da NASA, a NASA compartilhará a visão de apoiar a Base Lunar da agência e os programas Artemis às 10h30 EST na segunda-feira, 21 de dezembro, ao vivo do Centro Espacial Johnson da agência em Houston.",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg",
+      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
       "source": "SpaceTech",
       "date": "2026-12-17",
       "categoria": "Ciência",
-      "materia": "materia/terran-r-atinge-grandes-testes-e-marcos-na-florida-antes-da-estreia-em.html"
+      "materia": "materia/lideres-da-nasa-gene-kranz-discutirao-o-controle-da-missao-da-base-lun.html"
     },
     {
-      "title": "ArianeGroup substitui abruptamente o CEO da MaiaSpace pelo chefe da Arianespace",
-      "desc": "O ArianeGroup substituiu abruptamente o CEO de longa data da MaiaSpace, Yohann Leroy, pelo CEO da Arianespace, David Cavaillolès. Leroy liderou o construtor francês de foguetes desde a sua fundação em 2022.",
-      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Abruptly-Replaces-MaiaSpace-CEO-with-Head-of-Arianespace.webp",
-      "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
+      "title": "Cobertura ao vivo: Foguete europeu Ariane 6 lançará satélite meteorológico em órbita polar",
+      "desc": "A missão é a segunda do primeiro par de satélites Metop de segunda geração. A decolagem de Kourou, na Guiana Francesa, está marcada para as 21h36. Horário de Kourou (19h36 EST / 0036 UTC).",
+      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+      "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
       "source": "SpaceTech",
       "date": "2026-12-17",
       "categoria": "Ciência",
-      "materia": "materia/arianegroup-substitui-abruptamente-o-ceo-da-maiaspace-pelo-chefe-da-ar.html"
+      "materia": "materia/cobertura-ao-vivo-foguete-europeu-ariane-6-lancara-satelite-meteorolog.html"
     },
     {
-      "title": "Usando o espaço para corrigir a previsão do tempo com Rei Goffer",
-      "desc": "Neste episódio, Jason Rainbow da SpaceNews entrevista Rei Goffer, cofundador e diretor de estratégia da empresa de previsão do tempo espacial Tomorrow.io.",
-      "img": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-podcast-tomorrow-io-2000-1500.jpg?fit=1024%2C768&ssl=1",
-      "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+      "title": "Ariane 6 lançará satélite meteorológico MetOp-SGB1",
+      "desc": "Em meio a uma semana movimentada para os voos espaciais europeus, o foguete Ariane 6 da Arianespace lançará o MetOp-SGB1 da EUMETSAT… A postagem Ariane 6 lançará o satélite meteorológico MetOp-SGB1 apareceu pela primeira vez em...",
+      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-sentinel-1d.jpg",
+      "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
       "source": "SpaceTech",
       "date": "2026-12-17",
       "categoria": "Ciência",
-      "materia": "materia/usando-o-espaco-para-corrigir-a-previsao-do-tempo-com-rei-goffer.html"
+      "materia": "materia/ariane-6-lancara-satelite-meteorologico-metop-sgb1.html"
     },
     {
       "title": "IBGE encerra coleta da Pesquisa Nacional de Saúde 2026 com mais de 140 mil domicílios visitados no país",
