@@ -2965,10 +2965,29 @@ PAGINAS_VENDAS = {
 }
 
 def gerar_paginas_vendas():
+    # Evento explicito de clique no checkout (18/dez/2026): sem isso o GA4
+    # so registra a visita a pagina; o clique no botao dependia da medicao
+    # otimizada estar ligada. Nao altera o link do checkout.
+    produtos = {
+        'kit-bolso-protegido.html': 'kit-bolso-protegido-2027',
+        'guia-eleitor-sem-filtro.html': 'guia-eleitor-sem-filtro',
+        'kit-casa-segura.html': 'kit-casa-segura',
+        'obrigado.html': 'kit-casa-segura-upsell',
+    }
     urls=[]
     for rota, pagina in PAGINAS_VENDAS.items():
+        rastreio_checkout = (
+            "<script>document.addEventListener('click',function(e){"
+            "var a=e.target.closest('a[href*=\"pay.kiwify.com.br\"]');"
+            "if(!a||!window.gtag)return;"
+            f"gtag('event','click_checkout',{{produto:'{produtos.get(rota, rota)}',"
+            "pagina:location.pathname,link_url:a.href,transport_type:'beacon'});});</script>"
+        )
+        html = pagina.replace('{{GA4}}', ga4_html())
+        if 'click_checkout' not in html and '</body>' in html:
+            html = html.replace('</body>', rastreio_checkout + '</body>', 1)
         with open(rota, 'w', encoding='utf-8') as f:
-            f.write(pagina.replace('{{GA4}}', ga4_html()))
+            f.write(html)
         urls.append(rota)
     return urls
 
