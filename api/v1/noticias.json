@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-19T08:12:56-03:00",
+  "updated_at_brt": "2026-12-19T13:13:28-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,54 +42,54 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Em evento no Obelisco de Buenos Aires, Tevez promove seu jogo de despedida do futebol",
-      "desc": "Carlos Tevez participou de evento em Buenos Aires como prévia de sua partida de despedida, marcada para domingo, com a presença de Lionel Messi.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261218__E2Y37A9__v2__HighRes__ArgentinaFblFarewellTevez.webp",
-      "url": "https://www.gazetaesportiva.com/todas-as-noticias/em-evento-no-obelisco-de-buenos-aires-tevez-promove-seu-jogo-de-despedida-do-futebol/",
+      "title": "Bahia anuncia renovação de contrato com o zagueiro de 20 anos",
+      "desc": "Bahia anuncia renovação de contrato com o zagueiro Fredi, de 20 anos O Bahia anunciou neste sábado a renovação de contrato do zagueiro Fredi , de 20 anos.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55040108124_07752a31f6_o.webp",
+      "url": "https://www.gazetaesportiva.com/times/bahia/bahia-renova-contrato-zagueiro-fredi-2028/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 19 Dec 2026 11:00:59 +0000",
+      "date": "Sat, 19 Dec 2026 16:06:32 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/em-evento-no-obelisco-de-buenos-aires-tevez-promove-seu-jogo-de-desped.html"
+      "materia": "materia/bahia-anuncia-renovacao-de-contrato-com-o-zagueiro-de-20-anos.html"
     },
     {
-      "title": "Bell Marques organiza corrida em São Paulo com 15 mil inscritos e show dos filhos",
-      "desc": "Corrida de Bell Marques, chega a São Paulo com 15 mil inscritos e ingressos esgotados A Corrida 100% Você, projeto idealizado pelo cantor Bell Marques e pelos filhos, Rafa e Pipo Marques, será realizada pela primeira vez em São...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/97164c60-b65b-45f4-9913-a93a3a07a703.webp",
-      "url": "https://www.gazetaesportiva.com/todas-as-noticias/corrida-100-voce-sao-paulo-parque-ibirapuera-bell-marques/",
+      "title": "Athletico-PR retoma trabalhos de forma online de olho na temporada de 2027",
+      "desc": "Athletico-PR retoma trabalhos de forma online visando a temporada de 2027 O elenco principal do Athletico-PR iniciou a preparação para a temporada de 2027 na última sexta-feira, de forma online, sob supervisão da comissão...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AcademiaMendoza-1200-scaled-1.webp",
+      "url": "https://www.gazetaesportiva.com/times/athletico-paranaense/athletico-pr-inicia-preparacao-temporada-2027/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 19 Dec 2026 11:00:26 +0000",
+      "date": "Sat, 19 Dec 2026 15:50:40 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/bell-marques-organiza-corrida-em-sao-paulo-com-15-mil-inscritos-e-show.html"
+      "materia": "materia/athletico-pr-retoma-trabalhos-de-forma-online-de-olho-na-temporada-de.html"
     },
     {
-      "title": "Gabriel Jesus supera Ronaldo, Neymar e Romário em eficiência no início pelo Barcelona",
-      "desc": "Gabriel Jesus supera Ronaldo, Neymar e Romário em eficiência no início pelo Barcelona O atacante Gabriel Jesus vive um início de destaque pelo Barcelona .",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261212__E2CH8JR__v1__HighRes__FblEspLigaMalagaBarcelona.webp",
-      "url": "https://www.gazetaesportiva.com/times/barcelona/gabriel-jesus-supera-numeros-brasileiros-barcelona/",
+      "title": "Mourinho afasta rumores sobre saída de Endrick",
+      "desc": "José Mourinho, técnico do Real Madrid, descartou a saída da estrela brasileira em meio às especulações sobre seu futuro no mercado de transferências.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/al5u94gc-1920Mourinho.webp",
+      "url": "https://www.gazetaesportiva.com/times/real-madrid/mourinho-afasta-rumores-sobre-saida-de-endrick/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 19 Dec 2026 11:00:15 +0000",
+      "date": "Sat, 19 Dec 2026 15:43:46 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/gabriel-jesus-supera-ronaldo-neymar-e-romario-em-eficiencia-no-inicio.html"
+      "materia": "materia/mourinho-afasta-rumores-sobre-saida-de-endrick.html"
     },
     {
-      "title": "Afundado na zona de rebaixamento, United vive pesadelo antes do Natal",
-      "desc": "Em crise na Premier League, o Manchester United corre o risco de passar o Natal na lanterna da competição e tem 38% de chances de rebaixamento, segundo a Opta. Pesadelo no Natal?",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261213__E2EG8KK__v1__HighRes__FblEngPrCrystalPalaceManUtd.webp",
-      "url": "https://www.gazetaesportiva.com/times/manchester-united/afundado-na-zona-de-rebaixamento-united-vive-pesadelo-antes-do-natal/",
+      "title": "Bragantino antecipa reapresentação e terá dias com treinos em dois períodos; veja agenda",
+      "desc": "Red Bull Bragantino antecipa reapresentação e dá início à pré-temporada de 2027 O Red Bull Bragantino iniciou na última sexta-feira a preparação para a temporada de 2027.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/snapgram.io_aifhx2bldxdx.webp",
+      "url": "https://www.gazetaesportiva.com/red-bull-bragantino/bragantino-inicia-pre-temporada-2027/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 19 Dec 2026 10:00:53 +0000",
+      "date": "Sat, 19 Dec 2026 15:33:24 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/afundado-na-zona-de-rebaixamento-united-vive-pesadelo-antes-do-natal.html"
+      "materia": "materia/bragantino-antecipa-reapresentacao-e-tera-dias-com-treinos-em-dois-per.html"
     },
     {
-      "title": "Veja números de Patrick, zagueiro do Novorizontino na mira do São Paulo",
-      "desc": "Veja números de Patrick, zagueiro na mira do São Paulo O São Paulo já se movimenta no mercado da bola visando contratações para reforçar o time na próxima temporada.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55609570322_6abd20965b_4k.webp",
-      "url": "https://www.gazetaesportiva.com/times/sao-paulo/veja-numeros-patrick-zagueiro-alvo-sao-paulo/",
+      "title": "Nauana Silva garante ouro no World Masters de Judô 2026 e encerra jejum do Brasil",
+      "desc": "Nauana Silva garante ouro no World Masters de Judô 2026 e encerra jejum do Brasil A brasileira Nauana Silva conquistou neste sábado a medalha de ouro no World Masters de Judô 2026, disputado em Dushanbe, no Tajiquistão.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Captura-de-tela-2026-12-19-114118.webp",
+      "url": "https://www.gazetaesportiva.com/mais-esportes/nauana-silva-ouro-world-masters-judo-2026/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 19 Dec 2026 10:00:50 +0000",
+      "date": "Sat, 19 Dec 2026 15:12:45 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/veja-numeros-de-patrick-zagueiro-do-novorizontino-na-mira-do-sao-paulo.html"
+      "materia": "materia/nauana-silva-garante-ouro-no-world-masters-de-judo-2026-e-encerra-jeju.html"
     },
     {
       "title": "O vôo 16 da Starship se move para a plataforma 2 enquanto o Booster 24 completa o primeiro teste de tanque em 39A",
@@ -103,7 +103,7 @@
     },
     {
       "title": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
-      "desc": "A extensão da propriedade do Governo do Reino Unido sobre o espaçoporto SaxaVord foi revelada pela primeira vez, quase dois meses depois de ter concluído um investimento de capital de £ 30 milhões na instalação.",
+      "desc": "A extensão da propriedade do Porto Espacial SaxaVord pelo Governo do Reino Unido foi revelada pela primeira vez, quase dois meses depois de ter concluído um investimento de capital de £ 30 milhões na instalação.",
       "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Governments-Ownership-Stake-in-SaxaVord-Revealed-to-Be-Around-35-Percent.webp",
       "url": "https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/",
       "source": "SpaceTech",
