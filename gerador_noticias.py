@@ -3059,7 +3059,7 @@ ul{{list-style:none;padding:0}}li{{background:#171b24;border-left:4px solid #e50
 <div class="plantao"><b>PLANTÃO</b><span>{p['selo']} • TECHNEWS PRO</span></div>
 <main>
 <h1>{p['titulo']}</h1><p class="sub">{p['sub']}</p>
-<a class="btn pdf" href="{p['pdf']}" download>⬇ BAIXAR O PDF GRÁTIS (1 PÁGINA)</a>
+<a class="btn pdf" href="data:application/pdf;base64,{PDFS_GRATIS_B64[p['pdf']]}" download="{p['pdf']}">⬇ BAIXAR O PDF GRÁTIS (1 PÁGINA)</a>
 <ul>{bullets}</ul>
 <div class="oferta">
 <p style="font-size:19px;font-weight:bold;margin-top:0">Quer o completo?</p>
@@ -3073,7 +3073,7 @@ ul{{list-style:none;padding:0}}li{{background:#171b24;border-left:4px solid #e50
 <div class="sticky"><a class="btn comprar" style="margin:0" href="{p['checkout']}">{p['preco']} — GARANTIR O MEU</a></div>
 <script>document.addEventListener('click',function(e){{var a=e.target.closest('a');if(!a||!window.gtag)return;
 if(a.href.indexOf('pay.kiwify.com.br')>-1)gtag('event','click_checkout',{{produto:'{p['produto']}',pagina:location.pathname,link_url:a.href,transport_type:'beacon'}});
-if(a.href.indexOf('.pdf')>-1)gtag('event','download_pdf_gratis',{{produto:'{p['produto']}',pagina:location.pathname,transport_type:'beacon'}});}});</script>
+if(a.className.indexOf('pdf')>-1)gtag('event','download_pdf_gratis',{{produto:'{p['produto']}',pagina:location.pathname,transport_type:'beacon'}});}});</script>
 </body></html>"""
 
 def gerar_paginas_gratis():
