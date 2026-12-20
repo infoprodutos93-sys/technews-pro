@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-19T23:45:16-03:00",
+  "updated_at_brt": "2026-12-20T08:21:37-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,54 +42,74 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Osasco tem trabalho, mas vence Barueri e segue entre líderes da Superliga feminina",
-      "desc": "O Osasco São Cristóvão Saúde sofreu mais do que o esperado, mas venceu o Paulistano Barueri na noite deste sábado (19) por 3 sets a 1, com parciais de 25/17, 25/27, 25/14 e 25/23.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/snapgram.io_qadym5dy29kl.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/superliga-feminina-de-volei/osasco-tem-trabalho-mas-vence-barueri-e-segue-entre-lideres-da-superliga-feminina/",
+      "title": "Inglaterra fortalece clubes médios e amplia distância para outras ligas da Europa",
+      "desc": "Premier League fortalece clubes fora do Big Six e amplia distância para rivais europeus O crescimento financeiro da Premier League tem ampliado a competitividade dos clubes ingleses no cenário europeu.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/10/AFP__20261021__D3ZP8CR__v1__HighRes__FblEurC1AstonVillaViking.webp",
+      "url": "https://www.gazetaesportiva.com/futebol/futebol-internacional/premier-league-vantagem-financeira-europa/",
       "source": "Gazeta Esportiva",
-      "date": "Sun, 20 Dec 2026 02:28:03 +0000",
+      "date": "Sun, 20 Dec 2026 11:00:56 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/osasco-tem-trabalho-mas-vence-barueri-e-segue-entre-lideres-da-superli.html"
+      "materia": "materia/inglaterra-fortalece-clubes-medios-e-amplia-distancia-para-outras-liga.html"
     },
     {
-      "title": "Riviera x Monaco: veja onde assistir, horário e prováveis escalações pela Copa da França",
-      "desc": "Riviera x Monaco: veja onde assistir, horário e prováveis escalações pela Copa da França Neste domingo, Riviera e Monaco se enfrentam pela fase de 32-avos de final da Copa da França.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261205__D9LU764__v1__HighRes__FblFraLigue1MonacoAngers.webp",
-      "url": "https://www.gazetaesportiva.com/times/monaco/riviera-x-monaco-copa-da-franca-escalacoes/",
+      "title": "Cobiçado por grandes clubes, Endrick chama atenção como titular na Europa; veja números",
+      "desc": "Cobiçado por grandes clubes, Endrick chama atenção como titular na Europa O Real Madrid tem feito jogo duro para a saída do atacante Endrick.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/10/AFP__20261020__gardin-realmadr261018_npngL__v1__HighRes__RealMadridVsSevillaFcLaliga-1.webp",
+      "url": "https://www.gazetaesportiva.com/times/real-madrid/cobicado-por-grandes-clubes-endrick-chama-atencao-como-titular-na-europa-veja-numeros/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 19 Dec 2026 23:00:37 +0000",
+      "date": "Sun, 20 Dec 2026 11:00:38 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/riviera-x-monaco-veja-onde-assistir-horario-e-provaveis-escalacoes-pel.html"
+      "materia": "materia/cobicado-por-grandes-clubes-endrick-chama-atencao-como-titular-na-euro.html"
     },
     {
-      "title": "Arsenal x Manchester United: veja as prováveis escalações e onde assistir ao jogo pelo Campeonato Inglês",
-      "desc": "Líder do Campeonato Inglês, o Arsenal recebe o Manchester United, que luta contra o rebaixamento, neste domingo, pela 16ª rodada. Neste domingo, o Arsenal recebe o Manchester United pela 16ª rodada do Campeonato Inglês .",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261213__E2DN3VB__v1__HighRes__FblEngPrArsenalBournemouth.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/premier-league/arsenal-x-manchester-united-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-pelo-campeonato-ingles/",
+      "title": "Das seleções às ligas dos EUA, basquete do Brasil fecha 2026 com feitos históricos",
+      "desc": "Brasil faz temporada histórica rumo ao Mundial de basquete O ano de 2026 marcou uma temporada histórica para o basquete brasileiro.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Captura-de-tela-2026-11-28-101053-768x388-1.webp",
+      "url": "https://www.gazetaesportiva.com/mais-esportes/basquete/das-selecoes-as-ligas-dos-eua-basquete-do-brasil-fecha-2026-com-feitos-historicos/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 19 Dec 2026 23:00:22 +0000",
+      "date": "Sun, 20 Dec 2026 11:00:00 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/arsenal-x-manchester-united-veja-as-provaveis-escalacoes-e-onde-assist.html"
+      "materia": "materia/das-selecoes-as-ligas-dos-eua-basquete-do-brasil-fecha-2026-com-feitos.html"
     },
     {
-      "title": "Deportivo A Coruña x Real Madrid: veja onde assistir, horário e prováveis escalações pelo Espanhol",
-      "desc": "Deportivo La Coruña x Real Madrid: veja onde assistir, horário e prováveis escalações pelo Campeonato Espanhol Neste domingo, Deportivo A Coruña e Real Madrid se enfrentam pela 17ª rodada do Campeonato Espanhol.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261213__E2EH6PX__v1__HighRes__FblEspLigaRealMadridOsasuna.webp",
-      "url": "https://www.gazetaesportiva.com/times/real-madrid/deportivo-la-coruna-x-real-madrid-onde-assistir-escalacoes/",
+      "title": "Corinthians termina ano com ataque pouco produtivo e artilheiros de futuro incerto",
+      "desc": "Com média de 1,17 gol por partida em 2026, o Corinthians enfrenta o desafio de aumentar sua produtividade ofensiva e definir o futuro de seus principais artilheiros para 2027.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/251503.webp",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-ataque-baixa-produtividade-artilheiros-2026/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 19 Dec 2026 23:00:17 +0000",
+      "date": "Sun, 20 Dec 2026 10:00:34 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/deportivo-a-coruna-x-real-madrid-veja-onde-assistir-horario-e-provavei.html"
+      "materia": "materia/corinthians-termina-ano-com-ataque-pouco-produtivo-e-artilheiros-de-fu.html"
     },
     {
-      "title": "Ferroviária x Palmeiras: saiba onde assistir ao jogo de volta da final do Paulistão F",
-      "desc": "Ferroviária x Palmeiras: saiba onde assistir ao jogo de volta da final do Paulistão F Ferroviária e Palmeiras decidem o título do Campeonato Paulista feminino neste domingo.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55715732429_0c227bea79_c.webp",
-      "url": "https://www.gazetaesportiva.com/futebol-feminino/ferroviaria-x-palmeiras-saiba-onde-assistir-ao-jogo-de-volta-da-final-do-paulistao-f/",
+      "title": "Ídolo indica caminho para Santos competir com Palmeiras e Flamengo e pede reforços",
+      "desc": "Ídolo do Santos quer reforços para duelar com Palmeiras e Flamengo Ídolo do Santos , Renato acredita que o clube precisa seguir o modelo de planejamento adotado por Palmeiras e Flamengo para voltar a disputar os principais...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/53236968151_05499c3840_5k.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/dolo-santos-pede-reforcos-competir-palmeiras-flamengo/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 19 Dec 2026 23:00:04 +0000",
+      "date": "Sun, 20 Dec 2026 10:00:21 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/ferroviaria-x-palmeiras-saiba-onde-assistir-ao-jogo-de-volta-da-final.html"
+      "materia": "materia/idolo-indica-caminho-para-santos-competir-com-palmeiras-e-flamengo-e-p.html"
+    },
+    {
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "desc": "APOD Science APOD APOD: 2026 20 de dezembro –… Arquivo APOD de hoje Índice de envios Pesquisar Calendário RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "source": "SpaceTech",
+      "date": "2026-12-20",
+      "categoria": "Ciência",
+      "materia": "materia/apod-2026-december-20-solstice-a-year-of-california-sunsets.html"
+    },
+    {
+      "title": "Starship Flight 16 definido para lançamento com tentativa de captura dupla na Starbase",
+      "desc": "Após a captura histórica da nave 42 no vôo 15, a SpaceX está se preparando para lançar… O posto Starship Flight 16 definido para lançamento com tentativa de captura dupla na Starbase apareceu pela primeira vez em...",
+      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-20-04-02-35-118.jpg",
+      "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+      "source": "SpaceTech",
+      "date": "2026-12-20",
+      "categoria": "Ciência",
+      "materia": "materia/starship-flight-16-definido-para-lancamento-com-tentativa-de-captura-d.html"
     },
     {
       "title": "O vôo 16 da Starship se move para a plataforma 2 enquanto o Booster 24 conclui o primeiro teste de tanque em 39A",
@@ -103,33 +123,13 @@
     },
     {
       "title": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
-      "desc": "A extensão da propriedade do Porto Espacial SaxaVord pelo Governo do Reino Unido foi revelada pela primeira vez, quase dois meses depois de ter concluído um investimento de capital de £ 30 milhões na instalação.",
+      "desc": "A extensão da propriedade do Governo do Reino Unido sobre o espaçoporto SaxaVord foi revelada pela primeira vez, quase dois meses depois de ter concluído um investimento de capital de £ 30 milhões na instalação.",
       "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Governments-Ownership-Stake-in-SaxaVord-Revealed-to-Be-Around-35-Percent.webp",
       "url": "https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/",
       "source": "SpaceTech",
       "date": "2026-12-19",
       "categoria": "Ciência",
       "materia": "materia/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35.html"
-    },
-    {
-      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "desc": "APOD Science APOD APOD: 2026 19 de dezembro –… Arquivo APOD de hoje Índice de envios Pesquisar Calendário RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-      "source": "SpaceTech",
-      "date": "2026-12-19",
-      "categoria": "Ciência",
-      "materia": "materia/apod-2026-december-19-pinhole-panorama-solargraph.html"
-    },
-    {
-      "title": "SENADO APAGA AUTORIZAÇÃO DA NASA, AGORA PARA O PRESIDENTE",
-      "desc": "Esta noite, o Senado aprovou a Lei de Autorização da NASA de 2026, enviando-a ao Presidente para aprovação. O projeto de lei endossa o plano da NASA de devolver os astronautas à Lua antes [...]",
-      "img": "https://spacepolicyonline.com/wp-content/uploads/2026/12/nasa-clears-House-Dec-16-26-300x163.jpg",
-      "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/",
-      "source": "SpaceTech",
-      "date": "2026-12-19",
-      "categoria": "Ciência",
-      "materia": "materia/senado-apaga-autorizacao-da-nasa-agora-para-o-presidente.html"
     },
     {
       "title": "IBGE participa de encontro de catadores e catadoras, em São Paulo",
