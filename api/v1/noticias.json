@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-20T08:21:37-03:00",
+  "updated_at_brt": "2026-12-20T13:30:02-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,54 +42,64 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Inglaterra fortalece clubes médios e amplia distância para outras ligas da Europa",
-      "desc": "Premier League fortalece clubes fora do Big Six e amplia distância para rivais europeus O crescimento financeiro da Premier League tem ampliado a competitividade dos clubes ingleses no cenário europeu.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/10/AFP__20261021__D3ZP8CR__v1__HighRes__FblEurC1AstonVillaViking.webp",
-      "url": "https://www.gazetaesportiva.com/futebol/futebol-internacional/premier-league-vantagem-financeira-europa/",
+      "title": "Melhores momentos: VfL Wolfsburg 1 x 1 DSC Arminia Bielefeld pela Segunda Divisão da Bundesliga",
+      "desc": "Melhores momentos: VfL Wolfsburg 1-1 DSC Arminia Bielefeld pela Segunda Divisão da Bundesliga Melhores momentos: VfL Wolfsburg 1-1 DSC Arminia Bielefeld pela Segunda Divisão da Bundesliga",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/VfL-Wolfsburg.webp",
+      "url": "https://www.gazetaesportiva.com/todas-as-noticias/melhores-momentos-vfl-wolfsburg-1-1-dsc-arminia-bielefeld-pela-segunda-divisao-da-bundesliga/",
       "source": "Gazeta Esportiva",
-      "date": "Sun, 20 Dec 2026 11:00:56 +0000",
+      "date": "Sun, 20 Dec 2026 16:25:31 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/inglaterra-fortalece-clubes-medios-e-amplia-distancia-para-outras-liga.html"
+      "materia": "materia/melhores-momentos-vfl-wolfsburg-1-x-1-dsc-arminia-bielefeld-pela-segun.html"
     },
     {
-      "title": "Cobiçado por grandes clubes, Endrick chama atenção como titular na Europa; veja números",
-      "desc": "Cobiçado por grandes clubes, Endrick chama atenção como titular na Europa O Real Madrid tem feito jogo duro para a saída do atacante Endrick.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/10/AFP__20261020__gardin-realmadr261018_npngL__v1__HighRes__RealMadridVsSevillaFcLaliga-1.webp",
-      "url": "https://www.gazetaesportiva.com/times/real-madrid/cobicado-por-grandes-clubes-endrick-chama-atencao-como-titular-na-europa-veja-numeros/",
+      "title": "Olten Ayres é indicado para o Conselho de Administração do São Paulo",
+      "desc": "Ex-presidente do Conselho Deliberativo do São Paulo, Olten Ayres passará a integrar a mesa do Conselho de Administração do São Paulo na gestão de Marcelo Portugal Gouvêa, presidente eleito da diretoria executiva.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/01/olten-ayres-casares.webp",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/olten-ayres-indicado-conselho-de-administracao-sao-paulo/",
       "source": "Gazeta Esportiva",
-      "date": "Sun, 20 Dec 2026 11:00:38 +0000",
+      "date": "Sun, 20 Dec 2026 16:24:49 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/cobicado-por-grandes-clubes-endrick-chama-atencao-como-titular-na-euro.html"
+      "materia": "materia/olten-ayres-e-indicado-para-o-conselho-de-administracao-do-sao-paulo.html"
     },
     {
-      "title": "Das seleções às ligas dos EUA, basquete do Brasil fecha 2026 com feitos históricos",
-      "desc": "Brasil faz temporada histórica rumo ao Mundial de basquete O ano de 2026 marcou uma temporada histórica para o basquete brasileiro.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Captura-de-tela-2026-11-28-101053-768x388-1.webp",
-      "url": "https://www.gazetaesportiva.com/mais-esportes/basquete/das-selecoes-as-ligas-dos-eua-basquete-do-brasil-fecha-2026-com-feitos-historicos/",
+      "title": "Sesi Franca vence Basquete Cearense e garante vaga na Copa Super 8 do NBB",
+      "desc": "Sesi Franca vence Basquete Cearense e garante vaga na Copa Super 8 do NBB Neste domingo, o Sesi Franca venceu o Basquete Cearense por 82 a 54 , no Ginásio Pedrocão, em Franca (SP), pela 11ª rodada do Novo Basquete Brasil (NBB)...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/nbb-sesi-franca-vs-basquete-cearense-20122026-9221_55719237904_o-1536x1024-1.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/sesi-franca-vence-basquete-cearense-vaga-copa-super-8-nbb/",
       "source": "Gazeta Esportiva",
-      "date": "Sun, 20 Dec 2026 11:00:00 +0000",
+      "date": "Sun, 20 Dec 2026 16:19:52 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/das-selecoes-as-ligas-dos-eua-basquete-do-brasil-fecha-2026-com-feitos.html"
+      "materia": "materia/sesi-franca-vence-basquete-cearense-e-garante-vaga-na-copa-super-8-do.html"
     },
     {
-      "title": "Corinthians termina ano com ataque pouco produtivo e artilheiros de futuro incerto",
-      "desc": "Com média de 1,17 gol por partida em 2026, o Corinthians enfrenta o desafio de aumentar sua produtividade ofensiva e definir o futuro de seus principais artilheiros para 2027.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/251503.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-ataque-baixa-produtividade-artilheiros-2026/",
+      "title": "Melhores momentos: Karlsruher SC 3 x 4 SG Dynamo Dresden pela Segunda Divisão da Bundesliga",
+      "desc": "Melhores momentos: Karlsruher SC 3 x 4 SG Dynamo Dresden pela Segunda Divisão da Bundesliga Melhores momentos: Karlsruher SC 3 x 4 SG Dynamo Dresden pela Segunda Divisão da Bundesliga",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Karlsruh.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/bundesliga/melhores-momentos-karlsruher-sc-3-x-4-sg-dynamo-dresden-pela-segunda-divisao-da-bundesliga/",
       "source": "Gazeta Esportiva",
-      "date": "Sun, 20 Dec 2026 10:00:34 +0000",
+      "date": "Sun, 20 Dec 2026 16:16:54 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/corinthians-termina-ano-com-ataque-pouco-produtivo-e-artilheiros-de-fu.html"
+      "materia": "materia/melhores-momentos-karlsruher-sc-3-x-4-sg-dynamo-dresden-pela-segunda-d.html"
     },
     {
-      "title": "Ídolo indica caminho para Santos competir com Palmeiras e Flamengo e pede reforços",
-      "desc": "Ídolo do Santos quer reforços para duelar com Palmeiras e Flamengo Ídolo do Santos , Renato acredita que o clube precisa seguir o modelo de planejamento adotado por Palmeiras e Flamengo para voltar a disputar os principais...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/53236968151_05499c3840_5k.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/dolo-santos-pede-reforcos-competir-palmeiras-flamengo/",
+      "title": "Londrina vence Pinheiros fora de casa e deixa o Z2 da Superliga Feminina",
+      "desc": "Londrina vence Pinheiros fora de casa e deixa o Z2 da Superliga Feminina Na manhã deste domingo, o Sancor Londrina venceu o Pinheiros por 3 sets a 0 , com parciais de 25/19, 25/18 e 25/21 , no Ginásio Henrique Villaboim, em São...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_959740904_1815345282885882_6273736222222631024_n.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/superliga-feminina-de-volei/londrina-vence-pinheiros-deixa-zona-rebaixamento-superliga-feminina/",
       "source": "Gazeta Esportiva",
-      "date": "Sun, 20 Dec 2026 10:00:21 +0000",
+      "date": "Sun, 20 Dec 2026 16:06:36 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/idolo-indica-caminho-para-santos-competir-com-palmeiras-e-flamengo-e-p.html"
+      "materia": "materia/londrina-vence-pinheiros-fora-de-casa-e-deixa-o-z2-da-superliga-femini.html"
+    },
+    {
+      "title": "Cobertura ao vivo: SpaceX tenta recuperação completa do foguete com Starship Flight 16",
+      "desc": "A missão seguirá um plano semelhante ao do voo Starship 15 em novembro, com uma captura no estágio superior do navio planejada para 22,5 horas após a decolagem.",
+      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
+      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+      "source": "SpaceTech",
+      "date": "2026-12-20",
+      "categoria": "Ciência",
+      "materia": "materia/cobertura-ao-vivo-spacex-tenta-recuperacao-completa-do-foguete-com-sta.html"
     },
     {
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
@@ -112,7 +122,7 @@
       "materia": "materia/starship-flight-16-definido-para-lancamento-com-tentativa-de-captura-d.html"
     },
     {
-      "title": "O vôo 16 da Starship se move para a plataforma 2 enquanto o Booster 24 conclui o primeiro teste de tanque em 39A",
+      "title": "O vôo 16 da Starship se move para a plataforma 2 enquanto o Booster 24 completa o primeiro teste de tanque em 39A",
       "desc": "A SpaceX tem dois boosters Super Heavy montados em suportes de lançamento em duas costas, como Booster… O posto Starship Flight 16 se move para a plataforma 2 enquanto o Booster 24 completa o primeiro teste de tanque em 39A...",
       "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/b23-pad2-b24-lead.jpg",
       "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
@@ -120,16 +130,6 @@
       "date": "2026-12-19",
       "categoria": "Ciência",
       "materia": "materia/o-voo-16-da-starship-se-move-para-a-plataforma-2-enquanto-o-booster-24.html"
-    },
-    {
-      "title": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
-      "desc": "A extensão da propriedade do Governo do Reino Unido sobre o espaçoporto SaxaVord foi revelada pela primeira vez, quase dois meses depois de ter concluído um investimento de capital de £ 30 milhões na instalação.",
-      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Governments-Ownership-Stake-in-SaxaVord-Revealed-to-Be-Around-35-Percent.webp",
-      "url": "https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/",
-      "source": "SpaceTech",
-      "date": "2026-12-19",
-      "categoria": "Ciência",
-      "materia": "materia/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35.html"
     },
     {
       "title": "IBGE participa de encontro de catadores e catadoras, em São Paulo",
