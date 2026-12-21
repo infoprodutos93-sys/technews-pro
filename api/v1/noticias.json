@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-21T00:00:37-03:00",
+  "updated_at_brt": "2026-12-21T10:46:30-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,94 +42,94 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Carlos Tévez marca quatro gols em despedida na Bombonera com presença de Messi",
-      "desc": "Carlos Tévez reuniu grandes nomes do futebol mundial neste domingo para uma partida beneficente de despedida na Bombonera, em Buenos Aires.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261221__E34849Y__v3__HighRes__FblArgFriendlyFarewellTevez.webp",
-      "url": "https://www.gazetaesportiva.com/futebol/futebol-internacional/carlos-tevez-reune-messi-e-lendas-do-futebol-em-despedida-na-bombonera/",
+      "title": "Tigres, do México, anuncia Tiago Nunes como novo técnico",
+      "desc": "Tigres, do México, anuncia Tiago Nunes como novo técnico O brasileiro Tiago Nunes foi anunciado na noite de domingo como o novo técnico do Tigres do México , que iniciou um processo de reestruturação. El Profe Tiago ya es Tigre.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/05/AFP__20260507__B28E3EG__v1__MidRes__FblLibertadoresMirassolLiga.webp",
+      "url": "https://www.gazetaesportiva.com/futebol/mercado/tigres-mexico-tiago-nunes-tecnico/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 21 Dec 2026 01:30:02 +0000",
+      "date": "Mon, 21 Dec 2026 13:40:31 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/carlos-tevez-marca-quatro-gols-em-despedida-na-bombonera-com-presenca.html"
+      "materia": "materia/tigres-do-mexico-anuncia-tiago-nunes-como-novo-tecnico.html"
     },
     {
-      "title": "Chelsea x Aston Villa: onde assistir, prováveis escalações e horário da partida pelo Inglês",
-      "desc": "Chelsea e Aston Villa se enfrentam nesta segunda-feira, às 17h (de Brasília), em Stamford Bridge, pela 16ª rodada do Campeonato Inglês.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261212__E2CB3Z9__v1__HighRes__FblEngPrManCityChelsea.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/premier-league/chelsea-x-aston-villa-onde-assistir-premier-league-16-rodada/",
+      "title": "Julgamento da morte de Maradona revela detalhes das últimas 24 horas de vida do ídolo argentino",
+      "desc": "Às vésperas do veredicto sobre os seis profissionais de saúde acusados pela morte de Diego Maradona, depoimentos e provas reunidas durante o julgamento reconstituem as últimas 24 horas de vida do ídolo argentino.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261219__E2XN3T3__v1__HighRes__FilesArgentinaFblMaradonaDeathTrial.webp",
+      "url": "https://www.gazetaesportiva.com/times/argentina/julgamento-da-morte-de-maradona-revela-detalhes-das-ultimas-24-horas-de-vida-do-idolo-argentino/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 21 Dec 2026 01:22:33 +0000",
+      "date": "Mon, 21 Dec 2026 13:30:41 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/chelsea-x-aston-villa-onde-assistir-provaveis-escalacoes-e-horario-da.html"
+      "materia": "materia/julgamento-da-morte-de-maradona-revela-detalhes-das-ultimas-24-horas-d.html"
     },
     {
-      "title": "Famalicão x Porto pelo Português: veja prováveis escalações e onde assistir",
-      "desc": "Famalicão x Porto pelo Português: veja prováveis escalações e onde assistir Famalicão e Porto se enfrentam nesta segunda-feira , às 17h45 (de Brasília), no Estádio Municipal de Famalicão , em Vila Nova de Famalicão, em Portugal...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261213__E2EH6Q9__v1__HighRes__FblPorLigaPortoAmadora.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/liga-nos/famalicao-porto-onde-assistir-horario-escalacoes-campeonato-portugues/",
+      "title": "São Paulo deve fechar o ano com ‘buraco’ milionário no orçamento por falta de vendas",
+      "desc": "São Paulo deve ter 'buraco' de R$ 180 milhões no orçamento por falta de vendas A gestão do atual presidente Harry Massis Jr ., do São Paulo , deve apresentar o orçamento final deste ano com um grande déficit no balanço final.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/10/HU3K7geW0AA04oY-1.webp",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-deve-ter-buraco-de-r-180-milhoes-no-orcamento-por-falta-de-vendas/",
       "source": "Gazeta Esportiva",
-      "date": "Sun, 20 Dec 2026 23:00:47 +0000",
+      "date": "Mon, 21 Dec 2026 10:00:55 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/famalicao-x-porto-pelo-portugues-veja-provaveis-escalacoes-e-onde-assi.html"
+      "materia": "materia/sao-paulo-deve-fechar-o-ano-com-buraco-milionario-no-orcamento-por-fal.html"
     },
     {
-      "title": "Rio Ave x Benfica: veja as prováveis escalações e onde assistir ao jogo pelo Campeonato Português",
-      "desc": "Embalado por sete vitórias consecutivas no Campeonato Português, o Benfica visita o Rio Ave em busca de igualar a pontuação do líder Porto. Nesta segunda-feira, o Benfica visita o Rio Ave pela 15ª rodada do Campeonato Português .",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261130__D93W3B8__v1__HighRes__FblPorLigaBenficaFamalicao.webp",
-      "url": "https://www.gazetaesportiva.com/times/benfica/rio-ave-x-benfica-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-pelo-campeonato-portugues/",
+      "title": "Com Arthur e Allan na liderança, Palmeiras utilizou 16 jogadores da base em 2026",
+      "desc": "Com Arthur e Allan na liderança, Palmeiras utilizou 16 jogadores da base em 2026 O Palmeiras utilizou 16 jogadores formados em suas categorias de base na equipe profissional ao longo da temporada 2026.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/09122026_cg_palmeiras_9451_84.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-16-jogadores-base-arthur-allan-2026/",
       "source": "Gazeta Esportiva",
-      "date": "Sun, 20 Dec 2026 23:00:22 +0000",
+      "date": "Mon, 21 Dec 2026 10:00:47 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/rio-ave-x-benfica-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo.html"
+      "materia": "materia/com-arthur-e-allan-na-lideranca-palmeiras-utilizou-16-jogadores-da-bas.html"
     },
     {
-      "title": "Messi se emociona ao recordar conquista da Copa do Mundo e apoio do pai",
-      "desc": "Lionel Messi relembrou momentos marcantes de sua trajetória com a Seleção Argentina e destacou a importância do apoio familiar ao longo da carreira.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/11/AFP__20261128__2307190891__v1__MidRes__ColumbusCrewVInterMiamiCfAudi2026MlsCupPlayof.webp",
-      "url": "https://www.gazetaesportiva.com/messi/messi-relembra-sacrificios-pela-argentina-e-emociona-ao-falar-do-pai/",
+      "title": "Santos retorna à Libertadores após seis anos e tenta montar “seleção” com Neymar",
+      "desc": "O Santos está de volta à Copa Libertadores após seis anos de ausência e planeja montar um elenco competitivo para 2027.",
+      "img": "https://static.gazetaesportiva.com/uploads/imagem/2020/06/05/8028451044_caa3ce69fb_h.jpg",
+      "url": "https://www.gazetaesportiva.com/times/santos/santos-volta-a-libertadores-apos-seis-anos-e-planeja-elenco-com-neymar/",
       "source": "Gazeta Esportiva",
-      "date": "Sun, 20 Dec 2026 22:48:29 +0000",
+      "date": "Mon, 21 Dec 2026 10:00:43 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/messi-se-emociona-ao-recordar-conquista-da-copa-do-mundo-e-apoio-do-pa.html"
+      "materia": "materia/santos-retorna-a-libertadores-apos-seis-anos-e-tenta-montar-selecao-co.html"
     },
     {
-      "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
-      "desc": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC).",
+      "title": "ESA lançará chamada de cápsula tripulada europeia já em fevereiro de 2027",
+      "desc": "A Agência Espacial Europeia prepara-se para lançar um concurso já em fevereiro de 2027 para a adjudicação de três contratos para estudos preliminares de projeto de uma cápsula tripulada europeia.",
+      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Launch-European-Crew-Capsule-Call-as-Early-as-February-2027.webp",
+      "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
+      "source": "SpaceTech",
+      "date": "2026-12-21",
+      "categoria": "Ciência",
+      "materia": "materia/esa-lancara-chamada-de-capsula-tripulada-europeia-ja-em-fevereiro-de-2.html"
+    },
+    {
+      "title": "APOD: 2026, 21 de dezembro – NGC 1365: A Grande Galáxia Espiral Barrada",
+      "desc": "APOD Science APOD APOD: 2026 21 de dezembro – NGC… Arquivo APOD de hoje Índice de envios Pesquisar Calendário RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "source": "SpaceTech",
+      "date": "2026-12-21",
+      "categoria": "Ciência",
+      "materia": "materia/apod-2026-21-de-dezembro-ngc-1365-a-grande-galaxia-espiral-barrada.html"
+    },
+    {
+      "title": "Cobertura ao vivo: Arianespace lançará Metop-SGB1 após problema no sistema terrestre",
+      "desc": "O satélite é o segundo de um par de espaçonaves em órbita polar para monitorar o clima e os impactos climáticos. A decolagem do espaçoporto europeu na Guiana Francesa está marcada para as 21h36. hora local (19h36 EST / 0036 UTC).",
       "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
       "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
       "source": "SpaceTech",
       "date": "2026-12-20",
       "categoria": "Ciência",
-      "materia": "materia/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system.html"
+      "materia": "materia/cobertura-ao-vivo-arianespace-lancara-metop-sgb1-apos-problema-no-sist.html"
     },
     {
-      "title": "What’s Happening in Space Policy December 20-31, 2026",
-      "desc": "Here is SpacePolicyOnline.com’s list of space policy events for the rest of the year, December 20-31, 2026, and any insight we can offer about them. The House is scheduled to […]",
+      "title": "O que está acontecendo na política espacial de 20 a 31 de dezembro de 2026",
+      "desc": "Aqui está a lista de eventos de política espacial do SpacePolicyOnline.com para o resto do ano, de 20 a 31 de dezembro de 2026, e qualquer visão que possamos oferecer sobre eles. A Câmara está programada para […]",
       "img": "https://spacepolicyonline.com/wp-content/uploads/2019/12/happy-holidays-penguin-300x234.png",
       "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/",
       "source": "SpaceTech",
       "date": "2026-12-20",
       "categoria": "Ciência",
-      "materia": "materia/whats-happening-in-space-policy-december-20-31-2026.html"
-    },
-    {
-      "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-      "desc": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m.",
-      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
-      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-      "source": "SpaceTech",
-      "date": "2026-12-20",
-      "categoria": "Ciência",
-      "materia": "materia/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-fligh.html"
-    },
-    {
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "desc": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-      "source": "SpaceTech",
-      "date": "2026-12-20",
-      "categoria": "Ciência",
-      "materia": "materia/apod-2026-december-20-solstice-a-year-of-california-sunsets.html"
+      "materia": "materia/o-que-esta-acontecendo-na-politica-espacial-de-20-a-31-de-dezembro-de.html"
     },
     {
       "title": "IBGE participa de encontro de catadores e catadoras, em São Paulo",
