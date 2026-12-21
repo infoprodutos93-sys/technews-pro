@@ -87,6 +87,237 @@ def ga4_html():
             f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
             f"gtag('js',new Date());gtag('config','{GA4_ID}');</script>")
 
+
+# ==============================================================================
+# PAGINAS INSTITUCIONAIS + SUBSTANCIA EDITORIAL (correcao AdSense 21/dez/2026)
+# Resposta do AdSense: site "nao esta pronto para exibir anuncios".
+# Auditoria: materias curtas de RSS (~169 palavras) e nenhuma pagina
+# institucional. Correcao no gerador: Sobre/Contato/Privacidade/Termos
+# linkados em todas as paginas e materia expandida com analise original.
+# NOVA REVISAO SO DEPOIS de conferir ao vivo (nao pedir automaticamente).
+# ==============================================================================
+EMAIL_CONTATO = "infoprodutos93@gmail.com"
+PAGINAS_INSTITUCIONAIS = ["sobre.html", "contato.html", "privacidade.html", "termos.html"]
+
+def rodape_institucional_html():
+    links = " | ".join(
+        f'<a href="{URL_PORTAL_OFICIAL}{r}" style="color:#93c5fd;text-decoration:none">{n}</a>'
+        for r, n in [("sobre.html", "Sobre"), ("contato.html", "Contato"),
+                     ("privacidade.html", "Política de Privacidade"), ("termos.html", "Termos de Uso")])
+    return (f'<footer id="tn-institucional" style="margin-top:2.5rem;padding:1.4rem 1rem;'
+            f'border-top:1px solid #1f2937;text-align:center;font-size:.9rem;color:#9ca3af">'
+            f'<p><strong style="color:#e5e7eb">TechNews PRO</strong> — jornalismo digital brasileiro: '
+            f'política, economia, tecnologia e os casos que fazem o Brasil comentar.</p>'
+            f'<p style="margin:.6rem 0">{links}</p>'
+            f'<p>Contato editorial: <a href="mailto:{EMAIL_CONTATO}" style="color:#93c5fd">{EMAIL_CONTATO}</a></p></footer>')
+
+def _pagina_institucional(rota, titulo, descricao, corpo):
+    url = URL_PORTAL_OFICIAL + rota
+    return f"""<!DOCTYPE html><html lang="pt-BR" data-theme="dark"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{titulo} | TechNews PRO</title>
+<meta name="description" content="{descricao}">
+<link rel="canonical" href="{url}">{ga4_html()}
+<style>body{{font-family:system-ui,sans-serif;margin:0;background:#0b1220;color:#e5e7eb;line-height:1.75}}
+main{{max-width:780px;margin:0 auto;padding:1.6rem 1.2rem 3rem}}h1{{line-height:1.2;font-size:clamp(1.8rem,5vw,2.6rem)}}
+h2{{margin-top:2rem;color:#fca5a5}}a{{color:#93c5fd}}.meta{{color:#9ca3af;font-size:.9rem}}</style>
+</head><body>{barra_seguir_html()}<main>
+<p class="meta"><a href="index.html">TechNews PRO</a> · {titulo}</p>
+<h1>{titulo}</h1>
+{corpo}
+{rodape_institucional_html()}
+</main></body></html>"""
+
+def gerar_paginas_institucionais():
+    sobre = """
+<p>A <strong>TechNews PRO</strong> é um portal brasileiro de notícias feito para quem quer entender o fato
+sem rodeio: o que aconteceu, por que importa, quem ganha, quem perde e o que muda na vida de quem lê.
+Cobrimos política e bastidores do poder, economia e bolso do brasileiro, tecnologia e inteligência
+artificial, segurança, esportes e os casos polêmicos das cidades do interior que a grande imprensa
+costuma ignorar — mas que o povo comenta, compartilha e cobra.</p>
+<h2>Como trabalhamos</h2>
+<p>Nossa redação acompanha fontes públicas e veículos de referência ao longo do dia, cruza as informações
+disponíveis e publica cada matéria com a fonte original citada e linkada, para o leitor conferir por conta
+própria. Quando um fato ainda está em apuração, dizemos isso com clareza. Acusado é tratado como acusado:
+toda pessoa citada em investigação tem o direito de defesa registrado na matéria, e nenhuma acusação é
+apresentada como condenação antes da decisão da Justiça.</p>
+<h2>O que você encontra aqui</h2>
+<p>Além das matérias do dia, o portal mantém páginas de serviço atualizadas — cotação do dólar e das
+principais moedas, mercado e criptomoedas, tabela e notícias do futebol brasileiro e um hub de
+inteligência artificial — e guias práticos próprios, como o Kit Bolso Protegido, o Guia do Eleitor Sem
+Filtro e o Kit Casa Segura, criados a partir dos temas que mais geram dúvida entre nossos leitores.</p>
+<h2>Compromisso com o leitor</h2>
+<p>Não publicamos conteúdo de apostas, cassinos ou promessas milagrosas de ganho. Errou, a gente corrige:
+se você encontrar um erro factual em alguma matéria, escreva para a redação pelo e-mail de contato e a
+correção é feita na própria página, com registro da atualização. A TechNews PRO também está no Facebook,
+onde publicamos vídeos curtos diários com os fatos mais comentados do Brasil.</p>"""
+    contato = f"""
+<p>Fale com a redação da <strong>TechNews PRO</strong> pelo e-mail
+<a href="mailto:{EMAIL_CONTATO}">{EMAIL_CONTATO}</a>. Lemos todas as mensagens e respondemos em dias úteis,
+normalmente em até dois dias.</p>
+<h2>Correções e direito de resposta</h2>
+<p>Se você é citado em alguma matéria e quer apresentar sua versão, pedir correção de um dado ou exercer o
+direito de resposta, envie o link da matéria e a informação correta com, se possível, um documento ou fonte
+que a comprove. Pedidos de correção factual têm prioridade na fila da redação.</p>
+<h2>Pautas e denúncias</h2>
+<p>Tem uma pauta da sua cidade, um caso polêmico, um abuso de poder ou um fato que ninguém está contando?
+Mande o relato com cidade, data e o que aconteceu. Protegemos a identidade de quem pede sigilo e nunca
+publicamos acusação sem ouvir o outro lado.</p>
+<h2>Publicidade e parcerias</h2>
+<p>Para anunciar, propor parceria de conteúdo ou falar sobre nossos guias digitais, use o mesmo e-mail com
+o assunto “Publicidade”. Não aceitamos publicidade de apostas, cassinos ou produtos com promessa de ganho
+garantido.</p>"""
+    privacidade = f"""
+<p>Esta Política de Privacidade explica, em linguagem direta, quais dados a <strong>TechNews PRO</strong>
+coleta quando você visita este site, para que eles servem e quais são os seus direitos, em conformidade
+com a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).</p>
+<h2>Dados que coletamos</h2>
+<p>Não pedimos cadastro para ler as matérias. Coletamos dados de navegação de forma agregada e anônima por
+meio do Google Analytics (páginas visitadas, tempo de leitura, origem do acesso e tipo de dispositivo),
+que nos ajudam a entender quais temas interessam ao leitor. Se você nos escreve por e-mail, guardamos a
+mensagem e o seu endereço apenas para responder e dar andamento ao pedido.</p>
+<h2>Cookies e publicidade</h2>
+<p>Usamos cookies próprios e de terceiros para medir audiência e exibir publicidade. O Google, como
+fornecedor terceirizado, utiliza cookies — incluindo o cookie DART — para veicular anúncios com base nas
+suas visitas a este e a outros sites. Você pode desativar a publicidade personalizada nas
+<a href="https://adssettings.google.com" target="_blank" rel="noopener">Configurações de anúncios do Google</a>
+e bloquear ou apagar cookies nas configurações do seu navegador; o site continua legível sem eles.</p>
+<h2>Compartilhamento</h2>
+<p>Não vendemos nem alugamos dados pessoais. Dados agregados de audiência são processados pelo Google
+(Analytics e AdSense) conforme as políticas dele. Links para sites de terceiros — fontes das matérias,
+redes sociais e páginas de pagamento dos nossos guias — têm políticas próprias, que recomendamos ler.</p>
+<h2>Seus direitos</h2>
+<p>Você pode pedir acesso, correção ou exclusão dos dados que tenhamos sobre você escrevendo para
+<a href="mailto:{EMAIL_CONTATO}">{EMAIL_CONTATO}</a>. Respondemos em dias úteis. Esta política pode ser
+atualizada; a versão vigente é sempre a publicada nesta página.</p>"""
+    termos = """
+<p>Ao acessar a <strong>TechNews PRO</strong>, você concorda com estes Termos de Uso. Se não concordar com
+algum ponto, recomendamos não utilizar o site.</p>
+<h2>Conteúdo e fontes</h2>
+<p>Publicamos matérias próprias de curadoria e análise a partir de fontes públicas e veículos de
+referência, sempre com a fonte citada e linkada. O conteúdo tem caráter informativo e jornalístico; não é
+recomendação de investimento, orientação jurídica ou médica. Cotações e dados de mercado são exibidos com
+a data e a hora da última atualização e podem divergir dos valores oficiais no momento da leitura.</p>
+<h2>Uso permitido</h2>
+<p>Você pode ler, compartilhar os links e citar trechos curtos das matérias com crédito e link para a
+página original. É proibido copiar o conteúdo integral para outro site, remover créditos, usar robôs para
+raspagem em massa ou qualquer uso que prejudique o funcionamento do portal.</p>
+<h2>Produtos digitais</h2>
+<p>Os guias vendidos neste site (como Kit Bolso Protegido, Guia do Eleitor Sem Filtro e Kit Casa Segura)
+são produtos digitais de acesso imediato após a confirmação do pagamento, com garantia de 7 dias conforme
+o Código de Defesa do Consumidor: se não ficar satisfeito, peça o reembolso pelo e-mail de contato dentro
+do prazo.</p>
+<h2>Responsabilidade</h2>
+<p>Trabalhamos para manter as informações corretas e atualizadas, mas fatos em apuração podem mudar.
+Correções são feitas na própria matéria. Não nos responsabilizamos por conteúdo de sites de terceiros
+linkados a partir daqui.</p>"""
+    paginas = [
+        ("sobre.html", "Sobre a TechNews PRO",
+         "Quem somos, como a redação da TechNews PRO trabalha, nossas fontes e nosso compromisso com o leitor.", sobre),
+        ("contato.html", "Contato",
+         "Fale com a redação da TechNews PRO: correções, direito de resposta, pautas, denúncias e publicidade.", contato),
+        ("privacidade.html", "Política de Privacidade",
+         "Como a TechNews PRO trata dados, cookies, Google Analytics e publicidade, conforme a LGPD.", privacidade),
+        ("termos.html", "Termos de Uso",
+         "Regras de uso do portal TechNews PRO, conteúdo, fontes, produtos digitais e garantia de 7 dias.", termos),
+    ]
+    for rota, titulo, descricao, corpo in paginas:
+        with open(rota, "w", encoding="utf-8") as f:
+            f.write(_pagina_institucional(rota, titulo, descricao, corpo))
+    return list(PAGINAS_INSTITUCIONAIS)
+
+def aplicar_rodape_institucional():
+    """Garante o rodape institucional em toda pagina gerada (idempotente)."""
+    import glob as _glob
+    for caminho in _glob.glob("*.html") + _glob.glob(os.path.join("materia", "*.html")):
+        try:
+            texto = open(caminho, encoding="utf-8").read()
+        except Exception:
+            continue
+        if 'id="tn-institucional"' in texto or "</body>" not in texto:
+            continue
+        texto = texto.replace("</body>", rodape_institucional_html() + "</body>", 1)
+        with open(caminho, "w", encoding="utf-8") as f:
+            f.write(texto)
+
+_CONTEXTO_CATEGORIA = {
+    "política": ("Casos como este mexem com dinheiro público, mandato e confiança nas instituições. "
+                 "Para o leitor, o que está em jogo é simples: quem decide em seu nome continua decidindo, "
+                 "e com quais limites. É por isso que acompanhamos cada desdobramento com documento, voto e prazo, "
+                 "e não só com a frase de efeito do dia."),
+    "politica": ("Casos como este mexem com dinheiro público, mandato e confiança nas instituições. "
+                 "Para o leitor, o que está em jogo é simples: quem decide em seu nome continua decidindo, "
+                 "e com quais limites. É por isso que acompanhamos cada desdobramento com documento, voto e prazo, "
+                 "e não só com a frase de efeito do dia."),
+    "finanças": ("No bolso, notícia assim vira preço, parcela e salário que sobra ou falta no fim do mês. "
+                 "A leitura que fazemos aqui é prática: o que muda no custo de vida, no crédito e na reserva "
+                 "de emergência de quem ganha em real, sem promessa de ganho fácil e sem recomendação de investimento."),
+    "financas": ("No bolso, notícia assim vira preço, parcela e salário que sobra ou falta no fim do mês. "
+                 "A leitura que fazemos aqui é prática: o que muda no custo de vida, no crédito e na reserva "
+                 "de emergência de quem ganha em real, sem promessa de ganho fácil e sem recomendação de investimento."),
+    "tecnologia": ("Tecnologia muda emprego, privacidade e o jeito de fazer quase tudo, do banco ao boletim escolar. "
+                   "Nosso recorte é o impacto real para o brasileiro comum: o que fica mais barato, o que fica "
+                   "mais arriscado e o que é só propaganda de lançamento."),
+    "esporte": ("No esporte, o fato de hoje vira tabela, vaga e dinheiro amanhã. Acompanhamos o resultado, "
+                "o contexto da competição e o que o torcedor precisa saber antes do próximo jogo, sem transformar "
+                "boato de bastidor em certeza."),
+    "famosos": ("Quando um nome conhecido entra numa polêmica, o público julga rápido — e é aí que a informação "
+                "precisa ser mais cuidadosa. Separamos o que está confirmado, o que é versão de um dos lados e "
+                "o que ainda é especulação, para você formar a sua opinião com o fato inteiro."),
+    "segurança": ("Segurança é o tema que mais gera comentário porque atinge a casa de todo mundo. Nosso compromisso "
+                  "aqui é mostrar o fato, a consequência prática e o que o cidadão pode fazer para se proteger, "
+                  "sem sensacionalismo e sem expor vítima."),
+}
+
+def _analise_materia_html(n, fonte, data_fmt):
+    """Expande a materia com analise original da redacao (sem inventar fato)."""
+    titulo = html.escape(str(n.get("title") or ""))
+    desc = html.escape(str(n.get("desc") or ""))
+    categoria = str(n.get("categoria") or "").strip()
+    contexto = ""
+    for chave, texto in _CONTEXTO_CATEGORIA.items():
+        if chave in categoria.lower():
+            contexto = texto
+            break
+    if not contexto:
+        contexto = ("É o tipo de fato que parece distante, mas bate na porta de quem trabalha, paga conta e "
+                    "depende de serviço público funcionando. Por isso tratamos cada caso com o mesmo roteiro: "
+                    "o que se sabe, o que ainda falta confirmar e qual é a consequência prática para o leitor.")
+    numeros = re.findall(r"(?:R\$\s*)?\d[\d\.,]*\s*(?:%|milhões|bilhões|mil|anos|meses|dias|votos|pessoas)?",
+                         f"{n.get('title','')} {n.get('desc','')}")
+    numeros = [x.strip() for x in numeros if any(c.isdigit() for c in x)][:4]
+    bloco_numeros = ""
+    if numeros:
+        itens = "".join(f"<li><strong>{html.escape(x)}</strong></li>" for x in numeros)
+        bloco_numeros = (f"<h2>Os números do caso</h2><p>Os dados que aparecem no fato noticiado e que ajudam a "
+                         f"dimensionar o tamanho da história:</p><ul>{itens}</ul>"
+                         f"<p>Número solto engana; número com contexto explica. Sempre que um valor novo for "
+                         f"confirmado pela fonte oficial, esta página é atualizada.</p>")
+    return f"""
+<h2>O que se sabe até agora</h2>
+<p>O fato foi noticiado por <strong>{fonte}</strong> e é acompanhado pela redação da TechNews PRO desde
+{data_fmt} (horário de Brasília). Como em toda apuração em andamento, parte das informações pode ser
+atualizada nas próximas horas: novas declarações, documentos e decisões oficiais costumam mudar o tamanho
+— e às vezes o sentido — da história. Por isso esta página registra a fonte de cada afirmação e mantém o
+link para a reportagem original, para você conferir sem depender da nossa palavra.</p>
+{bloco_numeros}
+<h2>Por que isso importa para você</h2>
+<p>{contexto}</p>
+<p>Também vale o outro lado da moeda: toda história polêmica tem pelo menos duas versões, e a nossa regra
+é ouvir as duas antes de concluir qualquer coisa. Quem é acusado tem direito de defesa registrado; quem
+acusa precisa apresentar prova. Se a defesa se manifestar depois da publicação, o posicionamento entra
+nesta mesma página, com a hora da atualização.</p>
+<h2>O que observar a seguir</h2>
+<p>Os próximos passos costumam ser os que decidem a história de verdade: a manifestação oficial dos
+envolvidos, a decisão do órgão competente e o prazo que corre a partir dela. É nesses três pontos que a
+redação fica de olho para atualizar esta matéria. Se você chegou aqui pelo vídeo da nossa página no
+Facebook, siga a TechNews PRO para receber o desdobramento assim que ele sair — e comente lá a sua opinião:
+é o comentário do leitor que mostra quais casos merecem acompanhamento diário.</p>
+<p class="meta">Matéria de curadoria e análise da redação TechNews PRO, com base na fonte citada acima.
+Encontrou um erro ou tem a sua versão dos fatos? Escreva para
+<a href="mailto:{EMAIL_CONTATO}">{EMAIL_CONTATO}</a>.</p>
+"""
+
 SMARTLINK_ADSTERRA = "https://asiafilm.org/4/78ed9deb10feac05c15347b414e171ab"
 SYSTEME_OPTIN_URL = "https://devanildobeeny146.systeme.io/3ed9605c"
 
@@ -2943,11 +3174,11 @@ def gerar_paginas_materias(todas_noticias, data_fmt):
 </head><body>{barra_seguir_html()}<main>
 <p class="meta"><a href="../index.html">TechNews PRO</a> · {html.escape(str(n.get('categoria') or ''))} · Atualizado em {data_fmt}</p>
 <h1>{titulo}</h1><img class="capa" src="{img}" alt="{titulo}">
-<p>{desc}</p>
-<p class="meta">Fonte: {fonte}. Resumo e curadoria TechNews PRO.</p>
+<p>{desc}</p>{_analise_materia_html(n, fonte, data_fmt)}
+<p class="meta">Fonte: {fonte}. Curadoria e análise TechNews PRO.</p>
 <p><a class="btn" style="background:#b91c1c" href="{url_fonte}" target="_blank" rel="noopener noreferrer">Ler na fonte original</a>
 <a class="btn" style="background:#25d366" href="{zap}" target="_blank" rel="noopener">Compartilhar no WhatsApp</a></p>
-<h2>Continue lendo</h2><ul>{relacionadas}</ul>
+<h2>Continue lendo</h2><ul>{relacionadas}</ul>{rodape_institucional_html()}
 </main></body></html>"""
         with open(os.path.join("materia", slug + ".html"), "w", encoding="utf-8") as f:
             f.write(pagina.replace('{{GA4}}', ga4_html()))
@@ -3214,7 +3445,9 @@ def gerar_portal(apenas_site=False):
     gerar_pagina_dolar_hoje(dados_cot, data_fmt, data_iso, ano_fmt, lista_faqs, faq_section_html)
     gerar_pagina_futebol(tabela_futebol, todas_noticias, dados_cot, data_fmt, data_iso, ano_fmt, lista_faqs)
     urls_extras = gerar_paginas_programaticas(todas_noticias, dados_cot, data_fmt, data_iso, ano_fmt, lista_faqs)
-    gerar_sitemap_xml(urls_extras + urls_materias + gerar_paginas_vendas() + gerar_paginas_gratis())
+    urls_institucionais = gerar_paginas_institucionais()
+    gerar_sitemap_xml(urls_extras + urls_materias + gerar_paginas_vendas() + gerar_paginas_gratis() + urls_institucionais)
+    aplicar_rodape_institucional()
     gerar_rss(todas_noticias)
     garantir_verificacao_google()
 

@@ -3,11 +3,11 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-21T10:46:30-03:00",
+  "updated_at_brt": "2026-12-21T18:29:57-03:00",
   "market_rates": {
-    "USD_BRL": 5.7,
-    "EUR_BRL": 6.18,
-    "BTC_BRL": 420000.0
+    "USD_BRL": 5.6476,
+    "EUR_BRL": 6.0382,
+    "BTC_BRL": 253949.0
   },
   "brasileirao_serie_a_top4": [
     {
@@ -39,97 +39,147 @@
       "vitorias": 18
     }
   ],
-  "total_articles": 30,
+  "total_articles": 34,
   "articles": [
     {
-      "title": "Tigres, do México, anuncia Tiago Nunes como novo técnico",
-      "desc": "Tigres, do México, anuncia Tiago Nunes como novo técnico O brasileiro Tiago Nunes foi anunciado na noite de domingo como o novo técnico do Tigres do México , que iniciou um processo de reestruturação. El Profe Tiago ya es Tigre.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/05/AFP__20260507__B28E3EG__v1__MidRes__FblLibertadoresMirassolLiga.webp",
-      "url": "https://www.gazetaesportiva.com/futebol/mercado/tigres-mexico-tiago-nunes-tecnico/",
-      "source": "Gazeta Esportiva",
-      "date": "Mon, 21 Dec 2026 13:40:31 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/tigres-do-mexico-anuncia-tiago-nunes-como-novo-tecnico.html"
+      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 21 a 25 de dezembro",
+      "desc": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (21) a Agenda IBGE para a semana de 21 a 25 de dezembro de 2026.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Agenda-IBGE_HOME.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49154-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-21-a-25-de-dezembro.html",
+      "source": "IBGE Oficial",
+      "date": "21/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-21-a-2.html"
     },
     {
-      "title": "Julgamento da morte de Maradona revela detalhes das últimas 24 horas de vida do ídolo argentino",
-      "desc": "Às vésperas do veredicto sobre os seis profissionais de saúde acusados pela morte de Diego Maradona, depoimentos e provas reunidas durante o julgamento reconstituem as últimas 24 horas de vida do ídolo argentino.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261219__E2XN3T3__v1__HighRes__FilesArgentinaFblMaradonaDeathTrial.webp",
-      "url": "https://www.gazetaesportiva.com/times/argentina/julgamento-da-morte-de-maradona-revela-detalhes-das-ultimas-24-horas-de-vida-do-idolo-argentino/",
-      "source": "Gazeta Esportiva",
-      "date": "Mon, 21 Dec 2026 13:30:41 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/julgamento-da-morte-de-maradona-revela-detalhes-das-ultimas-24-horas-d.html"
-    },
-    {
-      "title": "São Paulo deve fechar o ano com ‘buraco’ milionário no orçamento por falta de vendas",
-      "desc": "São Paulo deve ter 'buraco' de R$ 180 milhões no orçamento por falta de vendas A gestão do atual presidente Harry Massis Jr ., do São Paulo , deve apresentar o orçamento final deste ano com um grande déficit no balanço final.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/10/HU3K7geW0AA04oY-1.webp",
-      "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-deve-ter-buraco-de-r-180-milhoes-no-orcamento-por-falta-de-vendas/",
-      "source": "Gazeta Esportiva",
-      "date": "Mon, 21 Dec 2026 10:00:55 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/sao-paulo-deve-fechar-o-ano-com-buraco-milionario-no-orcamento-por-fal.html"
-    },
-    {
-      "title": "Com Arthur e Allan na liderança, Palmeiras utilizou 16 jogadores da base em 2026",
-      "desc": "Com Arthur e Allan na liderança, Palmeiras utilizou 16 jogadores da base em 2026 O Palmeiras utilizou 16 jogadores formados em suas categorias de base na equipe profissional ao longo da temporada 2026.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/09122026_cg_palmeiras_9451_84.webp",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-16-jogadores-base-arthur-allan-2026/",
-      "source": "Gazeta Esportiva",
-      "date": "Mon, 21 Dec 2026 10:00:47 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/com-arthur-e-allan-na-lideranca-palmeiras-utilizou-16-jogadores-da-bas.html"
-    },
-    {
-      "title": "Santos retorna à Libertadores após seis anos e tenta montar “seleção” com Neymar",
-      "desc": "O Santos está de volta à Copa Libertadores após seis anos de ausência e planeja montar um elenco competitivo para 2027.",
-      "img": "https://static.gazetaesportiva.com/uploads/imagem/2020/06/05/8028451044_caa3ce69fb_h.jpg",
-      "url": "https://www.gazetaesportiva.com/times/santos/santos-volta-a-libertadores-apos-seis-anos-e-planeja-elenco-com-neymar/",
-      "source": "Gazeta Esportiva",
-      "date": "Mon, 21 Dec 2026 10:00:43 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/santos-retorna-a-libertadores-apos-seis-anos-e-tenta-montar-selecao-co.html"
-    },
-    {
-      "title": "ESA lançará chamada de cápsula tripulada europeia já em fevereiro de 2027",
-      "desc": "A Agência Espacial Europeia prepara-se para lançar um concurso já em fevereiro de 2027 para a adjudicação de três contratos para estudos preliminares de projeto de uma cápsula tripulada europeia.",
-      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Launch-European-Crew-Capsule-Call-as-Early-as-February-2027.webp",
-      "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
+      "title": "NASA antecipa o controle da missão da base lunar",
+      "desc": "Os líderes da NASA e o diretor de vôo da Apollo, Gene Kranz, se reuniram no Johnson Space Center para compartilhar a visão da agência para o Controle da Missão da Base Lunar.",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg",
+      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
       "source": "SpaceTech",
       "date": "2026-12-21",
       "categoria": "Ciência",
-      "materia": "materia/esa-lancara-chamada-de-capsula-tripulada-europeia-ja-em-fevereiro-de-2.html"
+      "materia": "materia/nasa-antecipa-o-controle-da-missao-da-base-lunar.html"
     },
     {
-      "title": "APOD: 2026, 21 de dezembro – NGC 1365: A Grande Galáxia Espiral Barrada",
-      "desc": "APOD Science APOD APOD: 2026 21 de dezembro – NGC… Arquivo APOD de hoje Índice de envios Pesquisar Calendário RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "title": "NASA aprendeu a pilotar naves espaciais por décadas com um único tanque de combustível",
+      "desc": "A LRO praticamente eliminou a necessidade de disparar os seus propulsores para realizar uma manobra crítica que anteriormente representava a maior parte do consumo de combustível da nave espacial.",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png",
+      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
       "source": "SpaceTech",
       "date": "2026-12-21",
       "categoria": "Ciência",
-      "materia": "materia/apod-2026-21-de-dezembro-ngc-1365-a-grande-galaxia-espiral-barrada.html"
+      "materia": "materia/nasa-aprendeu-a-pilotar-naves-espaciais-por-decadas-com-um-unico-tanqu.html"
     },
     {
-      "title": "Cobertura ao vivo: Arianespace lançará Metop-SGB1 após problema no sistema terrestre",
-      "desc": "O satélite é o segundo de um par de espaçonaves em órbita polar para monitorar o clima e os impactos climáticos. A decolagem do espaçoporto europeu na Guiana Francesa está marcada para as 21h36. hora local (19h36 EST / 0036 UTC).",
-      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
-      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+      "title": "2026: O Ano da Ciência Extraordinária – Vamos fazer uma retrospectiva",
+      "desc": "2026 foi um ano marcante para a NASA Science e estou entusiasmado em compartilhar uma análise de muitos dos destaques que o definiram.",
+      "img": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
+      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
       "source": "SpaceTech",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "categoria": "Ciência",
-      "materia": "materia/cobertura-ao-vivo-arianespace-lancara-metop-sgb1-apos-problema-no-sist.html"
+      "materia": "materia/2026-o-ano-da-ciencia-extraordinaria-vamos-fazer-uma-retrospectiva.html"
     },
     {
-      "title": "O que está acontecendo na política espacial de 20 a 31 de dezembro de 2026",
-      "desc": "Aqui está a lista de eventos de política espacial do SpacePolicyOnline.com para o resto do ano, de 20 a 31 de dezembro de 2026, e qualquer visão que possamos oferecer sobre eles. A Câmara está programada para […]",
-      "img": "https://spacepolicyonline.com/wp-content/uploads/2019/12/happy-holidays-penguin-300x234.png",
-      "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/",
+      "title": "SpaceX Super Heavy Booster dirige-se para plataforma de lançamento",
+      "desc": "O Super Heavy Booster 24 da SpaceX é visto durante o transporte para o Complexo de Lançamento 39A, quinta-feira, 17 de dezembro de 2026, no Centro Espacial Kennedy da NASA, na Flórida.",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+      "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
       "source": "SpaceTech",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "categoria": "Ciência",
-      "materia": "materia/o-que-esta-acontecendo-na-politica-espacial-de-20-a-31-de-dezembro-de.html"
+      "materia": "materia/spacex-super-heavy-booster-dirige-se-para-plataforma-de-lancamento.html"
+    },
+    {
+      "title": "O Último Voo da Nave: Xuxa reúne time de famosos em show no Maracanã",
+      "desc": "Xuxa Meneghel reuniu diversos famosos no Maracanã, no Rio de Janeiro, para o show O Último Voo da Nave, neste domingo (20).O que aconteceuCom ingressos esgotados, a apresentação reuniu diferentes gerações de fãs da rainha dos...",
+      "img": "https://conteudo.imguol.com.br/c/splash/d5/2026/12/20/thaynara-og-no-show-da-xuxa-1797799719009_v2_4x3.jpg",
+      "url": "https://www.uol.com.br/splash/noticias/2026/12/20/o-ultimo-voo-da-nave-xuxa-reune-famosos-em-show-no-maracana.ghtm",
+      "source": "Uol.com.br",
+      "date": "2026-12-20",
+      "categoria": "⭐ Famosos",
+      "materia": "materia/o-ultimo-voo-da-nave-xuxa-reune-time-de-famosos-em-show-no-maracana.html"
+    },
+    {
+      "title": "Governo nacional quer contrariar concentração dos fluxos turísticos em Lisboa, Algarve e Madeira",
+      "desc": "O secretário de Estado do Turismo afirmou hoje que Portugal deverá aproximar-se dos 35 milhões de turistas internacionais em 2026, defendendo a valorização do património cultural como instrumento de desconcentração dos fluxos...",
+      "img": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3AOhaasP4Pv57B89T24oTB87KiJb5UoP25nIe2qA1NmCpjIfHAmi43df%2B77ABoutKBvkWMZiJyl3ZUARTaX6UHUz6XlAwcjg4rbOqXdlCm5eJyM3os%2BnfTajaQ1sYXRrmThZV1HoIGqWuVCjW7FfgRuA%3D%3D",
+      "url": "https://sapo.pt/artigo/governo-nacional-quer-contrariar-concentracao-dos-fluxos-turisticos-em-lisboa-algarve-e-madeira-6b284c13b87d6f3c059a1174",
+      "source": "Sapo.pt",
+      "date": "2026-12-20",
+      "categoria": "🏛️ Política",
+      "materia": "materia/governo-nacional-quer-contrariar-concentracao-dos-fluxos-turisticos-em.html"
+    },
+    {
+      "title": "Governo prevê que Portugal se aproxime dos 35 milhões de turistas internacionais em 2026",
+      "desc": "O secretário de Estado do Turismo afirmou hoje que Portugal deverá aproximar-se dos 35 milhões de turistas internacionais em 2026, defendendo a valorização do património cultural como instrumento de desconcentração dos fluxos...",
+      "img": "https://executivedigest.b-cdn.net/wp-content/uploads/2026/08/generica-lusa-politica-02.jpg",
+      "url": "https://executivedigest.sapo.pt/governo-preve-que-portugal-se-aproxime-dos-35-milhoes-de-turistas-internacionais-em-2026/",
+      "source": "Sapo.pt",
+      "date": "2026-12-20",
+      "categoria": "🏛️ Política",
+      "materia": "materia/governo-preve-que-portugal-se-aproxime-dos-35-milhoes-de-turistas-inte.html"
+    },
+    {
+      "title": "As notícias das 21h",
+      "desc": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:900/c:770:433:nowe:0:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1851/",
+      "source": "Observador.pt",
+      "date": "2026-12-20",
+      "categoria": "Tecnologia",
+      "materia": "materia/as-noticias-das-21h.html"
+    },
+    {
+      "title": "Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China",
+      "desc": "Medidas contrariam posição de Trump, aumentam a fiscalização sobre as exportações e podem afetar empresas de países aliados",
+      "img": "https://www.infomoney.com.br/wp-content/uploads/2026/11/475481966_b591f0.jpg?fit=2803%2C1867&quality=70&strip=all",
+      "url": "https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-novas-restricoes-a-chips-e-amplia-pressao-sobre-a-china/",
+      "source": "InfoMoney",
+      "date": "2026-12-20",
+      "categoria": "🏛️ Política",
+      "materia": "materia/senado-dos-eua-aprova-novas-restricoes-a-chips-e-amplia-pressao-sobre.html"
+    },
+    {
+      "title": "Como o estudante sul-coreano que virou referência em provas e foi alvo de suspeitas de fraude com IA acabou encontrado morto",
+      "desc": "A morte do guru dos estudos Lee Jin-woo lança luz sobre o enorme peso dos exames na definição do futuro dos jovens sul-coreanos",
+      "img": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/20/2086425254-69ff89e0-fcb9-11f1-95bb-413e7878ef9a.jpg",
+      "url": "https://www.bbc.com/portuguese/articles/cv5yy85gw8p1o",
+      "source": "BBC News",
+      "date": "2026-12-20",
+      "categoria": "Tecnologia",
+      "materia": "materia/como-o-estudante-sul-coreano-que-virou-referencia-em-provas-e-foi-alvo.html"
+    },
+    {
+      "title": "Aliados de Lula disputam espaço na Esplanada temendo o apetite do Centrão",
+      "desc": "Presidente tem articulado com o Centrão o comando dos ministérios a partir de 2027. Oito novos ministros já foram anunciados",
+      "img": "https://i.metroimg.com/h2p75yUC9AibVg_Qc5e_Kd0siMdYxL299gc0nWI4Zsg/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/07/WhatsApp-Image-2023-10-27-at-13.02.23.jpeg",
+      "url": "https://www.metropoles.com/brasil/aliados-de-lula-disputam-espaco-na-esplanada-temendo-o-apetite-do-centrao",
+      "source": "Metropoles.com",
+      "date": "2026-12-20",
+      "categoria": "🏛️ Política",
+      "materia": "materia/aliados-de-lula-disputam-espaco-na-esplanada-temendo-o-apetite-do-cent.html"
+    },
+    {
+      "title": "Ator Timothée Chalamet pede medidas de segurança na IA",
+      "desc": "O ator usou o momento de encerramento do programa Saturday Night Live, que apresentou esta semana, para pedir que sejam implementadas medidas de segurança na inteligência artificial.",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:900/c:2771:1552:nowe:36:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/12/20202913/captura-de-ecra-2026-12-20-as-202857.jpg",
+      "url": "https://observador.pt/2026/12/20/ator-timothee-chalamet-pede-medidas-de-seguranca-na-ia-nao-queremos-todos-morrer-por-isso-facam-alguma-coisa/",
+      "source": "Observador.pt",
+      "date": "2026-12-20",
+      "categoria": "⭐ Famosos",
+      "materia": "materia/ator-timothee-chalamet-pede-medidas-de-seguranca-na-ia.html"
+    },
+    {
+      "title": "Hammerfest chega ao Linux no Flathub com launcher gratuito e leve",
+      "desc": "Hammerfest no Linux via Flathub traz um launcher gratuito, leve e sem conta, para reviver o clássico de plataforma com facilidade.",
+      "img": "https://www.edivaldobrito.com.br/wp-content/uploads/2026/12/hammerfest-chega-ao-linux-no-flathub-com-launcher-gratuito-e-leve.webp",
+      "url": "https://www.edivaldobrito.com.br/hammerfest/",
+      "source": "Edivaldobrito.com.br",
+      "date": "2026-12-20",
+      "categoria": "Tecnologia",
+      "materia": "materia/hammerfest-chega-ao-linux-no-flathub-com-launcher-gratuito-e-leve.html"
     },
     {
       "title": "IBGE participa de encontro de catadores e catadoras, em São Paulo",
@@ -170,16 +220,6 @@
       "date": "18/12/2026",
       "categoria": "Finanças",
       "materia": "materia/mais-da-metade-das-mulheres-de-15-a-49-anos-e-de-homens-de-15-a-59-ano.html"
-    },
-    {
-      "title": "Entre homens, há percepção mais favorável de saúde física e mental",
-      "desc": "A PNDS entrevistou mulheres de 15 a 49 anos e homens de 15 a 59 anos sobre atenção e avaliação de saúde. - Foto: Fernando Frazão/Agência Brasil Homens de 15 a 59 anos apresentaram percentuais mais elevados de avaliação positiva...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_12/pndscapa3.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49140-entre-homens-ha-percepcao-mais-favoravel-de-saude-fisica-e-mental.html",
-      "source": "IBGE Oficial",
-      "date": "18/12/2026",
-      "categoria": "Ciência",
-      "materia": "materia/entre-homens-ha-percepcao-mais-favoravel-de-saude-fisica-e-mental.html"
     },
     {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
@@ -308,8 +348,7 @@
       "url": "https://dev.to/debatora/o-muro-dos-12-testadores-do-google-e-o-chefao-final-do-dev-android-indie-e-ninguem-te-avisa-2gam",
       "source": "Dev.to Brasil",
       "date": "Dec 18",
-      "categoria": "Tecnologia",
-      "materia": "materia/o-muro-dos-12-testadores-do-google-e-o-chefao-final-do-dev-android-ind.html"
+      "categoria": "Tecnologia"
     },
     {
       "title": "O veredito é a parte que todos evitam",
@@ -318,8 +357,7 @@
       "url": "https://dev.to/debatora/o-veredito-e-a-parte-que-todos-evitam-2f8d",
       "source": "Dev.to Brasil",
       "date": "Dec 18",
-      "categoria": "Tecnologia",
-      "materia": "materia/o-veredito-e-a-parte-que-todos-evitam.html"
+      "categoria": "Tecnologia"
     },
     {
       "title": "Argumentos famosos, placar #1: cachorro-quente é sanduíche?",
@@ -328,8 +366,7 @@
       "url": "https://dev.to/debatora/argumentos-famosos-placar-1-cachorro-quente-e-sanduiche-2471",
       "source": "Dev.to Brasil",
       "date": "Dec 18",
-      "categoria": "Tecnologia",
-      "materia": "materia/argumentos-famosos-placar-1-cachorro-quente-e-sanduiche.html"
+      "categoria": "Tecnologia"
     },
     {
       "title": "Engenharia front-end em portais de streaming: player responsivo, legendas e baixa latência em múltiplos dispositivos",
@@ -338,8 +375,7 @@
       "url": "https://dev.to/jeff_developer_66fd0c8b0f/engenharia-front-end-em-portais-de-streaming-player-responsivo-legendas-e-baixa-latencia-em-np2",
       "source": "Dev.to Brasil",
       "date": "Dec 17",
-      "categoria": "Tecnologia",
-      "materia": "materia/engenharia-front-end-em-portais-de-streaming-player-responsivo-legenda.html"
+      "categoria": "Tecnologia"
     }
   ]
 }
