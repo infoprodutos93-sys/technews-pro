@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-22T10:09:39-03:00",
+  "updated_at_brt": "2026-12-22T19:37:00-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,84 +42,104 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Corinthians avalia retorno de Cássio para a temporada de 2027",
-      "desc": "O Corinthians avalia o retorno do goleiro Cássio para a temporada de 2027. A diretoria alvinegra vê o ídolo como uma opção para aumentar a concorrência com Hugo Souza.",
-      "img": "https://static.gazetaesportiva.com/uploads/imagem/2023/12/01/agenciacorinthians-foto-213063.jpg",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-avalia-retorno-de-cassio-para-a-temporada-de-2027/",
+      "title": "Flamengo sonda Yuri Alberto, que prioriza propostas do futebol europeu",
+      "desc": "Flamengo sondou o estafe de Yuri Alberto para avaliar uma possível contratação do atacante do Corinthians em 2027. O centroavante, porém, prioriza uma transferência para o futebol europeu.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/250124.webp",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/flamengo-sondagem-yuri-alberto-corinthians/",
       "source": "Gazeta Esportiva",
-      "date": "Tue, 22 Dec 2026 12:51:47 +0000",
+      "date": "Tue, 22 Dec 2026 21:38:12 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/corinthians-avalia-retorno-de-cassio-para-a-temporada-de-2027.html"
+      "materia": "materia/flamengo-sonda-yuri-alberto-que-prioriza-propostas-do-futebol-europeu.html"
     },
     {
-      "title": "Assista aos melhores gols da semana da MLS",
-      "desc": "Assista aos melhores gols da semana da MLS Assista aos melhores gols da semana da MLS",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/da-se.webp",
-      "url": "https://www.gazetaesportiva.com/mls/assista-aos-melhores-gols-da-semana-da-mls-10/",
+      "title": "Vini Jr. revela desejo de voltar ao Flamengo: “Meu maior sonho”",
+      "desc": "Vini Jr. revela desejo de voltar ao Flamengo: \"Meu maior sonho\" Revelado pelas categorias de base do Flamengo, o atacante Vini Jr., do Real Madrid, voltou a declarar seu carinho pelo clube carioca.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/11/17NOV2026-BRASIL-X-SINGAPURA-57-VINI-JR.webp",
+      "url": "https://www.gazetaesportiva.com/times/flamengo/vini-jr-revela-sonho-de-voltar-ao-flamengo/",
       "source": "Gazeta Esportiva",
-      "date": "Tue, 22 Dec 2026 12:46:40 +0000",
+      "date": "Tue, 22 Dec 2026 21:31:27 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/assista-aos-melhores-gols-da-semana-da-mls.html"
+      "materia": "materia/vini-jr-revela-desejo-de-voltar-ao-flamengo-meu-maior-sonho.html"
     },
     {
-      "title": "Praia Clube domina Montes Claros e fecha primeiro turno da Superliga Masculina com vitória",
-      "desc": "Praia Clube domina Montes Claros e fecha primeiro turno da Superliga Masculina com vitória O Praia Clube venceu o Montes Claros por 3 sets a 0, com parciais de 25/18, 25/22 e 25/15, nesta segunda-feira, no Ginásio do UTC, em...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_963147345_1203606515688753_1990360235536162047_n.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/superliga-masculina-de-volei/praia-clube-montes-claros-superliga-masculina/",
+      "title": "Sem Vila, Santos define pré-temporada em Atibaia e muda local de estreia no Paulista",
+      "desc": "Em meio às reformas na Vila Belmiro e no CT Rei Pelé, o Santos realizará sua pré-temporada em Atibaia e mandará o jogo de estreia no Campeonato Paulista contra o Guarani no estádio Martins Pereira, em São José dos Campos.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SnapInsta.to_745939261_18140163397524895_5926498571907156593_n.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/santos-pre-temporada-atibaia-estreia-paulistao-2027/",
       "source": "Gazeta Esportiva",
-      "date": "Tue, 22 Dec 2026 12:44:59 +0000",
+      "date": "Tue, 22 Dec 2026 21:29:26 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/praia-clube-domina-montes-claros-e-fecha-primeiro-turno-da-superliga-m.html"
+      "materia": "materia/sem-vila-santos-define-pre-temporada-em-atibaia-e-muda-local-de-estrei.html"
     },
     {
-      "title": "Minas vence Praia Clube de virada e encerra primeiro turno da Superliga Feminina no G4",
-      "desc": "O Minas venceu o Praia Clube de virada, por 3 sets a 1, e encerrou o primeiro turno da Superliga Feminina na terceira colocação, com 24 pontos.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SnapDownloader.App_958332152_1965547744808772_2194194802850779954_n.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/superliga-feminina-de-volei/minas-vence-praia-clube-de-virada-e-encerra-primeiro-turno-da-superliga-feminina-no-g4/",
+      "title": "Vasco anuncia saída de CEO e retorno de Raphael Vianna à diretoria financeira",
+      "desc": "Vasco anuncia saída de CEO e retorno de Raphael Vianna à diretoria financeira O Vasco anunciou, nesta terça-feira, a saída de Fred Luz e Gabriel Souza dos cargos de CEO e diretor financeiro (CFO) da SAF, respectivamente.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/fred-luz.webp",
+      "url": "https://www.gazetaesportiva.com/times/vasco/vasco-anuncia-saida-ceo-retorno-diretor-financeiro/",
       "source": "Gazeta Esportiva",
-      "date": "Tue, 22 Dec 2026 12:19:48 +0000",
+      "date": "Tue, 22 Dec 2026 21:11:39 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/minas-vence-praia-clube-de-virada-e-encerra-primeiro-turno-da-superlig.html"
+      "materia": "materia/vasco-anuncia-saida-de-ceo-e-retorno-de-raphael-vianna-a-diretoria-fin.html"
     },
     {
-      "title": "Arteta reage à polémica decisão da grande penalidade após a vitória do Arsenal sobre o Manchester United",
-      "desc": "Arteta reage à polémica decisão da grande penalidade após a vitória do Arsenal sobre o Manchester United Mikel Arteta analisa a difícil vitória do Arsenal frente ao Manchester United no Emirates, mostrando a sua frustração com...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/11/vate0pls-1920Arteta.webp",
-      "url": "https://www.gazetaesportiva.com/times/arsenal/arteta-reage-a-polemica-decisao-da-grande-penalidade-apos-a-vitoria-do-arsenal-sobre-o-manchester-united/",
+      "title": "Sport anuncia Fábio Matias como técnico para a temporada de 2027",
+      "desc": "Sport anuncia Fábio Matias como técnico para a temporada de 2027 O Sport anunciou oficialmente, nesta terça-feira, a contratação do técnico Fábio Matias para a temporada de 2027.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/fabio-matias.webp",
+      "url": "https://www.gazetaesportiva.com/times/sport/sport-anuncia-fabio-matias-como-novo-tecnico-para-2027/",
       "source": "Gazeta Esportiva",
-      "date": "Tue, 22 Dec 2026 12:17:28 +0000",
+      "date": "Tue, 22 Dec 2026 20:59:18 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/arteta-reage-a-polemica-decisao-da-grande-penalidade-apos-a-vitoria-do.html"
+      "materia": "materia/sport-anuncia-fabio-matias-como-tecnico-para-a-temporada-de-2027.html"
     },
     {
-      "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
-      "desc": "O Governo do Reino Unido confirmou que não tentará participar no programa de comunicações seguras por satélite IRIS2 da União Europeia, no valor de 15,6 mil milhões de euros, apesar das indicações da Agência Espacial Europeia...",
-      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Government-Confirms-It-Has-No-Plans-to-Join-EUs-IRIS2-Programme.webp",
-      "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
+      "title": "IBGE divulga primeiros resultados da PNDS 2023 em evento no Rio de Janeiro",
+      "desc": "O Instituto Brasileiro de Geografia e Estatística (IBGE) apresentou na sexta-feira (18), na Casa Brasil IBGE, no Rio de Janeiro, os primeiros resultados da Pesquisa Nacional de Demografia e Saúde (PNDS) 2023.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/DSC_0820.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49165-ibge-divulga-primeiros-resultados-da-pnds-2023-em-evento-no-rio-de-janeiro.html",
+      "source": "IBGE Oficial",
+      "date": "22/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/ibge-divulga-primeiros-resultados-da-pnds-2023-em-evento-no-rio-de-jan.html"
+    },
+    {
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "desc": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.",
+      "img": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
       "source": "SpaceTech",
       "date": "2026-12-22",
       "categoria": "Ciência",
-      "materia": "materia/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme.html"
+      "materia": "materia/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage.html"
     },
     {
-      "title": "Estação Espacial Internacional reduzida a um circuito de refrigeração após falha",
-      "desc": "A Estação Espacial Internacional (ISS) perdeu um de seus dois circuitos de refrigeração na segunda-feira, dezembro… O posto Estação Espacial Internacional reduzida a um circuito de refrigeração após falha apareceu pela primeira...",
-      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55504634643_d04a4efcc1_k.jpg",
-      "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "desc": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown...",
+      "img": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
       "source": "SpaceTech",
       "date": "2026-12-22",
       "categoria": "Ciência",
-      "materia": "materia/estacao-espacial-internacional-reduzida-a-um-circuito-de-refrigeracao.html"
+      "materia": "materia/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module.html"
     },
     {
-      "title": "APOD: 2026, 22 de dezembro – Estrelas dançam e cantam com Gaia",
-      "desc": "APOD Science APOD APOD: 2026 22 de dezembro –… Arquivo APOD de hoje Envios Pesquisa Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
-      "img": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "title": "Starship Demonstrates Full Reusability on Flight 16",
+      "desc": "SpaceX’s 16th Starship flight demonstrated full reusability for the first time with both the Booster and Ship returning to the launch tower at Starbase, TX. Segments of other rockets, including […]",
+      "img": "https://s.w.org/images/core/emoji/16.0.1/72x72/2728.png",
+      "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
       "source": "SpaceTech",
       "date": "2026-12-22",
       "categoria": "Ciência",
-      "materia": "materia/apod-2026-22-de-dezembro-estrelas-dancam-e-cantam-com-gaia.html"
+      "materia": "materia/starship-demonstrates-full-reusability-on-flight-16.html"
+    },
+    {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "desc": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning.",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20260828-admin-0036large.jpg",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "source": "SpaceTech",
+      "date": "2026-12-22",
+      "categoria": "Ciência",
+      "materia": "materia/nasas-golden-age-historic-2026-from-moon-to-mars.html"
     },
     {
       "title": "IBGE disponibiliza Agenda semanal com programações para os dias 21 a 25 de dezembro",
@@ -130,16 +150,6 @@
       "date": "21/12/2026",
       "categoria": "Finanças",
       "materia": "materia/ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-21-a-2.html"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "desc": "Escrito por Benjamin Tutolo, professor da Universidade de Calgary Data de planejamento da Terra: sexta-feira, 18 de dezembro de 2026 Esta semana, continuamos nossa escalada até o “Valle Grande” em nossa busca contínua pela...",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-      "source": "SpaceTech",
-      "date": "2026-12-21",
-      "categoria": "Ciência",
-      "materia": "materia/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-val.html"
     },
     {
       "title": "IBGE participa de encontro de catadores e catadoras, em São Paulo",
@@ -170,16 +180,6 @@
       "date": "18/12/2026",
       "categoria": "Ciência",
       "materia": "materia/jovens-e-pessoas-sem-religiao-ganham-espaco-aponta-pesquisa-nacional-d.html"
-    },
-    {
-      "title": "Mais da metade das mulheres de 15 a 49 anos e de homens de 15 a 59 anos viviam em união conjugal no país",
-      "desc": "Em 2023, 53,7% das mulheres de 15 a 49 anos viviam em união conjugal no país; entre os homens de 15 a 59 anos percentual foi de 56,2%.",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_12/pndscapa4.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49141-em-2023-53-7-das-mulheres-e-56-2-dos-homens-de-15-a-49-anos-viviam-em-uniao-conjugal-no-pais.html",
-      "source": "IBGE Oficial",
-      "date": "18/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/mais-da-metade-das-mulheres-de-15-a-49-anos-e-de-homens-de-15-a-59-ano.html"
     },
     {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
