@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-22T01:46:28-03:00",
+  "updated_at_brt": "2026-12-22T10:09:39-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,54 +42,84 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Inter de Milão x Lazio: veja as prováveis escalações e onde assistir ao jogo pela Supercopa da Itália",
-      "desc": "Inter de Milão e Lazio disputam o título da Supercopa da Itália nesta terça-feira, às 17h (de Brasília), no San Siro. Confira onde assistir e as prováveis escalações.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261218__E2YU3RT__v1__HighRes__FblItaSerieALecceInter.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/serie-a/inter-de-milao-x-lazio-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-pela-supercopa-da-italia/",
+      "title": "Corinthians avalia retorno de Cássio para a temporada de 2027",
+      "desc": "O Corinthians avalia o retorno do goleiro Cássio para a temporada de 2027. A diretoria alvinegra vê o ídolo como uma opção para aumentar a concorrência com Hugo Souza.",
+      "img": "https://static.gazetaesportiva.com/uploads/imagem/2023/12/01/agenciacorinthians-foto-213063.jpg",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-avalia-retorno-de-cassio-para-a-temporada-de-2027/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 21 Dec 2026 23:00:20 +0000",
+      "date": "Tue, 22 Dec 2026 12:51:47 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/inter-de-milao-x-lazio-veja-as-provaveis-escalacoes-e-onde-assistir-ao.html"
+      "materia": "materia/corinthians-avalia-retorno-de-cassio-para-a-temporada-de-2027.html"
     },
     {
-      "title": "Santos anuncia renovação de contrato de Neymar; veja detalhes",
-      "desc": "O Santos anunciou nesta segunda-feira a renovação de contrato com o meia-atacante Neymar até o fim de 2027. O Santos adiantou o presente de Natal da torcida e anunciou nesta segunda-feira a renovação de contrato de Neymar .",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55662052530_271b8c40a7_c.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/neymar-renova-contrato-santos-2027/",
+      "title": "Assista aos melhores gols da semana da MLS",
+      "desc": "Assista aos melhores gols da semana da MLS Assista aos melhores gols da semana da MLS",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/da-se.webp",
+      "url": "https://www.gazetaesportiva.com/mls/assista-aos-melhores-gols-da-semana-da-mls-10/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 21 Dec 2026 23:47:12 +0000",
+      "date": "Tue, 22 Dec 2026 12:46:40 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/santos-anuncia-renovacao-de-contrato-de-neymar-veja-detalhes.html"
+      "materia": "materia/assista-aos-melhores-gols-da-semana-da-mls.html"
     },
     {
-      "title": "Empresário revela que San Lorenzo tentou vender percentual de Giay ao Palmeiras; entenda",
-      "desc": "Leonardo Rodríguez, empresário de Giay, revelou que o Palmeiras não mostrou interesse em adquirir os 25% dos direitos econômicos do jogador que pertencem ao San Lorenzo, da Argentina.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/12122026_cg_palmeiras_2030_91.webp",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/empresario-san-lorenzo-venda-percentual-giay-palmeiras/",
+      "title": "Praia Clube domina Montes Claros e fecha primeiro turno da Superliga Masculina com vitória",
+      "desc": "Praia Clube domina Montes Claros e fecha primeiro turno da Superliga Masculina com vitória O Praia Clube venceu o Montes Claros por 3 sets a 0, com parciais de 25/18, 25/22 e 25/15, nesta segunda-feira, no Ginásio do UTC, em...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_963147345_1203606515688753_1990360235536162047_n.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/superliga-masculina-de-volei/praia-clube-montes-claros-superliga-masculina/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 21 Dec 2026 22:50:11 +0000",
+      "date": "Tue, 22 Dec 2026 12:44:59 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/empresario-revela-que-san-lorenzo-tentou-vender-percentual-de-giay-ao.html"
+      "materia": "materia/praia-clube-domina-montes-claros-e-fecha-primeiro-turno-da-superliga-m.html"
     },
     {
-      "title": "Porto vence Famalicão e mantém vantagem na liderança do Português",
-      "desc": "Porto supera três gols de Aranda e vence Famalicão pelo Português O Porto venceu o Famalicão por 4 a 3 nesta segunda-feira, no Estádio Municipal de Famalicão, em Vila Nova de Famalicão (POR), pela 15ª rodada do Campeonato...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261221__E37J8KP__v1__HighRes__FblPorLigaFamalicaoPorto.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/liga-nos/porto-vence-famalicao-sete-gols-portugues/",
+      "title": "Minas vence Praia Clube de virada e encerra primeiro turno da Superliga Feminina no G4",
+      "desc": "O Minas venceu o Praia Clube de virada, por 3 sets a 1, e encerrou o primeiro turno da Superliga Feminina na terceira colocação, com 24 pontos.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SnapDownloader.App_958332152_1965547744808772_2194194802850779954_n.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/superliga-feminina-de-volei/minas-vence-praia-clube-de-virada-e-encerra-primeiro-turno-da-superliga-feminina-no-g4/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 21 Dec 2026 22:43:25 +0000",
+      "date": "Tue, 22 Dec 2026 12:19:48 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/porto-vence-famalicao-e-mantem-vantagem-na-lideranca-do-portugues.html"
+      "materia": "materia/minas-vence-praia-clube-de-virada-e-encerra-primeiro-turno-da-superlig.html"
     },
     {
-      "title": "Lucas Pinheiro Braathen deixa vitória escapar no slalom de Alta Badia; Meillard vence",
-      "desc": "O brasileiro Lucas Pinheiro Braathen terminou na sétima colocação do slalom de Alta Badia, na Itália, após cometer um erro na reta final da segunda descida.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261221__E37C9JF__v1__HighRes__AlpineWorldItalyMenSlalom.webp",
-      "url": "https://www.gazetaesportiva.com/todas-as-noticias/lucas-pinheiro-braathen-erra-no-fim-e-termina-em-setimo-no-slalom-de-alta-badia/",
+      "title": "Arteta reage à polémica decisão da grande penalidade após a vitória do Arsenal sobre o Manchester United",
+      "desc": "Arteta reage à polémica decisão da grande penalidade após a vitória do Arsenal sobre o Manchester United Mikel Arteta analisa a difícil vitória do Arsenal frente ao Manchester United no Emirates, mostrando a sua frustração com...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/11/vate0pls-1920Arteta.webp",
+      "url": "https://www.gazetaesportiva.com/times/arsenal/arteta-reage-a-polemica-decisao-da-grande-penalidade-apos-a-vitoria-do-arsenal-sobre-o-manchester-united/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 21 Dec 2026 22:19:01 +0000",
+      "date": "Tue, 22 Dec 2026 12:17:28 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/lucas-pinheiro-braathen-deixa-vitoria-escapar-no-slalom-de-alta-badia.html"
+      "materia": "materia/arteta-reage-a-polemica-decisao-da-grande-penalidade-apos-a-vitoria-do.html"
+    },
+    {
+      "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
+      "desc": "O Governo do Reino Unido confirmou que não tentará participar no programa de comunicações seguras por satélite IRIS2 da União Europeia, no valor de 15,6 mil milhões de euros, apesar das indicações da Agência Espacial Europeia...",
+      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Government-Confirms-It-Has-No-Plans-to-Join-EUs-IRIS2-Programme.webp",
+      "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
+      "source": "SpaceTech",
+      "date": "2026-12-22",
+      "categoria": "Ciência",
+      "materia": "materia/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme.html"
+    },
+    {
+      "title": "Estação Espacial Internacional reduzida a um circuito de refrigeração após falha",
+      "desc": "A Estação Espacial Internacional (ISS) perdeu um de seus dois circuitos de refrigeração na segunda-feira, dezembro… O posto Estação Espacial Internacional reduzida a um circuito de refrigeração após falha apareceu pela primeira...",
+      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55504634643_d04a4efcc1_k.jpg",
+      "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+      "source": "SpaceTech",
+      "date": "2026-12-22",
+      "categoria": "Ciência",
+      "materia": "materia/estacao-espacial-internacional-reduzida-a-um-circuito-de-refrigeracao.html"
+    },
+    {
+      "title": "APOD: 2026, 22 de dezembro – Estrelas dançam e cantam com Gaia",
+      "desc": "APOD Science APOD APOD: 2026 22 de dezembro –… Arquivo APOD de hoje Envios Pesquisa Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "source": "SpaceTech",
+      "date": "2026-12-22",
+      "categoria": "Ciência",
+      "materia": "materia/apod-2026-22-de-dezembro-estrelas-dancam-e-cantam-com-gaia.html"
     },
     {
       "title": "IBGE disponibiliza Agenda semanal com programações para os dias 21 a 25 de dezembro",
@@ -110,36 +140,6 @@
       "date": "2026-12-21",
       "categoria": "Ciência",
       "materia": "materia/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-val.html"
-    },
-    {
-      "title": "Starship Flight 16 decola, Booster retorna para pegar",
-      "desc": "O 16º vôo da nave estelar da SpaceX decolou quase na hora hoje da Starbase, Texas, para uma missão planejada de 22 horas em órbita da Terra. O voo 16 é a terceira nave estelar a […]",
-      "img": "https://spacepolicyonline.com/wp-content/uploads/2025/08/Starship-with-dimensions-IFT10-276x300.png",
-      "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
-      "source": "SpaceTech",
-      "date": "2026-12-21",
-      "categoria": "Ciência",
-      "materia": "materia/starship-flight-16-decola-booster-retorna-para-pegar.html"
-    },
-    {
-      "title": "NASA concede contratos para expandir o desenvolvimento da base lunar",
-      "desc": "A NASA concedeu à Voyager Technologies um contrato para entregar a carga útil LID-1 (Lunar Infrastructure Demonstration-1) da NASA desenvolvida pela Northrop Grumman para a região lunar do Pólo Sul como parte da primeira fase do...",
-      "img": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-      "source": "SpaceTech",
-      "date": "2026-12-21",
-      "categoria": "Ciência",
-      "materia": "materia/nasa-concede-contratos-para-expandir-o-desenvolvimento-da-base-lunar.html"
-    },
-    {
-      "title": "Exposição ‘Moon Joy’ da NASA compartilha Artemis II com viajantes de Orlando",
-      "desc": "Os visitantes do Aeroporto Internacional de Orlando, na Flórida, podem vivenciar a Lua através dos olhos dos astronautas do Artemis II em “Moon Joy”, uma nova exposição fotográfica da NASA com imagens selecionadas pela tripulação...",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg",
-      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-      "source": "SpaceTech",
-      "date": "2026-12-21",
-      "categoria": "Ciência",
-      "materia": "materia/exposicao-moon-joy-da-nasa-compartilha-artemis-ii-com-viajantes-de-orl.html"
     },
     {
       "title": "IBGE participa de encontro de catadores e catadoras, em São Paulo",
