@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-21T20:55:20-03:00",
+  "updated_at_brt": "2026-12-22T01:46:28-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -39,18 +39,8 @@
       "vitorias": 18
     }
   ],
-  "total_articles": 25,
+  "total_articles": 30,
   "articles": [
-    {
-      "title": "Santos anuncia renovação de contrato de Neymar; veja detalhes",
-      "desc": "O Santos anunciou nesta segunda-feira a renovação de contrato com o meia-atacante Neymar até o fim de 2027. O Santos adiantou o presente de Natal da torcida e anunciou nesta segunda-feira a renovação de contrato de Neymar .",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55662052530_271b8c40a7_c.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/neymar-renova-contrato-santos-2027/",
-      "source": "Gazeta Esportiva",
-      "date": "Mon, 21 Dec 2026 23:47:12 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/santos-anuncia-renovacao-de-contrato-de-neymar-veja-detalhes.html"
-    },
     {
       "title": "Inter de Milão x Lazio: veja as prováveis escalações e onde assistir ao jogo pela Supercopa da Itália",
       "desc": "Inter de Milão e Lazio disputam o título da Supercopa da Itália nesta terça-feira, às 17h (de Brasília), no San Siro. Confira onde assistir e as prováveis escalações.",
@@ -60,6 +50,16 @@
       "date": "Mon, 21 Dec 2026 23:00:20 +0000",
       "categoria": "⚽ Esportes",
       "materia": "materia/inter-de-milao-x-lazio-veja-as-provaveis-escalacoes-e-onde-assistir-ao.html"
+    },
+    {
+      "title": "Santos anuncia renovação de contrato de Neymar; veja detalhes",
+      "desc": "O Santos anunciou nesta segunda-feira a renovação de contrato com o meia-atacante Neymar até o fim de 2027. O Santos adiantou o presente de Natal da torcida e anunciou nesta segunda-feira a renovação de contrato de Neymar .",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55662052530_271b8c40a7_c.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/neymar-renova-contrato-santos-2027/",
+      "source": "Gazeta Esportiva",
+      "date": "Mon, 21 Dec 2026 23:47:12 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/santos-anuncia-renovacao-de-contrato-de-neymar-veja-detalhes.html"
     },
     {
       "title": "Empresário revela que San Lorenzo tentou vender percentual de Giay ao Palmeiras; entenda",
@@ -92,6 +92,26 @@
       "materia": "materia/lucas-pinheiro-braathen-deixa-vitoria-escapar-no-slalom-de-alta-badia.html"
     },
     {
+      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 21 a 25 de dezembro",
+      "desc": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (21) a Agenda IBGE para a semana de 21 a 25 de dezembro de 2026.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Agenda-IBGE_HOME.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49154-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-21-a-25-de-dezembro.html",
+      "source": "IBGE Oficial",
+      "date": "21/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-21-a-2.html"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "desc": "Escrito por Benjamin Tutolo, professor da Universidade de Calgary Data de planejamento da Terra: sexta-feira, 18 de dezembro de 2026 Esta semana, continuamos nossa escalada até o “Valle Grande” em nossa busca contínua pela...",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "source": "SpaceTech",
+      "date": "2026-12-21",
+      "categoria": "Ciência",
+      "materia": "materia/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-val.html"
+    },
+    {
       "title": "Starship Flight 16 decola, Booster retorna para pegar",
       "desc": "O 16º vôo da nave estelar da SpaceX decolou quase na hora hoje da Starbase, Texas, para uma missão planejada de 22 horas em órbita da Terra. O voo 16 é a terceira nave estelar a […]",
       "img": "https://spacepolicyonline.com/wp-content/uploads/2025/08/Starship-with-dimensions-IFT10-276x300.png",
@@ -103,7 +123,7 @@
     },
     {
       "title": "NASA concede contratos para expandir o desenvolvimento da base lunar",
-      "desc": "A NASA concedeu à Voyager Technologies um contrato para entregar a carga útil LID-1 (Lunar Infrastructure Demonstration-1) da NASA desenvolvida pela Northrop Grumman para a região lunar do Pólo Sul como parte da primeira fase...",
+      "desc": "A NASA concedeu à Voyager Technologies um contrato para entregar a carga útil LID-1 (Lunar Infrastructure Demonstration-1) da NASA desenvolvida pela Northrop Grumman para a região lunar do Pólo Sul como parte da primeira fase do...",
       "img": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
       "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
       "source": "SpaceTech",
@@ -113,7 +133,7 @@
     },
     {
       "title": "Exposição ‘Moon Joy’ da NASA compartilha Artemis II com viajantes de Orlando",
-      "desc": "Os visitantes do Aeroporto Internacional de Orlando, na Flórida, podem vivenciar a Lua através dos olhos dos astronautas do Artemis II em “Moon Joy”, uma nova exposição fotográfica da NASA com imagens selecionadas pela...",
+      "desc": "Os visitantes do Aeroporto Internacional de Orlando, na Flórida, podem vivenciar a Lua através dos olhos dos astronautas do Artemis II em “Moon Joy”, uma nova exposição fotográfica da NASA com imagens selecionadas pela tripulação...",
       "img": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg",
       "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
       "source": "SpaceTech",
@@ -122,14 +142,44 @@
       "materia": "materia/exposicao-moon-joy-da-nasa-compartilha-artemis-ii-com-viajantes-de-orl.html"
     },
     {
-      "title": "NASA antecipa o controle da missão da base lunar",
-      "desc": "Os líderes da NASA e o diretor de vôo da Apollo, Gene Kranz, se reuniram no Johnson Space Center para compartilhar a visão da agência para o Controle da Missão da Base Lunar.",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg",
-      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-      "source": "SpaceTech",
-      "date": "2026-12-21",
+      "title": "IBGE participa de encontro de catadores e catadoras, em São Paulo",
+      "desc": "O Instituto Brasileiro de Geografia e Estatistica (IBGE) participou nesta sexta-feira, 18 de dezembro, da 13ª edição da ExpoCatadores 2026, no Pavilhão Amarelo do Expo Center Norte, em São Paulo (SP).",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/capa_noticia_ibge_18-12.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49153-ibge-participa-de-encontro-de-catadores-e-catadoras-em-sao-paulo.html",
+      "source": "IBGE Oficial",
+      "date": "18/12/2026",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/ibge-participa-de-encontro-de-catadores-e-catadoras-em-sao-paulo.html"
+    },
+    {
+      "title": "Pelo menos quatro milhões de mulheres sofreram a primeira violência sexual até os 9 anos de idade",
+      "desc": "Pelo menos 6,7 milhões de mulheres de 15 a 49 anos sofreram a primeira violência sexual antes de completarem 14 anos de idade - Foto: Pexels No Brasil, pelo menos 6,7 milhões de mulheres de 15 a 49 anos sofreram a primeira...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_12/PNDS-1a-violencia_pexels.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49127-pelo-menos-quatro-milhoes-de-mulheres-sofreram-a-primeira-violencia-sexual-ate-os-9-anos-de-idade.html",
+      "source": "IBGE Oficial",
+      "date": "18/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/pelo-menos-quatro-milhoes-de-mulheres-sofreram-a-primeira-violencia-se.html"
+    },
+    {
+      "title": "Jovens e pessoas sem religião ganham espaço, aponta Pesquisa Nacional de Demografia e Saúde",
+      "desc": "Embora o catolicismo permaneça como o maior grupo religioso, já representa menos da metade da população de homens e mulheres nas faixas etárias específicas da PNDS - Foto: Pexels A religião continua sendo um dos principais...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_12/PNDS-2-religiao_pexels.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49129-jovens-e-pessoas-sem-religiao-ganham-espaco-aponta-pesquisa-nacional-de-demografia-e-saude.html",
+      "source": "IBGE Oficial",
+      "date": "18/12/2026",
       "categoria": "Ciência",
-      "materia": "materia/nasa-antecipa-o-controle-da-missao-da-base-lunar.html"
+      "materia": "materia/jovens-e-pessoas-sem-religiao-ganham-espaco-aponta-pesquisa-nacional-d.html"
+    },
+    {
+      "title": "Mais da metade das mulheres de 15 a 49 anos e de homens de 15 a 59 anos viviam em união conjugal no país",
+      "desc": "Em 2023, 53,7% das mulheres de 15 a 49 anos viviam em união conjugal no país; entre os homens de 15 a 59 anos percentual foi de 56,2%.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_12/pndscapa4.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49141-em-2023-53-7-das-mulheres-e-56-2-dos-homens-de-15-a-49-anos-viviam-em-uniao-conjugal-no-pais.html",
+      "source": "IBGE Oficial",
+      "date": "18/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/mais-da-metade-das-mulheres-de-15-a-49-anos-e-de-homens-de-15-a-59-ano.html"
     },
     {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
