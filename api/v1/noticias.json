@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-23T00:57:42-03:00",
+  "updated_at_brt": "2026-12-23T09:51:38-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,54 +42,94 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Lazio vence a Inter de Milão e conquista a Supercopa da Itália",
-      "desc": "A Lazio venceu a Inter de Milão por 2 a 1, nesta terça-feira, em San Siro, e conquistou seu sexto título da Supercopa da Itália.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261222__E39R6G4__v1__HighRes__FblItaCupInterLazio.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/serie-a/lazio-vence-inter-milao-titulo-supercopa-italia/",
+      "title": "Veja onde os jogadores do Brasileirão curtiram as férias",
+      "desc": "Veja onde os principais jogadores do Brasileirão curtiram suas férias. Gabigol, Neymar, Vitor Roque, Samuel Lino entre outros.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_958183099_1164433822958008_6213534876575265932_n1.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/veja-onde-os-jogadores-do-brasileirao-curtiram-as-ferias/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 23 Dec 2026 03:05:11 +0000",
+      "date": "Wed, 23 Dec 2026 12:47:19 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/lazio-vence-a-inter-de-milao-e-conquista-a-supercopa-da-italia.html"
+      "materia": "materia/veja-onde-os-jogadores-do-brasileirao-curtiram-as-ferias.html"
     },
     {
-      "title": "NBA aprova franquia em Las Vegas e terá primeira expansão desde 2004",
-      "desc": "NBA aprova franquia em Las Vegas e terá primeira expansão desde 2004 A NBA deu, nesta terça-feira, sinal verde para a criação de uma franquia de expansão em Las Vegas, que passará a integrar a liga norte-americana de basquete...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/01/AFP__20260115__2255808408__v1__MidRes__MemphisGrizzliesVOrlandoMagic.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/nba/nba-aprova-expansao-nova-franquia-las-vegas/",
+      "title": "Barcelona anuncia renovação de Marc Bernal, jovem formado nas categorias de base",
+      "desc": "Formado nas categorias de base do Barcelona, o volante Marc Bernal, de 19 anos, acertou sua renovação contratual com o clube até junho de 2031.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/bernal.webp",
+      "url": "https://www.gazetaesportiva.com/times/barcelona/barcelona-anuncia-renovacao-de-marc-bernal-jovem-formado-nas-categorias-de-base/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 23 Dec 2026 03:01:35 +0000",
+      "date": "Wed, 23 Dec 2026 12:21:30 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/nba-aprova-franquia-em-las-vegas-e-tera-primeira-expansao-desde-2004.html"
+      "materia": "materia/barcelona-anuncia-renovacao-de-marc-bernal-jovem-formado-nas-categoria.html"
     },
     {
-      "title": "Milwaukee Bucks demite gerente-geral após punição da NBA",
-      "desc": "Milwaukee Bucks demite gerente-geral após punição da NBA O Milwaukee Bucks demitiu, nesta terça-feira, seu gerente-geral, Jon Horst, poucos dias depois de a NBA suspendê-lo por seu envolvimento em uma manobra para burlar as...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261222__2310440466__v1__HighRes__MilwaukeeBucksVSanAntonioSpurs.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/nba/milwaukee-bucks-demite-gerente-geral-apos-punicao-da-nba/",
+      "title": "Ídolo de Santos e São Paulo, Serginho Chulapa completa 73 anos: relembre fotos",
+      "desc": "Ídolo de Santos e São Paulo, Serginho Chulapa completa 73 anos: relembre fotos",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/5.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/idolo-de-santos-e-sao-paulo-serginho-chulapa-completa-73-anos-relembre-fotos/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 23 Dec 2026 02:56:55 +0000",
+      "date": "Wed, 23 Dec 2026 11:57:08 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/milwaukee-bucks-demite-gerente-geral-apos-punicao-da-nba.html"
+      "materia": "materia/idolo-de-santos-e-sao-paulo-serginho-chulapa-completa-73-anos-relembre.html"
     },
     {
-      "title": "Chelsea anuncia retorno da atacante australiana Sam Kerr",
-      "desc": "A atacante australiana Sam Kerr retornará ao Chelsea em janeiro, apenas seis meses após deixar o clube para defender o Gotham FC, dos Estados Unidos.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20260815__2290532512__v1__HighRes__NjNyGothamFcVKansasCityCurrent.webp",
-      "url": "https://www.gazetaesportiva.com/futebol-feminino/sam-kerr-retorna-chelsea-gotham-fc/",
+      "title": "Há 76 anos, Leônidas da Silva se despedia do futebol; relembre sua trajetória pelo São Paulo",
+      "desc": "Há 76 anos, Leônidas da Silva se despedia do futebol; relembre trajetória do \"Diamante Negro\" pelo São Paulo O dia 23 de dezembro marca o adeus de um grande ídolo são-paulino.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/leon.webp",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/ha-76-anos-leonidas-da-silva-se-despedia-do-futebol-relembre-sua-trajetoria-pelo-sao-paulo/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 23 Dec 2026 02:56:16 +0000",
+      "date": "Wed, 23 Dec 2026 11:49:31 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/chelsea-anuncia-retorno-da-atacante-australiana-sam-kerr.html"
+      "materia": "materia/ha-76-anos-leonidas-da-silva-se-despedia-do-futebol-relembre-sua-traje.html"
     },
     {
-      "title": "Minas vence Norde Vôlei e encerra primeiro turno da Superliga Masculina no G5",
-      "desc": "Minas vence Norde Vôlei e encerra primeiro turno da Superliga Masculina no G5 O Itambé Minas venceu o Norde Vôlei por 3 sets a 0, com parciais de 27/25, 25/15 e 26/24, nesta terça-feira, pela 11ª e última rodada do primeiro...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_958181823_2238073500434702_2024462243369790843_n.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/superliga-masculina-de-volei/minas-norde-volei-superliga-masculina/",
+      "title": "São Paulo marca reunião com Lucas para debater renovação de contrato",
+      "desc": "O executivo Cícero Souza irá se reunir com Lucas e seu estafe para discutir as bases de uma possível renovação de contrato. Veja detalhes na matéria.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55663344514_5abfc24967_3k.webp",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-reuniao-lucas-renovacao-contrato/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 23 Dec 2026 02:35:57 +0000",
+      "date": "Wed, 23 Dec 2026 11:15:53 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/minas-vence-norde-volei-e-encerra-primeiro-turno-da-superliga-masculin.html"
+      "materia": "materia/sao-paulo-marca-reuniao-com-lucas-para-debater-renovacao-de-contrato.html"
+    },
+    {
+      "title": "Prévia da inflação foi de 0,67% em dezembro",
+      "desc": "Alimentação no domicílio registrou variação de 1,43% em dezembro, com destaque para o aumento do tomate (16,52%) - Foto: Helena Pontes/Agência IBGE Notícias A prévia da inflação de dezembro foi de 0,67% e ficou 0,45 ponto...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_economicas/2026_12/IPCA-15_HelenaPontes.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49167-previa-da-inflacao-foi-de-0-67-em-dezembro.html",
+      "source": "IBGE Oficial",
+      "date": "23/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/previa-da-inflacao-foi-de-0-67-em-dezembro.html"
+    },
+    {
+      "title": "O IPCA-15 é de 0,67% em dezembro",
+      "desc": "O Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) foi de 0,67% em dezembro, ficando 0,45 ponto percentual (p.p.) acima da taxa de novembro (0,22%).",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/releases/IPCA15_Release.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
+      "source": "IBGE Oficial",
+      "date": "23/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/o-ipca-15-e-de-0-67-em-dezembro.html"
+    },
+    {
+      "title": "PLD Space conclui testes importantes do motor MIURA 5 e do estágio integrado",
+      "desc": "O construtor de foguetes espanhol PLD Space completou um teste de fogo quente de 120 segundos de seu motor de foguete TEPREL-C e um ensaio geral de um primeiro estágio integrado do MIURA 5.",
+      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/PLD-Space-Completes-Key-MIURA-5-Engine-and-Integrated-Stage-Tests.webp",
+      "url": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/",
+      "source": "SpaceTech",
+      "date": "2026-12-23",
+      "categoria": "Ciência",
+      "materia": "materia/pld-space-conclui-testes-importantes-do-motor-miura-5-e-do-estagio-int.html"
+    },
+    {
+      "title": "APOD: 23 de dezembro de 2026 – O cadáver desaparecido em SNR G156.2+5.7",
+      "desc": "APOD Science APOD APOD: 2026 23 de dezembro – O… Arquivo APOD de hoje Inscrições Pesquisar Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "source": "SpaceTech",
+      "date": "2026-12-23",
+      "categoria": "Ciência",
+      "materia": "materia/apod-23-de-dezembro-de-2026-o-cadaver-desaparecido-em-snr-g156-2-5-7.html"
     },
     {
       "title": "IBGE divulga primeiros resultados da PNDS 2023 em evento no Rio de Janeiro",
@@ -122,26 +162,6 @@
       "materia": "materia/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week.html"
     },
     {
-      "title": "NASA agenda caminhadas espaciais de emergência para estação espacial devido a problema térmico",
-      "desc": "Historicamente, a NASA agiu rapidamente para resolver problemas com o sistema de refrigeração.",
-      "img": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447.jpg",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "source": "SpaceTech",
-      "date": "2026-12-22",
-      "categoria": "Ciência",
-      "materia": "materia/nasa-agenda-caminhadas-espaciais-de-emergencia-para-estacao-espacial-d.html"
-    },
-    {
-      "title": "Prévia do lançamento: Falcon 9, Soyuz e Electron serão lançados durante a penúltima semana de 2026 destacado pela Starship",
-      "desc": "Na penúltima semana de 2026, os provedores de lançamento planejam lançar em vários sites em… A postagem Prévia do lançamento: Falcon 9, Soyuz e Electron serão lançados durante a penúltima semana de 2026 destacada pela Starship...",
-      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2025/08/Gy7aFPMXMAAkg8X.jpeg",
-      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-      "source": "SpaceTech",
-      "date": "2026-12-22",
-      "categoria": "Ciência",
-      "materia": "materia/previa-do-lancamento-falcon-9-soyuz-e-electron-serao-lancados-durante.html"
-    },
-    {
       "title": "IBGE disponibiliza Agenda semanal com programações para os dias 21 a 25 de dezembro",
       "desc": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (21) a Agenda IBGE para a semana de 21 a 25 de dezembro de 2026.",
       "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Agenda-IBGE_HOME.jpg",
@@ -160,26 +180,6 @@
       "date": "18/12/2026",
       "categoria": "⚽ Esportes",
       "materia": "materia/ibge-participa-de-encontro-de-catadores-e-catadoras-em-sao-paulo.html"
-    },
-    {
-      "title": "Pelo menos quatro milhões de mulheres sofreram a primeira violência sexual até os 9 anos de idade",
-      "desc": "Pelo menos 6,7 milhões de mulheres de 15 a 49 anos sofreram a primeira violência sexual antes de completarem 14 anos de idade - Foto: Pexels No Brasil, pelo menos 6,7 milhões de mulheres de 15 a 49 anos sofreram a primeira...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_12/PNDS-1a-violencia_pexels.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49127-pelo-menos-quatro-milhoes-de-mulheres-sofreram-a-primeira-violencia-sexual-ate-os-9-anos-de-idade.html",
-      "source": "IBGE Oficial",
-      "date": "18/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/pelo-menos-quatro-milhoes-de-mulheres-sofreram-a-primeira-violencia-se.html"
-    },
-    {
-      "title": "Jovens e pessoas sem religião ganham espaço, aponta Pesquisa Nacional de Demografia e Saúde",
-      "desc": "Embora o catolicismo permaneça como o maior grupo religioso, já representa menos da metade da população de homens e mulheres nas faixas etárias específicas da PNDS - Foto: Pexels A religião continua sendo um dos principais...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_12/PNDS-2-religiao_pexels.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49129-jovens-e-pessoas-sem-religiao-ganham-espaco-aponta-pesquisa-nacional-de-demografia-e-saude.html",
-      "source": "IBGE Oficial",
-      "date": "18/12/2026",
-      "categoria": "Ciência",
-      "materia": "materia/jovens-e-pessoas-sem-religiao-ganham-espaco-aponta-pesquisa-nacional-d.html"
     },
     {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
