@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-23T19:24:46-03:00",
+  "updated_at_brt": "2026-12-24T01:00:31-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -41,6 +41,26 @@
   ],
   "total_articles": 30,
   "articles": [
+    {
+      "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+      "desc": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating.",
+      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg",
+      "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+      "source": "SpaceTech",
+      "date": "2026-12-24",
+      "categoria": "Ciência",
+      "materia": "materia/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-syst.html"
+    },
+    {
+      "title": "Newcastle x Manchester City: onde assistir, prováveis escalações e horário da partida pelo Inglês",
+      "desc": "Newcastle e Manchester City se enfrentam neste sábado, às 17h (de Brasília), no St. James' Park, pela 17ª rodada da Premier League.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261219__E2ZW8A2__v1__HighRes__FblEngPrManCityHull.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/premier-league/newcastle-x-manchester-city-onde-assistir-premier-league-17-rodada/",
+      "source": "Gazeta Esportiva",
+      "date": "Wed, 23 Dec 2026 23:00:07 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/newcastle-x-manchester-city-onde-assistir-provaveis-escalacoes-e-horar.html"
+    },
     {
       "title": "A revanche de Gattuso: do fracasso com a Itália ao brilho na Lazio",
       "desc": "Gennaro Gattuso vive uma fase de recuperação na carreira como treinador após a frustração de não conseguir classificar a Itália para a Copa do Mundo de 2026.",
@@ -82,16 +102,6 @@
       "materia": "materia/maresca-fala-sobre-reforcos-e-uniao-no-manchester-city.html"
     },
     {
-      "title": "Astros do Liverpool levam alegria de Natal a hospital infantil",
-      "desc": "Astros do Liverpool levam alegria de Natal a hospital infantil Jogadores do Liverpool visitaram jovens pacientes e suas famílias no hospital infantil Alder Hey para distribuir presentes e tirar fotos.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Astros.webp",
-      "url": "https://www.gazetaesportiva.com/times/liverpool/astros-do-liverpool-levam-alegria-de-natal-a-hospital-infantil/",
-      "source": "Gazeta Esportiva",
-      "date": "Wed, 23 Dec 2026 16:45:12 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/astros-do-liverpool-levam-alegria-de-natal-a-hospital-infantil.html"
-    },
-    {
       "title": "Prévia da inflação foi de 0,67% em dezembro",
       "desc": "Alimentação no domicílio registrou variação de 1,43% em dezembro, com destaque para o aumento do tomate (16,52%) - Foto: Helena Pontes/Agência IBGE Notícias A prévia da inflação de dezembro foi de 0,67% e ficou 0,45 ponto...",
       "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_economicas/2026_12/IPCA-15_HelenaPontes.jpg",
@@ -112,44 +122,34 @@
       "materia": "materia/o-ipca-15-e-de-0-67-em-dezembro.html"
     },
     {
-      "title": "Enfrentando investigações do Congresso, a SpaceX detalha suas restrições ao Starlink na Ucrânia",
-      "desc": "A SpaceX diz que a Força Aérea concordou com suas restrições às comunicações de drones ucranianos.",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "desc": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec.",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "source": "SpaceTech",
+      "date": "2026-12-23",
+      "categoria": "Ciência",
+      "materia": "materia/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars.html"
+    },
+    {
+      "title": "Humanity now has its first Fully Recoverable Rocket",
+      "desc": "SpaceX has done something no one else has: brought back all stages of an orbital-class…",
+      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-23-22-33-47-937.jpg",
+      "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+      "source": "SpaceTech",
+      "date": "2026-12-23",
+      "categoria": "Ciência",
+      "materia": "materia/humanity-now-has-its-first-fully-recoverable-rocket.html"
+    },
+    {
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "desc": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
       "img": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1763068255.jpg",
       "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
       "source": "SpaceTech",
       "date": "2026-12-23",
       "categoria": "Ciência",
-      "materia": "materia/enfrentando-investigacoes-do-congresso-a-spacex-detalha-suas-restricoe.html"
-    },
-    {
-      "title": "Starship atinge objetivo principal com primeiro voo totalmente recuperado",
-      "desc": "Starship is on track to operate routinely as a platform for Starlink missions in 2027.",
-      "img": "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/image-8.png",
-      "url": "https://www.spacescout.info/2026/12/starship-achieves-primary-goal-with-first-fully-recovered-flight/",
-      "source": "SpaceTech",
-      "date": "2026-12-23",
-      "categoria": "Ciência",
-      "materia": "materia/starship-atinge-objetivo-principal-com-primeiro-voo-totalmente-recuper.html"
-    },
-    {
-      "title": "Drones lunares MoonFall da NASA tomando forma no JPL",
-      "desc": "Inspirada nos voos pioneiros realizados pelos céus do Planeta Vermelho pelo helicóptero Ingenuity Mars da NASA, uma missão para enviar um grupo de drones voadores à região do Pólo Sul da Lua está avançando no Laboratório de...",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "source": "SpaceTech",
-      "date": "2026-12-23",
-      "categoria": "Ciência",
-      "materia": "materia/drones-lunares-moonfall-da-nasa-tomando-forma-no-jpl.html"
-    },
-    {
-      "title": "O Curiosity Mars Rover da NASA se torna a missão de superfície de operação mais longa",
-      "desc": "Na quarta-feira, o rover Curiosity da NASA quebrou o recorde de missão mais longa em operação na superfície marciana e tirou uma selfie em antecipação ao marco.",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "source": "SpaceTech",
-      "date": "2026-12-23",
-      "categoria": "Ciência",
-      "materia": "materia/o-curiosity-mars-rover-da-nasa-se-torna-a-missao-de-superficie-de-oper.html"
+      "materia": "materia/facing-congressional-inquiries-spacex-details-its-restrictions-on-star.html"
     },
     {
       "title": "IBGE divulga primeiros resultados da PNDS 2023 em evento no Rio de Janeiro",
