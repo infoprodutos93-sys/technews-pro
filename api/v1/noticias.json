@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-25T09:48:11-03:00",
+  "updated_at_brt": "2026-12-25T19:17:41-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,54 +42,54 @@
   "total_articles": 30,
   "articles": [
     {
+      "title": "Palmeiras fecha 2026 com títulos e melhor aproveitamento entre clubes da Série A",
+      "desc": "O Palmeiras encerrou a temporada de 2026 com três títulos conquistados: Campeonato Paulista, Copa Libertadores e Copa do Brasil.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/09122026_cg_palmeiras_2947_218.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-fecha-2026-com-titulos-e-melhor-aproveitamento-entre-clubes-da-serie-a/",
+      "source": "Gazeta Esportiva",
+      "date": "Fri, 25 Dec 2026 16:00:42 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/palmeiras-fecha-2026-com-titulos-e-melhor-aproveitamento-entre-clubes.html"
+    },
+    {
+      "title": "Karl-Anthony Towns renova com os Knicks até 2031 por US$ 220 milhões",
+      "desc": "O New York Knicks e o pivô Karl-Anthony Towns, campeão da NBA com a equipe em junho, chegaram a um acordo para uma renovação de contrato por quatro anos, até 2031, no valor de US$ 220 milhões (R$ 1,2 bilhão na cotação atual)...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261224__2311465112__v1__MidRes__UtahJazzVNewYorkKnicks.webp",
+      "url": "https://www.gazetaesportiva.com/mais-esportes/basquete/karl-anthony-towns-renova-com-os-knicks-ate-2031-por-us-220-milhoes/",
+      "source": "Gazeta Esportiva",
+      "date": "Fri, 25 Dec 2026 14:54:27 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/karl-anthony-towns-renova-com-os-knicks-ate-2031-por-us-220-milhoes.html"
+    },
+    {
+      "title": "Vojvoda renova contrato com o Fortaleza até o final de 2027",
+      "desc": "O Fortaleza anunciou nesta sexta-feira a renovação de contrato do técnico Juan Pablo Vojvoda até o final de 2027.",
+      "img": "https://static.gazetaesportiva.com/uploads/imagem/2023/08/03/download.jpg",
+      "url": "https://www.gazetaesportiva.com/times/fortaleza/vojvoda-renova-contrato-com-o-fortaleza-ate-o-final-de-2027/",
+      "source": "Gazeta Esportiva",
+      "date": "Fri, 25 Dec 2026 14:39:17 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/vojvoda-renova-contrato-com-o-fortaleza-ate-o-final-de-2027.html"
+    },
+    {
+      "title": "Reforço do Grêmio pede desculpas após publicar ensaio de Natal vestindo vermelho",
+      "desc": "O atacante Bruno Rodrigues reforça o Grêmio em 2027, mas já precisou se entender com a torcida antes mesmo de estrear. Nas redes sociais, o jogador publicou uma foto de um ensaio natalino ao lado da família.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/bruno_rodrigues_1600.webp",
+      "url": "https://www.gazetaesportiva.com/times/gremio/reforco-do-gremio-pede-desculpas-apos-publicar-ensaio-de-natal-vestindo-vermelho/",
+      "source": "Gazeta Esportiva",
+      "date": "Fri, 25 Dec 2026 13:53:12 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/reforco-do-gremio-pede-desculpas-apos-publicar-ensaio-de-natal-vestind.html"
+    },
+    {
       "title": "Ex-Inter e Porto, atacante Walter vai disputar a quinta divisão do Campeonato Paulista",
       "desc": "O Grêmio Catanduvense, clube que disputou a quinta divisão do Campeonato Paulista em 2026, anunciou nesta quinta-feira um presente de Natal para a torcida: a contratação do experiente atacante Walter.",
       "img": "https://static.gazetaesportiva.com/uploads/2026/12/981636704_1849480926321659_5319953638161158634_n.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/paulista-segunda-divisao/ex-inter-e-porto-atacante-walter-vai-disputar-a-quinta-divisao-do-campeonato-paulista/",
+      "url": "https://www.gazetaesportiva.com/futebol/mercado/ex-inter-e-porto-atacante-walter-vai-disputar-a-quinta-divisao-do-campeonato-paulista/",
       "source": "Gazeta Esportiva",
       "date": "Fri, 25 Dec 2026 12:24:00 +0000",
       "categoria": "⚽ Esportes",
       "materia": "materia/ex-inter-e-porto-atacante-walter-vai-disputar-a-quinta-divisao-do-camp.html"
-    },
-    {
-      "title": "Vitória de Carmem de Oliveira inspirou Lucélia Peres, vencedora da São Silvestre em 2006",
-      "desc": "Há 20 anos, Lucélia Peres realizava o sonho de vencer a São Silvestre Por Malu De Nigris Em 1995, Lucélia Peres disputou pela primeira vez a São Silvestre.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_695860680_18592864213045743_4732344148009082225_n.webp",
-      "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/lucelia-peres-20-anos-vitoria-sao-silvestre/",
-      "source": "Gazeta Esportiva",
-      "date": "Fri, 25 Dec 2026 11:00:27 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/vitoria-de-carmem-de-oliveira-inspirou-lucelia-peres-vencedora-da-sao.html"
-    },
-    {
-      "title": "Do alívio financeiro a reforços: veja o que o São Paulo gostaria de ganhar de Natal",
-      "desc": "Com uma dívida de aproximadamente R$ 1 bilhão e uma nova gestão a caminho, o São Paulo inicia 2027 com desafios financeiros, políticos e esportivos.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/11/HYFRd1fWkAAuIEQ.webp",
-      "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-presentes-natal-2026/",
-      "source": "Gazeta Esportiva",
-      "date": "Fri, 25 Dec 2026 10:00:58 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/do-alivio-financeiro-a-reforcos-veja-o-que-o-sao-paulo-gostaria-de-gan.html"
-    },
-    {
-      "title": "Renovações, reforços e títulos: veja os principais pedidos de Natal da torcida do Santos",
-      "desc": "Com Neymar renovado, a torcida do Santos ainda sonha com a permanência de outros titulares, contratações de peso, estabilidade nos bastidores e a disputa por títulos em 2027. Confira cinco desejos de Natal dos santistas.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55628865063_b899542d20_3k.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/santos-pedidos-natal-torcida-2027/",
-      "source": "Gazeta Esportiva",
-      "date": "Fri, 25 Dec 2026 10:00:53 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/renovacoes-reforcos-e-titulos-veja-os-principais-pedidos-de-natal-da-t.html"
-    },
-    {
-      "title": "Veja os principais presentes que o Corinthians gostaria de ganhar de Natal",
-      "desc": "O Corinthians chega ao Natal de 2026 com três pedidos na lista: quitar os dois transfer bans que ainda restam na Fifa e voltar a registrar reforços, encontrar paz política após um ano de disputas judiciais e orçamento reprovado...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/251212.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/veja-os-principais-presentes-que-o-corinthians-gostaria-de-ganhar-de-natal/",
-      "source": "Gazeta Esportiva",
-      "date": "Fri, 25 Dec 2026 10:00:17 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/veja-os-principais-presentes-que-o-corinthians-gostaria-de-ganhar-de-n.html"
     },
     {
       "title": "APOD: 2026, 25 de dezembro – Região de formação estelar S106: O anjo da neve celestial",
