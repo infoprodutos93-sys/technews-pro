@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-25T00:47:04-03:00",
+  "updated_at_brt": "2026-12-25T09:48:11-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,54 +42,64 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Tradição de Natal reúne 28 mil torcedores em estádio do Union Berlin",
-      "desc": "Criada há 24 anos por torcedores do Union Berlin, a tradição de cantar músicas natalinas nos estádios se espalhou pela Alemanha e passou a reunir dezenas de milhares de pessoas.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261223__E3BP98V__v4__HighRes.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/bundesliga/union-berlin-tradicao-natal-torcedores-alemanha/",
+      "title": "Ex-Inter e Porto, atacante Walter vai disputar a quinta divisão do Campeonato Paulista",
+      "desc": "O Grêmio Catanduvense, clube que disputou a quinta divisão do Campeonato Paulista em 2026, anunciou nesta quinta-feira um presente de Natal para a torcida: a contratação do experiente atacante Walter.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/981636704_1849480926321659_5319953638161158634_n.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/paulista-segunda-divisao/ex-inter-e-porto-atacante-walter-vai-disputar-a-quinta-divisao-do-campeonato-paulista/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 24 Dec 2026 16:56:43 +0000",
+      "date": "Fri, 25 Dec 2026 12:24:00 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/tradicao-de-natal-reune-28-mil-torcedores-em-estadio-do-union-berlin.html"
+      "materia": "materia/ex-inter-e-porto-atacante-walter-vai-disputar-a-quinta-divisao-do-camp.html"
     },
     {
-      "title": "Por trás das câmeras: As reações de Arteta à beira do campo na vitória do Arsenal sobre o United",
-      "desc": "Por trás das câmeras: As reações de Arteta à beira do campo na vitória do Arsenal por 3 a 2 sobre o Manchester United Confira as reações de Mikel Arteta à beira do campo durante a vitória do Arsenal por 3 a 2 sobre o Manchester...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/reaco.webp",
-      "url": "https://www.gazetaesportiva.com/times/arsenal/por-tras-das-cameras-as-reacoes-de-arteta-a-beira-do-campo-na-vitoria-do-arsenal-sobre-o-united/",
+      "title": "Vitória de Carmem de Oliveira inspirou Lucélia Peres, vencedora da São Silvestre em 2006",
+      "desc": "Há 20 anos, Lucélia Peres realizava o sonho de vencer a São Silvestre Por Malu De Nigris Em 1995, Lucélia Peres disputou pela primeira vez a São Silvestre.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_695860680_18592864213045743_4732344148009082225_n.webp",
+      "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/lucelia-peres-20-anos-vitoria-sao-silvestre/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 24 Dec 2026 17:02:53 +0000",
+      "date": "Fri, 25 Dec 2026 11:00:27 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/por-tras-das-cameras-as-reacoes-de-arteta-a-beira-do-campo-na-vitoria.html"
+      "materia": "materia/vitoria-de-carmem-de-oliveira-inspirou-lucelia-peres-vencedora-da-sao.html"
     },
     {
-      "title": "Na lanterna do Inglês, Pochettino quer apenas “guerreiros” no Manchester United",
-      "desc": "Na lanterna do Campeonato Inglês, o Manchester United pretende reforçar o elenco na janela de janeiro. Mauricio Pochettino pediu jogadores com mentalidade forte e preparados para atuar imediatamente.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261220__E33R6HH__v1__HighRes__FblEngPrArsenalManUtd.webp",
-      "url": "https://www.gazetaesportiva.com/times/manchester-united/pochettino-guerreiros-manchester-united-mercado/",
+      "title": "Do alívio financeiro a reforços: veja o que o São Paulo gostaria de ganhar de Natal",
+      "desc": "Com uma dívida de aproximadamente R$ 1 bilhão e uma nova gestão a caminho, o São Paulo inicia 2027 com desafios financeiros, políticos e esportivos.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/11/HYFRd1fWkAAuIEQ.webp",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-presentes-natal-2026/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 24 Dec 2026 16:52:28 +0000",
+      "date": "Fri, 25 Dec 2026 10:00:58 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/na-lanterna-do-ingles-pochettino-quer-apenas-guerreiros-no-manchester.html"
+      "materia": "materia/do-alivio-financeiro-a-reforcos-veja-o-que-o-sao-paulo-gostaria-de-gan.html"
     },
     {
-      "title": "Por trás das câmeras: Hincapié assina novo contrato com o Arsenal e surpreende torcedores",
-      "desc": "Por trás das câmeras: Hincapié assina novo contrato com o Arsenal e surpreende torcedores Piero Hincapié assina seu novo contrato com o Arsenal na sala da diretoria, ao lado de sua família, Mikel Arteta e Andrea Berta, antes de...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/ssin.webp",
-      "url": "https://www.gazetaesportiva.com/times/arsenal/por-tras-das-cameras-hincapie-assina-novo-contrato-com-o-arsenal-e-surpreende-torcedores/",
+      "title": "Renovações, reforços e títulos: veja os principais pedidos de Natal da torcida do Santos",
+      "desc": "Com Neymar renovado, a torcida do Santos ainda sonha com a permanência de outros titulares, contratações de peso, estabilidade nos bastidores e a disputa por títulos em 2027. Confira cinco desejos de Natal dos santistas.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55628865063_b899542d20_3k.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/santos-pedidos-natal-torcida-2027/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 24 Dec 2026 16:52:05 +0000",
+      "date": "Fri, 25 Dec 2026 10:00:53 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/por-tras-das-cameras-hincapie-assina-novo-contrato-com-o-arsenal-e-sur.html"
+      "materia": "materia/renovacoes-reforcos-e-titulos-veja-os-principais-pedidos-de-natal-da-t.html"
     },
     {
-      "title": "Tottenham intensifica os treinos para partida contra o Bournemouth",
-      "desc": "Tottenham intensifica os treinos para partida contra o Bournemouth O Tottenham intensifica os treinos em Hotspur Way antes do confronto com o Bournemouth pela Premier League no Boxing Day.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/ournem.webp",
-      "url": "https://www.gazetaesportiva.com/times/tottenham/tottenham-intensifica-os-treinos-para-partida-contra-o-bournemouth/",
+      "title": "Veja os principais presentes que o Corinthians gostaria de ganhar de Natal",
+      "desc": "O Corinthians chega ao Natal de 2026 com três pedidos na lista: quitar os dois transfer bans que ainda restam na Fifa e voltar a registrar reforços, encontrar paz política após um ano de disputas judiciais e orçamento reprovado...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/251212.webp",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/veja-os-principais-presentes-que-o-corinthians-gostaria-de-ganhar-de-natal/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 24 Dec 2026 16:36:57 +0000",
+      "date": "Fri, 25 Dec 2026 10:00:17 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/tottenham-intensifica-os-treinos-para-partida-contra-o-bournemouth.html"
+      "materia": "materia/veja-os-principais-presentes-que-o-corinthians-gostaria-de-ganhar-de-n.html"
+    },
+    {
+      "title": "APOD: 2026, 25 de dezembro – Região de formação estelar S106: O anjo da neve celestial",
+      "desc": "APOD Science APOD APOD: 2026 25 de dezembro –… Arquivo APOD de hoje Envios Pesquisa Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "source": "SpaceTech",
+      "date": "2026-12-25",
+      "categoria": "Ciência",
+      "materia": "materia/apod-2026-25-de-dezembro-regiao-de-formacao-estelar-s106-o-anjo-da-nev.html"
     },
     {
       "title": "\"Segundo o IBGE\" discute desafios da participação e da gestão para pessoas com deficiência",
@@ -130,16 +140,6 @@
       "date": "2026-12-24",
       "categoria": "Ciência",
       "materia": "materia/o-telescopio-hubble-da-nasa-detecta-a-atmosfera-do-planeta-star-stripp.html"
-    },
-    {
-      "title": "Ministro do Espaço francês surpreso com a remoção abrupta do CEO da MaiaSpace",
-      "desc": "O ministro do Espaço francês, Philippe Baptiste, expressou surpresa com a remoção abrupta do CEO da MaiaSpace, Yohann Leroy, pelo ArianeGroup, alertando contra sobrecarregar o construtor de foguetes com processos corporativos...",
-      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/French-Space-Minister-Surprised-by-Abrupt-Removal-of-MaiaSpace-CEO.webp",
-      "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/",
-      "source": "SpaceTech",
-      "date": "2026-12-24",
-      "categoria": "Ciência",
-      "materia": "materia/ministro-do-espaco-frances-surpreso-com-a-remocao-abrupta-do-ceo-da-ma.html"
     },
     {
       "title": "Prévia da inflação foi de 0,67% em dezembro",
