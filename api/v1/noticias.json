@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-24T19:19:17-03:00",
+  "updated_at_brt": "2026-12-25T00:47:04-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,16 +42,6 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Por trás das câmeras: As reações de Arteta à beira do campo na vitória do Arsenal sobre o United",
-      "desc": "Por trás das câmeras: As reações de Arteta à beira do campo na vitória do Arsenal por 3 a 2 sobre o Manchester United Confira as reações de Mikel Arteta à beira do campo durante a vitória do Arsenal por 3 a 2 sobre o Manchester...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/reaco.webp",
-      "url": "https://www.gazetaesportiva.com/times/arsenal/por-tras-das-cameras-as-reacoes-de-arteta-a-beira-do-campo-na-vitoria-do-arsenal-sobre-o-united/",
-      "source": "Gazeta Esportiva",
-      "date": "Thu, 24 Dec 2026 17:02:53 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/por-tras-das-cameras-as-reacoes-de-arteta-a-beira-do-campo-na-vitoria.html"
-    },
-    {
       "title": "Tradição de Natal reúne 28 mil torcedores em estádio do Union Berlin",
       "desc": "Criada há 24 anos por torcedores do Union Berlin, a tradição de cantar músicas natalinas nos estádios se espalhou pela Alemanha e passou a reunir dezenas de milhares de pessoas.",
       "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261223__E3BP98V__v4__HighRes.webp",
@@ -60,6 +50,16 @@
       "date": "Thu, 24 Dec 2026 16:56:43 +0000",
       "categoria": "⚽ Esportes",
       "materia": "materia/tradicao-de-natal-reune-28-mil-torcedores-em-estadio-do-union-berlin.html"
+    },
+    {
+      "title": "Por trás das câmeras: As reações de Arteta à beira do campo na vitória do Arsenal sobre o United",
+      "desc": "Por trás das câmeras: As reações de Arteta à beira do campo na vitória do Arsenal por 3 a 2 sobre o Manchester United Confira as reações de Mikel Arteta à beira do campo durante a vitória do Arsenal por 3 a 2 sobre o Manchester...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/reaco.webp",
+      "url": "https://www.gazetaesportiva.com/times/arsenal/por-tras-das-cameras-as-reacoes-de-arteta-a-beira-do-campo-na-vitoria-do-arsenal-sobre-o-united/",
+      "source": "Gazeta Esportiva",
+      "date": "Thu, 24 Dec 2026 17:02:53 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/por-tras-das-cameras-as-reacoes-de-arteta-a-beira-do-campo-na-vitoria.html"
     },
     {
       "title": "Na lanterna do Inglês, Pochettino quer apenas “guerreiros” no Manchester United",
