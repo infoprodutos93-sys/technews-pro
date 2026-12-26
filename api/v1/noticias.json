@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-25T19:17:41-03:00",
+  "updated_at_brt": "2026-12-26T00:45:15-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,6 +42,26 @@
   "total_articles": 30,
   "articles": [
     {
+      "title": "Hull City x Liverpool: veja as prováveis escalações e onde assistir ao jogo pelo Campeonato Inglês",
+      "desc": "O Liverpool visita o Hull City neste sábado, pela 17ª rodada do Campeonato Inglês, em busca de ampliar sua sequência invicta na competição.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/11/AFP__20261122__D8B28JE__v1__MidRes__FblEngPrLiverpoolManUtd.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/premier-league/hull-city-x-liverpool-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-pelo-campeonato-ingles/",
+      "source": "Gazeta Esportiva",
+      "date": "Fri, 25 Dec 2026 23:00:45 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/hull-city-x-liverpool-veja-as-provaveis-escalacoes-e-onde-assistir-ao.html"
+    },
+    {
+      "title": "Tottenham x Bournemouth pelo Inglês: veja onde assistir, horário e prováveis escalações",
+      "desc": "Tottenham x Bournemouth pelo Inglês: veja onde assistir, horário e prováveis escalações Neste sábado, o Tottenham recebe o Bournemouth pela 17ª rodada do Campeonato Inglês.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20260815__cosgrove-preseaso260815_npFmm__v1__HighRes__TottenhamHotspurVTsgHoffe.webp",
+      "url": "https://www.gazetaesportiva.com/premier-league-2/tottenham-x-bournemouth-onde-assistir-horario-escalacoes/",
+      "source": "Gazeta Esportiva",
+      "date": "Fri, 25 Dec 2026 23:00:21 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/tottenham-x-bournemouth-pelo-ingles-veja-onde-assistir-horario-e-prova.html"
+    },
+    {
       "title": "Palmeiras fecha 2026 com títulos e melhor aproveitamento entre clubes da Série A",
       "desc": "O Palmeiras encerrou a temporada de 2026 com três títulos conquistados: Campeonato Paulista, Copa Libertadores e Copa do Brasil.",
       "img": "https://static.gazetaesportiva.com/uploads/2026/12/09122026_cg_palmeiras_2947_218.webp",
@@ -70,26 +90,6 @@
       "date": "Fri, 25 Dec 2026 14:39:17 +0000",
       "categoria": "⚽ Esportes",
       "materia": "materia/vojvoda-renova-contrato-com-o-fortaleza-ate-o-final-de-2027.html"
-    },
-    {
-      "title": "Reforço do Grêmio pede desculpas após publicar ensaio de Natal vestindo vermelho",
-      "desc": "O atacante Bruno Rodrigues reforça o Grêmio em 2027, mas já precisou se entender com a torcida antes mesmo de estrear. Nas redes sociais, o jogador publicou uma foto de um ensaio natalino ao lado da família.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/bruno_rodrigues_1600.webp",
-      "url": "https://www.gazetaesportiva.com/times/gremio/reforco-do-gremio-pede-desculpas-apos-publicar-ensaio-de-natal-vestindo-vermelho/",
-      "source": "Gazeta Esportiva",
-      "date": "Fri, 25 Dec 2026 13:53:12 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/reforco-do-gremio-pede-desculpas-apos-publicar-ensaio-de-natal-vestind.html"
-    },
-    {
-      "title": "Ex-Inter e Porto, atacante Walter vai disputar a quinta divisão do Campeonato Paulista",
-      "desc": "O Grêmio Catanduvense, clube que disputou a quinta divisão do Campeonato Paulista em 2026, anunciou nesta quinta-feira um presente de Natal para a torcida: a contratação do experiente atacante Walter.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/981636704_1849480926321659_5319953638161158634_n.webp",
-      "url": "https://www.gazetaesportiva.com/futebol/mercado/ex-inter-e-porto-atacante-walter-vai-disputar-a-quinta-divisao-do-campeonato-paulista/",
-      "source": "Gazeta Esportiva",
-      "date": "Fri, 25 Dec 2026 12:24:00 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/ex-inter-e-porto-atacante-walter-vai-disputar-a-quinta-divisao-do-camp.html"
     },
     {
       "title": "APOD: 2026, 25 de dezembro – Região de formação estelar S106: O anjo da neve celestial",
