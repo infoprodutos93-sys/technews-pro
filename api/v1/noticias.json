@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-26T09:05:37-03:00",
+  "updated_at_brt": "2026-12-26T18:12:33-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,54 +42,64 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Parceiro de cinco clubes, programa de torcedores supera expectativa e mira 5 milhões de adesões em 2027",
-      "desc": "O Torcedor Premiado deve encerrar 2026 com quase 1 milhão de assinantes, número dez vezes superior à expectativa inicial.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55667115295_0d599267db_o.webp",
-      "url": "https://www.gazetaesportiva.com/bastidores/torcedor-premiado-assinantes-expansao-2027/",
+      "title": "Veja fotos da partida entre Newcastle e Manchester City pelo Campeonato Inglês",
+      "desc": "Veja fotos da partida entre Newcastle e Manchester City pelo Campeonato Inglês",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261226__E3FE2BA__v1__HighRes__FblEngPrNewcastleManCity.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-fotos-da-partida-entre-newcastle-e-manchester-city-pelo-campeonato-ingles/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 26 Dec 2026 11:00:51 +0000",
+      "date": "Sat, 26 Dec 2026 20:37:06 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/parceiro-de-cinco-clubes-programa-de-torcedores-supera-expectativa-e-m.html"
+      "materia": "materia/veja-fotos-da-partida-entre-newcastle-e-manchester-city-pelo-campeonat.html"
     },
     {
-      "title": "Nem todos vingaram: relembre os principais erros do Santos no mercado em 2026",
-      "desc": "Apesar da recuperação no Brasileirão e da classificação para a Libertadores, o Santos também acumulou erros no mercado da bola em 2026. Relembre quatro contratações que não corresponderam às expectativas.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55617643682_cf3402723c_3k.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/santos-piores-contratacoes-2026/",
+      "title": "Keny Arroyo despista sobre saída do Cruzeiro: “Está tudo na mão do meu empresário”",
+      "desc": "Em entrevista à rádio equatoriana Cobertura FM, Keny Arroyo despistou sobre o interesse do Benfica e afirmou estar concentrado no Cruzeiro. O atacante tem contrato com a Raposa até dezembro de 2029.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55635536753_4bac5a46b1_o.webp",
+      "url": "https://www.gazetaesportiva.com/times/cruzeiro/kenyi-arroyo-interesse-benfica-cruzeiro/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 26 Dec 2026 10:00:51 +0000",
+      "date": "Sat, 26 Dec 2026 20:00:18 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/nem-todos-vingaram-relembre-os-principais-erros-do-santos-no-mercado-e.html"
+      "materia": "materia/keny-arroyo-despista-sobre-saida-do-cruzeiro-esta-tudo-na-mao-do-meu-e.html"
     },
     {
-      "title": "Em ano difícil, veja quais reforços se salvaram no Corinthians em 2026",
-      "desc": "Em meio a uma temporada difícil, Kaio César e Gabriel Paulista se destacaram entre os reforços do Corinthians em 2026.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/kaio_cesar_corinthians_241226.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/em-ano-dificil-veja-quais-reforcos-se-salvaram-no-corinthians-em-2026/",
+      "title": "Liverpool empata com Hull City e pode ver vantagem no G4 diminuir",
+      "desc": "O Liverpool empatou por 1 a 1 com o Hull City neste sábado, pela 17ª rodada do Campeonato Inglês. Mac Allister abriu o placar, mas John Egan garantiu a igualdade na segunda etapa.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261226__E3FD28H__v1__HighRes__FblEngPrHullLiverpool.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/premier-league/liverpool-empata-hull-city-campeonato-ingles/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 26 Dec 2026 10:00:48 +0000",
+      "date": "Sat, 26 Dec 2026 19:25:11 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/em-ano-dificil-veja-quais-reforcos-se-salvaram-no-corinthians-em-2026.html"
+      "materia": "materia/liverpool-empata-com-hull-city-e-pode-ver-vantagem-no-g4-diminuir.html"
     },
     {
-      "title": "Abel de olho: veja Crias da Academia que podem ganhar mais espaço no Palmeiras em 2027",
-      "desc": "O Palmeiras encerrou 2026 com 16 jogadores formados na base utilizados no time profissional, sendo nove deles estreantes.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/02122026_cg_palmeiras_7309_83.webp",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/crias-da-academia-que-podem-ganhar-espaco-no-palmeiras-em-2027/",
+      "title": "São Paulo renova contrato da atacante Kesia Sena; veja detalhes",
+      "desc": "O São Paulo renovou o contrato da atacante Kesia Sena, de 21 anos, até dezembro de 2029. Revelada pelo clube, a jogadora soma 26 partidas e quatro gols pela equipe profissional.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/1240x999-1-1.webp",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-renova-contrato-da-atacante-kesia-sena-veja-detalhes/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 26 Dec 2026 10:00:39 +0000",
+      "date": "Sat, 26 Dec 2026 19:00:11 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/abel-de-olho-veja-crias-da-academia-que-podem-ganhar-mais-espaco-no-pa.html"
+      "materia": "materia/sao-paulo-renova-contrato-da-atacante-kesia-sena-veja-detalhes.html"
     },
     {
-      "title": "De Maílton a Alisson: veja o desempenho dos principais emprestados pelo São Paulo em 2026",
-      "desc": "Maílton e Jandrei se destacaram nas campanhas de acesso de Fortaleza e Juventude, enquanto Alisson teve dificuldades no Fluminense. Confira o desempenho dos principais jogadores emprestados pelo São Paulo em 2026.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55259728154_f798d1f057_o.webp",
-      "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-emprestados-desempenho-2026/",
+      "title": "Veja fotos da partida entre Hull City e Liverpool pelo Campeonato Inglês",
+      "desc": "Veja fotos da partida entre Hull City e Liverpool pelo Campeonato Inglês",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261226__E3FB4N7__v2__HighRes__TopshotFblEngPrHullLiverpool.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-fotos-da-partida-entre-hull-city-e-liverpool-pelo-campeonato-ingles/",
       "source": "Gazeta Esportiva",
-      "date": "Sat, 26 Dec 2026 10:00:15 +0000",
+      "date": "Sat, 26 Dec 2026 18:21:21 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/de-mailton-a-alisson-veja-o-desempenho-dos-principais-emprestados-pelo.html"
+      "materia": "materia/veja-fotos-da-partida-entre-hull-city-e-liverpool-pelo-campeonato-ingl.html"
+    },
+    {
+      "title": "Cobertura ao vivo: Falcon 9 lançará 27 satélites Starlink da Costa Oeste após atrasos",
+      "desc": "Após um aborto causado por uma aeronave errante e uma pausa para as férias, a SpaceX espera lançar um foguete Falcon 9 da Base da Força Espacial de Vandenberg no sábado para adicionar outros 27 satélites à constelação Starlink...",
+      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg",
+      "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+      "source": "SpaceTech",
+      "date": "2026-12-26",
+      "categoria": "Ciência",
+      "materia": "materia/cobertura-ao-vivo-falcon-9-lancara-27-satelites-starlink-da-costa-oest.html"
     },
     {
       "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
@@ -130,16 +140,6 @@
       "date": "2026-12-24",
       "categoria": "Ciência",
       "materia": "materia/nasa-descreve-planos-da-base-lunar-para-marte-em-documentacao-identifi.html"
-    },
-    {
-      "title": "Caminhada espacial de emergência começa para substituir a bomba de refrigeração da estação espacial com falha",
-      "desc": "Dois astronautas flutuaram fora da Estação Espacial Internacional na quinta-feira para uma caminhada espacial urgente na véspera de Natal, a primeira de pelo menos duas necessárias para substituir uma bomba de amônia que falhou...",
-      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261224-spacewalkers.jpg",
-      "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
-      "source": "SpaceTech",
-      "date": "2026-12-24",
-      "categoria": "Ciência",
-      "materia": "materia/caminhada-espacial-de-emergencia-comeca-para-substituir-a-bomba-de-ref.html"
     },
     {
       "title": "Prévia da inflação foi de 0,67% em dezembro",
@@ -282,6 +282,26 @@
       "materia": "materia/virginia-elege-vestido-luxuoso-para-festa-de-maria-alice-saiba-valor.html"
     },
     {
+      "title": "Piloto sem dono: o erro silencioso da adoção de IA",
+      "desc": "Publicado originalmente em julioesteves.com por Julio Esteves. A sua empresa não tem um problema de...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2ueds4nx5l27z37p1p3u.png",
+      "url": "https://dev.to/julio_esteves/piloto-sem-dono-o-erro-silencioso-da-adocao-de-ia-18fn",
+      "source": "Dev.to Brasil",
+      "date": "Dec 26",
+      "categoria": "Tecnologia",
+      "materia": "materia/piloto-sem-dono-o-erro-silencioso-da-adocao-de-ia.html"
+    },
+    {
+      "title": "Do experimento à transformação: as cinco viradas que separam as empresas",
+      "desc": "Publicado originalmente em julioesteves.com por Julio Esteves. Do experimento à...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnvrnlgqwr1ct6yxqgoap.png",
+      "url": "https://dev.to/julio_esteves/do-experimento-a-transformacao-as-cinco-viradas-que-separam-as-empresas-2ld0",
+      "source": "Dev.to Brasil",
+      "date": "Dec 25",
+      "categoria": "Tecnologia",
+      "materia": "materia/do-experimento-a-transformacao-as-cinco-viradas-que-separam-as-empresa.html"
+    },
+    {
       "title": "Arquitetura local-first no navegador: como 500 utilitários web processam arquivos sem upload para servidor",
       "desc": "Na engenharia web tradicional, tarefas simples — como juntar PDFs, redimensionar imagens, converter...",
       "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0cf4huo7fgv7j5aecyki.png",
@@ -320,26 +340,6 @@
       "date": "Dec 20",
       "categoria": "Tecnologia",
       "materia": "materia/como-transformar-modelos-3d-em-sprite-sheets-pixel-art-de-8-direcoes-c.html"
-    },
-    {
-      "title": "O muro dos 12 testadores do Google é o chefão final do dev Android indie — e ninguém te avisa",
-      "desc": "A cinco dias do lançamento, meu jogo de debate está tecnicamente pronto. O build passa, a ficha da...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3qfekj5b01shkvzg19h8.png",
-      "url": "https://dev.to/debatora/o-muro-dos-12-testadores-do-google-e-o-chefao-final-do-dev-android-indie-e-ninguem-te-avisa-2gam",
-      "source": "Dev.to Brasil",
-      "date": "Dec 18",
-      "categoria": "Tecnologia",
-      "materia": "materia/o-muro-dos-12-testadores-do-google-e-o-chefao-final-do-dev-android-ind.html"
-    },
-    {
-      "title": "O veredito é a parte que todos evitam",
-      "desc": "Observe o que acontece no final de qualquer discussão não estruturada — uma reunião, um fio, uma...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe0hdj4zb5tihrfcaiadz.png",
-      "url": "https://dev.to/debatora/o-veredito-e-a-parte-que-todos-evitam-2f8d",
-      "source": "Dev.to Brasil",
-      "date": "Dec 18",
-      "categoria": "Tecnologia",
-      "materia": "materia/o-veredito-e-a-parte-que-todos-evitam.html"
     }
   ]
 }
