@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-26T00:45:15-03:00",
+  "updated_at_brt": "2026-12-26T09:05:37-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,54 +42,64 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Hull City x Liverpool: veja as prováveis escalações e onde assistir ao jogo pelo Campeonato Inglês",
-      "desc": "O Liverpool visita o Hull City neste sábado, pela 17ª rodada do Campeonato Inglês, em busca de ampliar sua sequência invicta na competição.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/11/AFP__20261122__D8B28JE__v1__MidRes__FblEngPrLiverpoolManUtd.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/premier-league/hull-city-x-liverpool-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-pelo-campeonato-ingles/",
+      "title": "Parceiro de cinco clubes, programa de torcedores supera expectativa e mira 5 milhões de adesões em 2027",
+      "desc": "O Torcedor Premiado deve encerrar 2026 com quase 1 milhão de assinantes, número dez vezes superior à expectativa inicial.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55667115295_0d599267db_o.webp",
+      "url": "https://www.gazetaesportiva.com/bastidores/torcedor-premiado-assinantes-expansao-2027/",
       "source": "Gazeta Esportiva",
-      "date": "Fri, 25 Dec 2026 23:00:45 +0000",
+      "date": "Sat, 26 Dec 2026 11:00:51 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/hull-city-x-liverpool-veja-as-provaveis-escalacoes-e-onde-assistir-ao.html"
+      "materia": "materia/parceiro-de-cinco-clubes-programa-de-torcedores-supera-expectativa-e-m.html"
     },
     {
-      "title": "Tottenham x Bournemouth pelo Inglês: veja onde assistir, horário e prováveis escalações",
-      "desc": "Tottenham x Bournemouth pelo Inglês: veja onde assistir, horário e prováveis escalações Neste sábado, o Tottenham recebe o Bournemouth pela 17ª rodada do Campeonato Inglês.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20260815__cosgrove-preseaso260815_npFmm__v1__HighRes__TottenhamHotspurVTsgHoffe.webp",
-      "url": "https://www.gazetaesportiva.com/premier-league-2/tottenham-x-bournemouth-onde-assistir-horario-escalacoes/",
+      "title": "Nem todos vingaram: relembre os principais erros do Santos no mercado em 2026",
+      "desc": "Apesar da recuperação no Brasileirão e da classificação para a Libertadores, o Santos também acumulou erros no mercado da bola em 2026. Relembre quatro contratações que não corresponderam às expectativas.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55617643682_cf3402723c_3k.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/santos-piores-contratacoes-2026/",
       "source": "Gazeta Esportiva",
-      "date": "Fri, 25 Dec 2026 23:00:21 +0000",
+      "date": "Sat, 26 Dec 2026 10:00:51 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/tottenham-x-bournemouth-pelo-ingles-veja-onde-assistir-horario-e-prova.html"
+      "materia": "materia/nem-todos-vingaram-relembre-os-principais-erros-do-santos-no-mercado-e.html"
     },
     {
-      "title": "Palmeiras fecha 2026 com títulos e melhor aproveitamento entre clubes da Série A",
-      "desc": "O Palmeiras encerrou a temporada de 2026 com três títulos conquistados: Campeonato Paulista, Copa Libertadores e Copa do Brasil.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/09122026_cg_palmeiras_2947_218.webp",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-fecha-2026-com-titulos-e-melhor-aproveitamento-entre-clubes-da-serie-a/",
+      "title": "Em ano difícil, veja quais reforços se salvaram no Corinthians em 2026",
+      "desc": "Em meio a uma temporada difícil, Kaio César e Gabriel Paulista se destacaram entre os reforços do Corinthians em 2026.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/kaio_cesar_corinthians_241226.webp",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/em-ano-dificil-veja-quais-reforcos-se-salvaram-no-corinthians-em-2026/",
       "source": "Gazeta Esportiva",
-      "date": "Fri, 25 Dec 2026 16:00:42 +0000",
+      "date": "Sat, 26 Dec 2026 10:00:48 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/palmeiras-fecha-2026-com-titulos-e-melhor-aproveitamento-entre-clubes.html"
+      "materia": "materia/em-ano-dificil-veja-quais-reforcos-se-salvaram-no-corinthians-em-2026.html"
     },
     {
-      "title": "Karl-Anthony Towns renova com os Knicks até 2031 por US$ 220 milhões",
-      "desc": "O New York Knicks e o pivô Karl-Anthony Towns, campeão da NBA com a equipe em junho, chegaram a um acordo para uma renovação de contrato por quatro anos, até 2031, no valor de US$ 220 milhões (R$ 1,2 bilhão na cotação atual)...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261224__2311465112__v1__MidRes__UtahJazzVNewYorkKnicks.webp",
-      "url": "https://www.gazetaesportiva.com/mais-esportes/basquete/karl-anthony-towns-renova-com-os-knicks-ate-2031-por-us-220-milhoes/",
+      "title": "Abel de olho: veja Crias da Academia que podem ganhar mais espaço no Palmeiras em 2027",
+      "desc": "O Palmeiras encerrou 2026 com 16 jogadores formados na base utilizados no time profissional, sendo nove deles estreantes.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/02122026_cg_palmeiras_7309_83.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/crias-da-academia-que-podem-ganhar-espaco-no-palmeiras-em-2027/",
       "source": "Gazeta Esportiva",
-      "date": "Fri, 25 Dec 2026 14:54:27 +0000",
+      "date": "Sat, 26 Dec 2026 10:00:39 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/karl-anthony-towns-renova-com-os-knicks-ate-2031-por-us-220-milhoes.html"
+      "materia": "materia/abel-de-olho-veja-crias-da-academia-que-podem-ganhar-mais-espaco-no-pa.html"
     },
     {
-      "title": "Vojvoda renova contrato com o Fortaleza até o final de 2027",
-      "desc": "O Fortaleza anunciou nesta sexta-feira a renovação de contrato do técnico Juan Pablo Vojvoda até o final de 2027.",
-      "img": "https://static.gazetaesportiva.com/uploads/imagem/2023/08/03/download.jpg",
-      "url": "https://www.gazetaesportiva.com/times/fortaleza/vojvoda-renova-contrato-com-o-fortaleza-ate-o-final-de-2027/",
+      "title": "De Maílton a Alisson: veja o desempenho dos principais emprestados pelo São Paulo em 2026",
+      "desc": "Maílton e Jandrei se destacaram nas campanhas de acesso de Fortaleza e Juventude, enquanto Alisson teve dificuldades no Fluminense. Confira o desempenho dos principais jogadores emprestados pelo São Paulo em 2026.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55259728154_f798d1f057_o.webp",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-emprestados-desempenho-2026/",
       "source": "Gazeta Esportiva",
-      "date": "Fri, 25 Dec 2026 14:39:17 +0000",
+      "date": "Sat, 26 Dec 2026 10:00:15 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/vojvoda-renova-contrato-com-o-fortaleza-ate-o-final-de-2027.html"
+      "materia": "materia/de-mailton-a-alisson-veja-o-desempenho-dos-principais-emprestados-pelo.html"
+    },
+    {
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "desc": "APOD Science APOD APOD: 2026 26 de dezembro –… Arquivo APOD de hoje Envios Pesquisa Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "source": "SpaceTech",
+      "date": "2026-12-26",
+      "categoria": "Ciência",
+      "materia": "materia/apod-2026-december-26-starry-night-by-jean-francois-millet.html"
     },
     {
       "title": "APOD: 2026, 25 de dezembro – Região de formação estelar S106: O anjo da neve celestial",
@@ -130,16 +140,6 @@
       "date": "2026-12-24",
       "categoria": "Ciência",
       "materia": "materia/caminhada-espacial-de-emergencia-comeca-para-substituir-a-bomba-de-ref.html"
-    },
-    {
-      "title": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
-      "desc": "Usando o Hubble, os astrónomos encontraram um planeta cuja atmosfera está a ser removida e canalizada em direção à estrela pelo campo magnético da estrela.",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "source": "SpaceTech",
-      "date": "2026-12-24",
-      "categoria": "Ciência",
-      "materia": "materia/o-telescopio-hubble-da-nasa-detecta-a-atmosfera-do-planeta-star-stripp.html"
     },
     {
       "title": "Prévia da inflação foi de 0,67% em dezembro",
