@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-28T00:49:52-03:00",
+  "updated_at_brt": "2026-12-28T12:02:23-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,94 +42,104 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Luxemburgo questiona uso de três zagueiros fixos no futebol atual: “O time eu não mudo”",
-      "desc": "Vanderlei Luxemburgo questionou a utilização de três zagueiros fixos no futebol atual e relembrou as variações táticas do Palmeiras de 1996.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/4-o1996-luxemburgo_palmeiras_1996_ae_95.webp",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/luxemburgo-tres-zagueiros-palmeiras-1996/",
+      "title": "Grêmio anuncia João Klauss, ex-Los Angeles Galaxy, como reforço para 2027",
+      "desc": "Grêmio anuncia João Klauss, destaque do futebol norte-americano, como reforço para 2027 O Grêmio anunciou a contratação do atacante João Klauss, de 29 anos, que estava no Los Angeles Galaxy, dos Estados Unidos.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Captura-de-tela-2026-12-28-113343.webp",
+      "url": "https://www.gazetaesportiva.com/times/gremio/gremio-anuncia-retorno-de-joao-klauss-para-2027/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 28 Dec 2026 01:31:06 +0000",
+      "date": "Mon, 28 Dec 2026 14:57:14 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/luxemburgo-questiona-uso-de-tres-zagueiros-fixos-no-futebol-atual-o-ti.html"
+      "materia": "materia/gremio-anuncia-joao-klauss-ex-los-angeles-galaxy-como-reforco-para-202.html"
     },
     {
-      "title": "Luxemburgo lamenta desmanche do Palmeiras de 1996: “O Brasil perdeu a oportunidade”",
-      "desc": "Vanderlei Luxemburgo lamentou o desmanche do Palmeiras de 1996 e avaliou que a equipe poderia ter marcado época por mais duas ou três temporadas.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/1996.webp",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/luxemburgo-lamenta-desmanche-palmeiras-1996/",
+      "title": "Fora dos planos, Dudu e Scarpa não se apresentam para pré-temporada do Atlético-MG",
+      "desc": "Dudu e Gustavo Scarpa foram liberados pelo Atlético-MG da reapresentação para a pré-temporada de 2027 e seguem com o futuro indefinido.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55616338279-8e8e07bf59-o.webp",
+      "url": "https://www.gazetaesportiva.com/times/atletico-mg/atletico-mg-dudu-scarpa-fora-planos-pre-temporada/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 28 Dec 2026 01:07:54 +0000",
+      "date": "Mon, 28 Dec 2026 14:22:00 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/luxemburgo-lamenta-desmanche-do-palmeiras-de-1996-o-brasil-perdeu-a-op.html"
+      "materia": "materia/fora-dos-planos-dudu-e-scarpa-nao-se-apresentam-para-pre-temporada-do.html"
     },
     {
-      "title": "Porto x Nacional: onde assistir, prováveis escalações e horário da partida pelo Português",
-      "desc": "Porto e Nacional se enfrentam nesta segunda-feira, às 17h45 (de Brasília), no Estádio do Dragão, pela 16ª rodada do Campeonato Português.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261221__E37J8KU__v2__HighRes__TopshotFblPorLigaFamalicaoPorto.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/liga-nos/porto-x-nacional-onde-assistir-campeonato-portugues-16-rodada/",
+      "title": "Siga as novidades do Mercado da Bola desta segunda-feira, 28 de dezembro",
+      "desc": "Acompanhe as últimas notícias do mercado da bola e as movimentações dos clubes para a temporada de 2027. Com a proximidade da temporada de 2027 no futebol brasileiro e da abertura da janela de transferências de janeiro na...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/10/bola_brasileirao_2026_2.webp",
+      "url": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-segunda-feira-28-de-dezembro/",
       "source": "Gazeta Esportiva",
-      "date": "Sun, 27 Dec 2026 23:00:43 +0000",
+      "date": "Mon, 28 Dec 2026 13:37:20 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/porto-x-nacional-onde-assistir-provaveis-escalacoes-e-horario-da-parti.html"
+      "materia": "materia/siga-as-novidades-do-mercado-da-bola-desta-segunda-feira-28-de-dezembr.html"
     },
     {
-      "title": "Mogi vence e aproveita derrota do Minas para assumir a liderança no NBB",
-      "desc": "Os jogos da tarde de domingo provocaram uma mudança na liderança da temporada do NBB. Enquanto o Minas Storm perdeu em casa para o Flamengo (77 a 68), o Mogi Basquete venceu o Pato Basquete (88 a 69).",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/mogi_basquete_1600.webp",
-      "url": "https://www.gazetaesportiva.com/mais-esportes/basquete/mogi-vence-e-aproveita-derrota-do-minas-para-assumir-a-lideranca-no-nbb/",
+      "title": "Bahia anuncia Wagner Leonardo, ex-capitão do Vitória, como primeiro reforço da temporada",
+      "desc": "Bahia anuncia Wagner Leonardo, ex-capitão do Vitória, como primeiro reforço da temporada O Bahia anunciou nesta segunda-feira a contratação do zagueiro Wagner Leonardo, de 27 anos, que estava no Grêmio .",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/HaoTKUtWMAAjRy-.webp",
+      "url": "https://www.gazetaesportiva.com/times/bahia/bahia-anuncia-wagner-leonardo-ex-vitoria-e-provoca-rival/",
       "source": "Gazeta Esportiva",
-      "date": "Sun, 27 Dec 2026 22:31:09 +0000",
+      "date": "Mon, 28 Dec 2026 13:27:20 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/mogi-vence-e-aproveita-derrota-do-minas-para-assumir-a-lideranca-no-nb.html"
+      "materia": "materia/bahia-anuncia-wagner-leonardo-ex-capitao-do-vitoria-como-primeiro-refo.html"
     },
     {
-      "title": "Lampard elogia João Pedro após hat-trick pelo Chelsea: “Ele tem tudo”",
-      "desc": "Lampard elogia João Pedro após hat-trick pelo Chelsea: \"Ele tem tudo\" A lenda do Chelsea e técnico do Coventry City, Frank Lampard, elogiou a evolução de João Pedro após o atacante brasileiro marcar três gols sobre seu time...",
-      "img": "https://static.gazetaesportiva.com/uploads/imagem/2023/04/25/Lampard.jpg",
-      "url": "https://www.gazetaesportiva.com/times/chelsea/lampard-elogia-joao-pedro-apos-hat-trick-pelo-chelsea-ele-tem-tudo/",
+      "title": "Artilheiro do Palmeiras em 2026; relembre o ano de Flaco López",
+      "desc": "Artilheiro do Palmeiras em 2026; relembre o ano de Flaco López Confira um pouco da trajetória do atacante argentino Flaco López nessa temporada de 2026 pelo Verdão.",
+      "img": "https://static.gazetaesportiva.com/uploads/2025/11/flaco-lopez_271125.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/artilheiro-do-palmeiras-em-2026-relembre-o-ano-de-flaco-lopez/",
       "source": "Gazeta Esportiva",
-      "date": "Sun, 27 Dec 2026 21:25:25 +0000",
+      "date": "Mon, 28 Dec 2026 13:15:24 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/lampard-elogia-joao-pedro-apos-hat-trick-pelo-chelsea-ele-tem-tudo.html"
+      "materia": "materia/artilheiro-do-palmeiras-em-2026-relembre-o-ano-de-flaco-lopez.html"
     },
     {
-      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
-      "desc": "Foi necessário um esforço semelhante ao MacGyver, manipulado por um júri, usando garras de torno e uma pequena chave inglesa em locais apertados para realizar a cirurgia improvisada da estação espacial, mas tudo funcionou...",
-      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/Menon-Arm.jpg",
-      "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 28/12 a 3 de janeiro",
+      "desc": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (28) a Agenda IBGE para a semana de 28 de dezembro de 2026 a 3 de janeiro de 2027.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Agenda-IBGE_HOME.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49186-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-28-12-a-3-de-janeiro.html",
+      "source": "IBGE Oficial",
+      "date": "28/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-28-12.html"
+    },
+    {
+      "title": "Perguntas e respostas: O homem por trás do laboratório espacial Alcaraz de € 220 milhões proposto pela Espanha",
+      "desc": "No dia 1 de dezembro, o governo regional de Castela-La Mancha anunciou o seu apoio ao projeto proposto de desenvolvimento do Laboratório Espacial de Alcaraz, no valor de 220 milhões de euros, no interior de Espanha.",
+      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Q-and-A-The-Man-Behind-Spains-Proposed-220-Million-Euro-Alcaraz-Space-Lab.webp",
+      "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
       "source": "SpaceTech",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "categoria": "Ciência",
-      "materia": "materia/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-u.html"
+      "materia": "materia/perguntas-e-respostas-o-homem-por-tras-do-laboratorio-espacial-alcaraz.html"
     },
     {
-      "title": "Como aconteceu: a caminhada no espaço libera a braçadeira presa que retardava o reparo crítico do sistema de refrigeração",
-      "desc": "Cobertura de blog ao vivo enquanto o astronauta da NASA Anil Menon e o astronauta da Agência Espacial Canadense Joshua Kutryk realizavam uma caminhada no espaço para liberar uma braçadeira presa que impedia o trabalho de...",
-      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/Kutryk-SAFER.jpg",
-      "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+      "title": "APOD: 2026, 28 de dezembro – Coroa lunar, halo e arcos sobre Manitoba",
+      "desc": "APOD Science APOD APOD: 2026 28 de dezembro –… Arquivo APOD de hoje Envios Pesquisa Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
       "source": "SpaceTech",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "categoria": "Ciência",
-      "materia": "materia/como-aconteceu-a-caminhada-no-espaco-libera-a-bracadeira-presa-que-ret.html"
+      "materia": "materia/apod-2026-28-de-dezembro-coroa-lunar-halo-e-arcos-sobre-manitoba.html"
     },
     {
-      "title": "O que está acontecendo na política espacial 27 de dezembro de 2026 a 3 de janeiro de 2027",
-      "desc": "Aqui está a lista de eventos de política espacial da SpacePolicy Online.com para a semana mais um dia de 27 de dezembro de 2026 a 3 de janeiro de 2027 e qualquer visão que possamos oferecer sobre eles. O […]",
-      "img": "https://spacepolicyonline.com/wp-content/uploads/2026/12/eva-4-300x168.jpg",
-      "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/",
+      "title": "Counting Down to 2027: Four",
+      "desc": "O vale do rio Bear faz curvas acentuadas e se funde com afluentes para se assemelhar ao número “4” ao longo da fronteira entre Utah e Wyoming.",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/countdownfour_oli2_20260925.jpg",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
       "source": "SpaceTech",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "categoria": "Ciência",
-      "materia": "materia/o-que-esta-acontecendo-na-politica-espacial-27-de-dezembro-de-2026-a-3.html"
+      "materia": "materia/counting-down-to-2027-four.html"
     },
     {
-      "title": "APOD: 2026, 27 de dezembro: Meteoros Geminídeos sobre a Cachoeira Mangyu",
-      "desc": "APOD Science APOD APOD: 2026 27 de dezembro:… Arquivo APOD de hoje Envios Pesquisa Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+      "desc": "A NASA planeja lançar o foguete Artemis III Space Launch System (SLS) para lançamento… A postagem SLS Short Stack preparado para testes 39B antes do Artemis III apareceu pela primeira vez em NASASpaceFlight.com.",
+      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-28-04-42-45-753.jpg",
+      "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
       "source": "SpaceTech",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "categoria": "Ciência",
-      "materia": "materia/apod-2026-27-de-dezembro-meteoros-geminideos-sobre-a-cachoeira-mangyu.html"
+      "materia": "materia/sls-short-stack-primed-for-39b-testing-ahead-of-artemis-iii.html"
     },
     {
       "title": "\"Segundo o IBGE\" discute desafios da participação e da gestão para pessoas com deficiência",
@@ -170,16 +180,6 @@
       "date": "22/12/2026",
       "categoria": "Finanças",
       "materia": "materia/ibge-divulga-primeiros-resultados-da-pnds-2023-em-evento-no-rio-de-jan.html"
-    },
-    {
-      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 21 a 25 de dezembro",
-      "desc": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (21) a Agenda IBGE para a semana de 21 a 25 de dezembro de 2026.",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Agenda-IBGE_HOME.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49154-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-21-a-25-de-dezembro.html",
-      "source": "IBGE Oficial",
-      "date": "21/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-21-a-2.html"
     },
     {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
