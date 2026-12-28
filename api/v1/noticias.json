@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-27T18:48:22-03:00",
+  "updated_at_brt": "2026-12-28T00:49:52-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,6 +42,46 @@
   "total_articles": 30,
   "articles": [
     {
+      "title": "Luxemburgo questiona uso de três zagueiros fixos no futebol atual: “O time eu não mudo”",
+      "desc": "Vanderlei Luxemburgo questionou a utilização de três zagueiros fixos no futebol atual e relembrou as variações táticas do Palmeiras de 1996.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/4-o1996-luxemburgo_palmeiras_1996_ae_95.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/luxemburgo-tres-zagueiros-palmeiras-1996/",
+      "source": "Gazeta Esportiva",
+      "date": "Mon, 28 Dec 2026 01:31:06 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/luxemburgo-questiona-uso-de-tres-zagueiros-fixos-no-futebol-atual-o-ti.html"
+    },
+    {
+      "title": "Luxemburgo lamenta desmanche do Palmeiras de 1996: “O Brasil perdeu a oportunidade”",
+      "desc": "Vanderlei Luxemburgo lamentou o desmanche do Palmeiras de 1996 e avaliou que a equipe poderia ter marcado época por mais duas ou três temporadas.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/1996.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/luxemburgo-lamenta-desmanche-palmeiras-1996/",
+      "source": "Gazeta Esportiva",
+      "date": "Mon, 28 Dec 2026 01:07:54 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/luxemburgo-lamenta-desmanche-do-palmeiras-de-1996-o-brasil-perdeu-a-op.html"
+    },
+    {
+      "title": "Porto x Nacional: onde assistir, prováveis escalações e horário da partida pelo Português",
+      "desc": "Porto e Nacional se enfrentam nesta segunda-feira, às 17h45 (de Brasília), no Estádio do Dragão, pela 16ª rodada do Campeonato Português.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261221__E37J8KU__v2__HighRes__TopshotFblPorLigaFamalicaoPorto.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/liga-nos/porto-x-nacional-onde-assistir-campeonato-portugues-16-rodada/",
+      "source": "Gazeta Esportiva",
+      "date": "Sun, 27 Dec 2026 23:00:43 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/porto-x-nacional-onde-assistir-provaveis-escalacoes-e-horario-da-parti.html"
+    },
+    {
+      "title": "Mogi vence e aproveita derrota do Minas para assumir a liderança no NBB",
+      "desc": "Os jogos da tarde de domingo provocaram uma mudança na liderança da temporada do NBB. Enquanto o Minas Storm perdeu em casa para o Flamengo (77 a 68), o Mogi Basquete venceu o Pato Basquete (88 a 69).",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/mogi_basquete_1600.webp",
+      "url": "https://www.gazetaesportiva.com/mais-esportes/basquete/mogi-vence-e-aproveita-derrota-do-minas-para-assumir-a-lideranca-no-nbb/",
+      "source": "Gazeta Esportiva",
+      "date": "Sun, 27 Dec 2026 22:31:09 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/mogi-vence-e-aproveita-derrota-do-minas-para-assumir-a-lideranca-no-nb.html"
+    },
+    {
       "title": "Lampard elogia João Pedro após hat-trick pelo Chelsea: “Ele tem tudo”",
       "desc": "Lampard elogia João Pedro após hat-trick pelo Chelsea: \"Ele tem tudo\" A lenda do Chelsea e técnico do Coventry City, Frank Lampard, elogiou a evolução de João Pedro após o atacante brasileiro marcar três gols sobre seu time...",
       "img": "https://static.gazetaesportiva.com/uploads/imagem/2023/04/25/Lampard.jpg",
@@ -52,48 +92,8 @@
       "materia": "materia/lampard-elogia-joao-pedro-apos-hat-trick-pelo-chelsea-ele-tem-tudo.html"
     },
     {
-      "title": "Diogo Moreira se pronuncia após acidente de carro e teste positivo no bafômetro",
-      "desc": "O piloto brasileiro Diogo Moreira se pronunciou neste domingo após se envolver em um acidente de carro na Espanha e testar positivo no bafômetro.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/10/EG-GP-GO-20.jpg-1.webp",
-      "url": "https://www.gazetaesportiva.com/todas-as-noticias/diogo-moreira-pede-desculpas-apos-acidente-e-teste-positivo-no-bafometro/",
-      "source": "Gazeta Esportiva",
-      "date": "Sun, 27 Dec 2026 21:21:39 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/diogo-moreira-se-pronuncia-apos-acidente-de-carro-e-teste-positivo-no.html"
-    },
-    {
-      "title": "Alonso diz que Fofana deveria pedir desculpas a torcida do Chelsea após vaias",
-      "desc": "Alonso diz que Fofana deveria pedir desculpas a torcida do Chelsea após vaias Após a vitória do Chelsea por 3 a 1 sobre o Coventry City fora de casa, Xabi Alonso comentou a reação dos torcedores a Wesley Fofana, que foi vaiado...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/n129278w-1920Xabi-Alonso.webp",
-      "url": "https://www.gazetaesportiva.com/times/chelsea/alonso-diz-que-fofana-deveria-pedir-desculpas-a-torcida-do-chelsea-apos-vaias/",
-      "source": "Gazeta Esportiva",
-      "date": "Sun, 27 Dec 2026 21:16:07 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/alonso-diz-que-fofana-deveria-pedir-desculpas-a-torcida-do-chelsea-apo.html"
-    },
-    {
-      "title": "Arsenal cede empate ao Crystal Palace e vê vantagem na liderança diminuir no Inglês",
-      "desc": "O Arsenal empatou com o Crystal Palace por 1 a 1 e viu sua vantagem na liderança do Campeonato Inglês diminuir para quatro pontos.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261227__E3GK649__v1__HighRes__FblEngPrCrystalPalaceArsenal.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/premier-league/arsenal-crystal-palace-empate-campeonato-ingles/",
-      "source": "Gazeta Esportiva",
-      "date": "Sun, 27 Dec 2026 20:56:39 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/arsenal-cede-empate-ao-crystal-palace-e-ve-vantagem-na-lideranca-dimin.html"
-    },
-    {
-      "title": "Maresca sugere que Donnarumma pode precisar descansar após nova falha pelo Manchester City",
-      "desc": "Maresca sugere que Donnarumma pode precisar descansar após nova falha pelo Manchester City O técnico do Manchester City, Enzo Maresca, admite que pode considerar poupar o goleiro Gianluigi Donnarumma após mais um erro que...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/11/kk1oth8x-1920Maresca.webp",
-      "url": "https://www.gazetaesportiva.com/times/manchester-city/maresca-sugere-que-donnarumma-pode-precisar-descansar-apos-nova-falha-pelo-manchester-city/",
-      "source": "Gazeta Esportiva",
-      "date": "Sun, 27 Dec 2026 20:40:26 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/maresca-sugere-que-donnarumma-pode-precisar-descansar-apos-nova-falha.html"
-    },
-    {
       "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
-      "desc": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to resolve a potentially major problem.",
+      "desc": "Foi necessário um esforço semelhante ao MacGyver, manipulado por um júri, usando garras de torno e uma pequena chave inglesa em locais apertados para realizar a cirurgia improvisada da estação espacial, mas tudo funcionou...",
       "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/Menon-Arm.jpg",
       "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
       "source": "SpaceTech",
@@ -102,34 +102,34 @@
       "materia": "materia/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-u.html"
     },
     {
-      "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
-      "desc": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed coolant pump at the space station.",
+      "title": "Como aconteceu: a caminhada no espaço libera a braçadeira presa que retardava o reparo crítico do sistema de refrigeração",
+      "desc": "Cobertura de blog ao vivo enquanto o astronauta da NASA Anil Menon e o astronauta da Agência Espacial Canadense Joshua Kutryk realizavam uma caminhada no espaço para liberar uma braçadeira presa que impedia o trabalho de...",
       "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/Kutryk-SAFER.jpg",
       "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
       "source": "SpaceTech",
       "date": "2026-12-27",
       "categoria": "Ciência",
-      "materia": "materia/as-it-happened-spacewalk-frees-stuck-clamp-that-slowed-critical-coolan.html"
+      "materia": "materia/como-aconteceu-a-caminhada-no-espaco-libera-a-bracadeira-presa-que-ret.html"
     },
     {
-      "title": "What’s Happening in Space Policy December 27, 2026-January 3, 2027",
-      "desc": "Here is SpacePolicy Online.com’s list of space policy events for the week plus a day of December 27, 2026-January 3, 2027 and any insight we can offer about them. The […]",
+      "title": "O que está acontecendo na política espacial 27 de dezembro de 2026 a 3 de janeiro de 2027",
+      "desc": "Aqui está a lista de eventos de política espacial da SpacePolicy Online.com para a semana mais um dia de 27 de dezembro de 2026 a 3 de janeiro de 2027 e qualquer visão que possamos oferecer sobre eles. O […]",
       "img": "https://spacepolicyonline.com/wp-content/uploads/2026/12/eva-4-300x168.jpg",
       "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/",
       "source": "SpaceTech",
       "date": "2026-12-27",
       "categoria": "Ciência",
-      "materia": "materia/whats-happening-in-space-policy-december-27-2026-january-3-2027.html"
+      "materia": "materia/o-que-esta-acontecendo-na-politica-espacial-27-de-dezembro-de-2026-a-3.html"
     },
     {
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "desc": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "title": "APOD: 2026, 27 de dezembro: Meteoros Geminídeos sobre a Cachoeira Mangyu",
+      "desc": "APOD Science APOD APOD: 2026 27 de dezembro:… Arquivo APOD de hoje Envios Pesquisa Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
       "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
       "source": "SpaceTech",
       "date": "2026-12-27",
       "categoria": "Ciência",
-      "materia": "materia/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall.html"
+      "materia": "materia/apod-2026-27-de-dezembro-meteoros-geminideos-sobre-a-cachoeira-mangyu.html"
     },
     {
       "title": "\"Segundo o IBGE\" discute desafios da participação e da gestão para pessoas com deficiência",
