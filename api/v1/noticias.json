@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-28T22:21:37-03:00",
+  "updated_at_brt": "2026-12-29T11:16:34-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,54 +42,104 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Vice de futebol do Inter vê chance remota de manter Alan Patrick em 2027",
-      "desc": "Inter admite poucas chances de permanência de Alan Patrick para 2027 A permanência de Alan Patrick no Internacional para a temporada de 2027 é improvável.",
-      "img": "https://static.gazetaesportiva.com/uploads/2025/04/alan-patrick-internacional.webp",
-      "url": "https://www.gazetaesportiva.com/times/internacional/inter-admite-poucas-chances-de-permanencia-de-alan-patrick/",
+      "title": "Dupla do São Paulo registra treinos durante as férias; confira",
+      "desc": "Dupla do São Paulo registra treinos durante as férias; confira O elenco do São Paulo manteve a rotina de treinos mesmo durante o período de férias, e o goleiro Rafael e o atacante Victor Sá são exemplos disso.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/SnapInsta.to_960727937_18111103136628051_4660847645317058333_n.webp",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/dupla-sao-paulo-treinos-ferias-confira/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 28 Dec 2026 23:51:59 +0000",
+      "date": "Tue, 29 Dec 2026 13:59:08 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/vice-de-futebol-do-inter-ve-chance-remota-de-manter-alan-patrick-em-20.html"
+      "materia": "materia/dupla-do-sao-paulo-registra-treinos-durante-as-ferias-confira.html"
     },
     {
-      "title": "Everton x Manchester City: veja onde assistir, horário e prováveis escalações pelo Inglês",
-      "desc": "Everton x Manchester City: veja onde assistir, horário e prováveis escalações pelo Campeonato Inglês Nesta terça-feira, Everton e Manchester City se enfrentam pela 18ª rodada do Campeonato Inglês .",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261219__E2ZW8A2__v1__HighRes__FblEngPrManCityHull.webp",
-      "url": "https://www.gazetaesportiva.com/times/manchester-city/everton-x-manchester-city-onde-assistir-horario-e-escalacoes/",
+      "title": "Siga as novidades do Mercado da Bola desta terça-feira, 29 de dezembro",
+      "desc": "Acompanhe as últimas notícias do mercado da bola e as movimentações dos clubes para a temporada de 2027. Com a proximidade da temporada de 2027 no futebol brasileiro e da abertura da janela de transferências de janeiro na...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/09/bola-brasileirao-270926.webp",
+      "url": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-terca-feira-29-de-dezembro/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 28 Dec 2026 23:00:50 +0000",
+      "date": "Tue, 29 Dec 2026 13:51:43 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/everton-x-manchester-city-veja-onde-assistir-horario-e-provaveis-escal.html"
+      "materia": "materia/siga-as-novidades-do-mercado-da-bola-desta-terca-feira-29-de-dezembro.html"
     },
     {
-      "title": "Benfica x Sporting: veja prováveis escalações e onde assistir ao duelo pelo Português",
-      "desc": "Benfica e Sporting se enfrentam nesta terça-feira (29), às 17h45 (de Brasília), no Estádio da Luz, em Lisboa, pela 16ª rodada do Campeonato Português. A partida terá transmissão da ESPN e do Disney+.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261130__D93W3B8__v1__HighRes__FblPorLigaBenficaFamalicao.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/liga-nos/benfica-x-sporting-veja-provaveis-escalacoes-e-onde-assistir-ao-duelo-pelo-portugues/",
+      "title": "F1: Acidente de Michael Schumacher completa 13 anos; relembre em fotos a carreira do ex-piloto",
+      "desc": "F1: Acidente de Michael Schumacher completa 13 anos; relembre em fotos a carreira do ex-piloto",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/shumy.webp",
+      "url": "https://www.gazetaesportiva.com/motor/formula-1/f1-acidente-de-michael-schumacher-completa-13-anos-relembre-em-fotos-a-carreira-do-ex-piloto/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 28 Dec 2026 23:00:14 +0000",
+      "date": "Tue, 29 Dec 2026 13:44:32 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/benfica-x-sporting-veja-provaveis-escalacoes-e-onde-assistir-ao-duelo.html"
+      "materia": "materia/f1-acidente-de-michael-schumacher-completa-13-anos-relembre-em-fotos-a.html"
     },
     {
-      "title": "Fluminense fecha acordo com Grupo Gazin e anuncia novo patrocínio para 2027",
-      "desc": "O Fluminense anunciou o retorno do Grupo Gazin como patrocinador para a temporada de 2027. A empresa, que já havia apoiado o clube entre 2021 e 2022, assinou um contrato de dois anos e terá sua marca estampada nas costas da...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Captura-de-tela-2026-12-28-195638.webp",
-      "url": "https://www.gazetaesportiva.com/times/fluminense/fluminense-anuncia-retorno-do-grupo-gazin-como-patrocinador-para-2027/",
+      "title": "Há 28 anos, Palmeiras conquistava a primeira edição da Copa Mercosul; relembre em fotos",
+      "desc": "Há 28 anos, Palmeiras conquistava a primeira edição da Copa Mercosul; relembre em fotos",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/00030553-360x245-1.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/ha-28-anos-palmeiras-conquistava-a-primeira-edicao-da-copa-mercosul-relembre-em-fotos/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 28 Dec 2026 22:58:35 +0000",
+      "date": "Tue, 29 Dec 2026 13:33:51 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/fluminense-fecha-acordo-com-grupo-gazin-e-anuncia-novo-patrocinio-para.html"
+      "materia": "materia/ha-28-anos-palmeiras-conquistava-a-primeira-edicao-da-copa-mercosul-re.html"
     },
     {
-      "title": "Porto bate Nacional, segue invicto e amplia vantagem na liderança do Português",
-      "desc": "O Porto venceu o Nacional por 3 a 1 nesta segunda-feira, no Estádio do Dragão, pela 16ª rodada do Campeonato Português.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261228__E3JY77U__v1__HighRes__FblPorLigaPortoNacional.webp",
-      "url": "https://www.gazetaesportiva.com/times/porto/porto-vence-nacional-e-amplia-vantagem-na-lideranca-do-campeonato-portugues/",
+      "title": "Eterno Rei do futebol: morte de Pelé completa quatro anos",
+      "desc": "Há exatamente quatro anos, morria Edson Arantes do Nascimento, o Pelé. O Rei do Futebol faleceu no dia 29 de dezembro de 2022, aos 82 anos, após complicações de um câncer no cólon.",
+      "img": "https://static.gazetaesportiva.com/uploads/imagem/2023/12/07/Santos-Pele.png",
+      "url": "https://www.gazetaesportiva.com/times/santos/eterno-rei-morte-de-pele-completa-quatro-anos/",
       "source": "Gazeta Esportiva",
-      "date": "Mon, 28 Dec 2026 22:40:34 +0000",
+      "date": "Tue, 29 Dec 2026 13:19:39 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/porto-bate-nacional-segue-invicto-e-amplia-vantagem-na-lideranca-do-po.html"
+      "materia": "materia/eterno-rei-do-futebol-morte-de-pele-completa-quatro-anos.html"
+    },
+    {
+      "title": "Desocupação cai para 5,0% no trimestre encerrado em novembro, a menor taxa da série histórica",
+      "desc": "População ocupada chegou a 103,8 milhões, a maior da série histórica - Foto: Bruno Peres/Agência Brasil A taxa de desocupação caiu para 5,0% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_12/capapnadcnov.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49192-desocupacao-cai-para-5-0-no-trimestre-encerrado-em-novembro-a-menor-taxa-da-serie-historica.html",
+      "source": "IBGE Oficial",
+      "date": "29/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/desocupacao-cai-para-5-0-no-trimestre-encerrado-em-novembro-a-menor-ta.html"
+    },
+    {
+      "title": "Taxa de desocupação é de 5,0% e taxa de subutilização é de 12,7% no trimestre encerrado em novembro",
+      "desc": "A taxa de desocupação (5,0%) no trimestre encerrado em novembro caiu 0,3 p.p. (ponto percentual) frente ao trimestre terminado em agosto (5,3%) e ficou estável ante o trimestre de setembro a novembro de 2025 (5,2%).",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/releases/PNAD_C_Mensal_Release.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49191-taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-novembro.html",
+      "source": "IBGE Oficial",
+      "date": "29/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trim.html"
+    },
+    {
+      "title": "Escócia atinge marco no desenvolvimento da instalação de lançamento do espaçoporto 1",
+      "desc": "O conselho local responsável pelas Ilhas Ocidentais da Escócia selecionou um licitante preferencial para operar a sua instalação de lançamento suborbital Spaceport 1.",
+      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Scotland-Reaches-Milestone-in-Development-of-Spaceport-1-Launch-Facility.webp",
+      "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
+      "source": "SpaceTech",
+      "date": "2026-12-29",
+      "categoria": "Ciência",
+      "materia": "materia/escocia-atinge-marco-no-desenvolvimento-da-instalacao-de-lancamento-do.html"
+    },
+    {
+      "title": "APOD: 2026, 29 de dezembro – Os Anéis e Luas de Urano",
+      "desc": "APOD Science APOD APOD: 2026 29 de dezembro – O… Arquivo APOD de hoje Inscrições Pesquisar Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "source": "SpaceTech",
+      "date": "2026-12-29",
+      "categoria": "Ciência",
+      "materia": "materia/apod-2026-29-de-dezembro-os-aneis-e-luas-de-urano.html"
+    },
+    {
+      "title": "Counting Down to 2027: Three",
+      "desc": "A borda da calota polar Vatnajökull, na Islândia, curva-se como o número “3” ao lado da lava que entrou em erupção em 2014 e 2015.",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "source": "SpaceTech",
+      "date": "2026-12-29",
+      "categoria": "Ciência",
+      "materia": "materia/counting-down-to-2027-three.html"
     },
     {
       "title": "IBGE disponibiliza Agenda semanal com programações para os dias 28/12 a 3 de janeiro",
@@ -112,36 +162,6 @@
       "materia": "materia/nasa-e-parceiros-do-artemis-accords-criam-impulso-para-a-exploracao-lu.html"
     },
     {
-      "title": "Vega C da Avio lança constelação de radar totalmente italiana",
-      "desc": "O fabricante italiano de foguetes Avio colocou em órbita seis satélites de fabricação italiana em seu terceiro Vega… O post Vega C da Avio lança constelação de radar totalmente italiana apareceu pela primeira vez em...",
-      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Render-of-an-IRIDE-Nimbus-Satellite-in-orbit-ASI-scaled.jpg",
-      "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-      "source": "SpaceTech",
-      "date": "2026-12-28",
-      "categoria": "Ciência",
-      "materia": "materia/vega-c-da-avio-lanca-constelacao-de-radar-totalmente-italiana.html"
-    },
-    {
-      "title": "Da aquisição às aplicações: como o programa CSDA avalia dados comerciais de satélite",
-      "desc": "O processo de avaliação liderado por especialistas no assunto da CSDA garante que os dados comerciais de satélite sejam avaliados habilmente quanto à precisão e utilidade.",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/Survey%20cover%20and%20Atrain.jpg",
-      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-      "source": "SpaceTech",
-      "date": "2026-12-28",
-      "categoria": "Ciência",
-      "materia": "materia/da-aquisicao-as-aplicacoes-como-o-programa-csda-avalia-dados-comerciai.html"
-    },
-    {
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "desc": "NGC 602, um aglomerado de estrelas na Pequena Nuvem de Magalhães, é apresentado nesta imagem de 18 de dezembro do Telescópio Espacial James Webb da NASA.",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg",
-      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-      "source": "SpaceTech",
-      "date": "2026-12-28",
-      "categoria": "Ciência",
-      "materia": "materia/webb-telescope-brings-hidden-stars-to-light.html"
-    },
-    {
       "title": "\"Segundo o IBGE\" discute desafios da participação e da gestão para pessoas com deficiência",
       "desc": "O podcast \"Segundo o IBGE\" lança, nesta quinta-feira (24/12), o quarto episódio da série especial baseada na 2ª edição do informativo Pessoas com Deficiência e as Desigualdades Sociais no Brasil.",
       "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Podcast-agencia.png",
@@ -160,26 +180,6 @@
       "date": "23/12/2026",
       "categoria": "Finanças",
       "materia": "materia/previa-da-inflacao-foi-de-0-67-em-dezembro.html"
-    },
-    {
-      "title": "O IPCA-15 é de 0,67% em dezembro",
-      "desc": "O Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) foi de 0,67% em dezembro, ficando 0,45 ponto percentual (p.p.) acima da taxa de novembro (0,22%).",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/releases/IPCA15_Release.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
-      "source": "IBGE Oficial",
-      "date": "23/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/o-ipca-15-e-de-0-67-em-dezembro.html"
-    },
-    {
-      "title": "IBGE divulga primeiros resultados da PNDS 2023 em evento no Rio de Janeiro",
-      "desc": "O Instituto Brasileiro de Geografia e Estatística (IBGE) apresentou na sexta-feira (18), na Casa Brasil IBGE, no Rio de Janeiro, os primeiros resultados da Pesquisa Nacional de Demografia e Saúde (PNDS) 2023.",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/DSC_0820.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49165-ibge-divulga-primeiros-resultados-da-pnds-2023-em-evento-no-rio-de-janeiro.html",
-      "source": "IBGE Oficial",
-      "date": "22/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/ibge-divulga-primeiros-resultados-da-pnds-2023-em-evento-no-rio-de-jan.html"
     },
     {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
