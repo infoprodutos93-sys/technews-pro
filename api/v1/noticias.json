@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-30T10:21:38-03:00",
+  "updated_at_brt": "2026-12-30T20:04:29-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,84 +42,104 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Corinthians anuncia novo patrocinador para a camisa até 2029",
-      "desc": "O Corinthians anunciou um acordo de patrocínio com a Ademicon por três anos, a partir de janeiro de 2027. A marca ocupará o espaço scudetto da camisa masculina.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/1798633860f29a179746902e331572c483c45e5086.webp",
-      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-patrocinio-ademicon-tres-anos/",
+      "title": "Técnico de Núbia detalha preparação e pressão para encerrar jejum na São Silvestre",
+      "desc": "Técnico e sogro de Núbia de Oliveira, Ferreirinha detalhou à Gazeta Esportiva a preparação da brasileira para a São Silvestre, revelou treinamentos sob temperaturas superiores a 32°C e explicou como a fundista lida com a...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/IMG_6604.webp",
+      "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/tecnico-nubia-preparacao-pressao-jejum-sao-silvestre/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 13:04:30 +0000",
+      "date": "Wed, 30 Dec 2026 23:00:15 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/corinthians-anuncia-novo-patrocinador-para-a-camisa-ate-2029.html"
+      "materia": "materia/tecnico-de-nubia-detalha-preparacao-e-pressao-para-encerrar-jejum-na-s.html"
     },
     {
-      "title": "Clubes e autoridades lamentam morte do goleiro Diógenes, do Santos; veja homenagens",
-      "desc": "Clubes e auotirdades lamentam morte do goleiro Diógenes Faleceu, nesta quarta-feira, o goleiro Diógenes Vinícius, do Santos .",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/1d1c1157-6cf9-47fd-b752-001777b32633.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/clubes-autoridades-lamentam-morte-goleiro-diogenes-santos/",
+      "title": "Queniano Vestus Chemjor não teme adversários e destaca foco na São Silvestre: “Estou aqui para vencer”",
+      "desc": "O queniano Vestus Chemjor chega otimista para a disputa da 101ª edição da São Silvestre, que acontece nesta quinta-feira, na Avenida Paulista.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/DSC_8852.JPG.webp",
+      "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/queniano-vestus-chemjor-nao-teme-adversarios-e-destaca-foco-na-sao-silvestre-estou-aqui-para-vencer/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 13:04:18 +0000",
+      "date": "Wed, 30 Dec 2026 21:00:02 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/clubes-e-autoridades-lamentam-morte-do-goleiro-diogenes-do-santos-veja.html"
+      "materia": "materia/queniano-vestus-chemjor-nao-teme-adversarios-e-destaca-foco-na-sao-sil.html"
     },
     {
-      "title": "Santos lamenta morte do goleiro Diógenes e decreta luto oficial de três dias",
-      "desc": "Santos lamenta morte do goleiro Diógenes, decreta luto de três dias e oferece assistência à família após tragédia em Búzios. O Santos lamentou, nesta quarta-feira, a morte do goleiro Diógenes Vinicius, de 25 anos.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/1d1c1157-6cf9-47fd-b752-001777b32633.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/santos-lamenta-morte-do-goleiro-diogenes-e-decreta-luto-oficial-de-tres-dias/",
+      "title": "Destaque, Wendell cita treinos no Quênia e explica estratégia na São Silvestre: “Sobrevivência”",
+      "desc": "Oitavo colocado na última São Silvestre, Wendell Jerônimo detalhou a preparação no Quênia e revelou sua estratégia para enfrentar os africanos. O brasileiro investiu quase R$ 40 mil do próprio bolso nos treinamentos.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/DSC_8747.JPG.webp",
+      "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/wendell-jeronimo-treinos-quenia-estrategia-sao-silvestre/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 12:48:18 +0000",
+      "date": "Wed, 30 Dec 2026 20:00:05 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/santos-lamenta-morte-do-goleiro-diogenes-e-decreta-luto-oficial-de-tre.html"
+      "materia": "materia/destaque-wendell-cita-treinos-no-quenia-e-explica-estrategia-na-sao-si.html"
     },
     {
-      "title": "Jaissle comenta a possibilidade de o Newcastle não contratar ninguém em janeiro",
-      "desc": "Jaissle comenta a possibilidade de o Newcastle não contratar ninguém em janeiro O treinador alemão responde a uma pergunta sobre a possibilidade de o Newcastle United não contratar nenhum jogador durante a janela de...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Jaissle.webp",
-      "url": "https://www.gazetaesportiva.com/times/tottenham/jaissle-comenta-a-possibilidade-de-o-newcastle-nao-contratar-ninguem-em-janeiro/",
+      "title": "Diógenes não sabia nadar e pulou no mar para salvar o filho, revela empresário",
+      "desc": "O empresário de Diógenes, goleiro do Santos, revelou que o jogador não sabia nadar e teria pulado no mar para tentar salvar o filho de 11 meses durante um acidente de lancha em Búzios.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55618651606_4fb78fb839_o.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/empresario-revela-detalhes-morte-diogenes-santos/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 12:44:11 +0000",
+      "date": "Wed, 30 Dec 2026 17:32:04 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/jaissle-comenta-a-possibilidade-de-o-newcastle-nao-contratar-ninguem-e.html"
+      "materia": "materia/diogenes-nao-sabia-nadar-e-pulou-no-mar-para-salvar-o-filho-revela-emp.html"
     },
     {
-      "title": "Morre Diógenes, goleiro do Santos, após acidente de lancha em Búzios",
-      "desc": "Goleiro do Santos, Diógenes é encontrado morto após acidente de lancha em Búzios. Tragédia também deixou outras três vítimas. O Corpo de Bombeiros encontrou, na manhã desta quarta-feira, o corpo do goleiro Diógenes, do Santos.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55598654774_80bc08e49a_c.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/morre-diogenes-goleiro-do-santos-apos-acidente-de-lancha-em-buzios/",
+      "title": "Atual campeã da São Silvestre, Sisilia Panga mira o bi na 101ª edição: “Vou para ganhar”",
+      "desc": "Campeã da edição centenária da São Silvestre, a tanzaniana Sisilia Ginoka Panga retorna à capital paulista de olho no bicampeonato na 101ª prova, a primeira dos próximos 100 anos, que acontece nesta quinta-feira.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/DSC_8767.JPG.webp",
+      "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/atual-campea-da-sao-silvestre-sisilia-panga-mira-o-bi-na-101a-edicao-vou-para-ganhar/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 12:36:41 +0000",
+      "date": "Wed, 30 Dec 2026 17:18:58 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/morre-diogenes-goleiro-do-santos-apos-acidente-de-lancha-em-buzios.html"
+      "materia": "materia/atual-campea-da-sao-silvestre-sisilia-panga-mira-o-bi-na-101a-edicao-v.html"
     },
     {
-      "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
-      "desc": "O governo do Reino Unido não ofereceu garantias específicas de que o acesso do país ao serviço de comunicações por satélite Starshield da SpaceX não será restringido.",
-      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Government-Offers-No-Assurances-That-Its-Access-to-Starshield-Wont-Be-Restricted.webp",
-      "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+      "title": "IBGE divulga calendário oficial de divulgações para 2027 ",
+      "desc": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou, nesta quarta-feira (30), o calendário oficial de divulgações para 2027. O documento pode ser acessado aqui.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/fachada.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49203-ibge-divulga-calendario-oficial-de-divulgacoes-para-2027.html",
+      "source": "IBGE Oficial",
+      "date": "30/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/ibge-divulga-calendario-oficial-de-divulgacoes-para-2027.html"
+    },
+    {
+      "title": "Prêmio de Honra do Centro de Engenharia e Segurança da NASA 2026",
+      "desc": "Prêmio de Liderança NESC Janelle L. Coutts Em reconhecimento à notável liderança técnica no direcionamento de avaliações químicas, de materiais e térmicas para promover a colaboração e a tomada de decisões entre agências.",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
       "source": "SpaceTech",
       "date": "2026-12-30",
       "categoria": "Ciência",
-      "materia": "materia/uk-government-offers-no-assurances-that-its-access-to-starshield-wont.html"
+      "materia": "materia/premio-de-honra-do-centro-de-engenharia-e-seguranca-da-nasa-2026.html"
     },
     {
-      "title": "APOD: 30 de dezembro de 2026 - Geminídeos acima do caminho para um novo ano",
-      "desc": "APOD Science APOD APOD: 2026 30 de dezembro –… Arquivo APOD de hoje Envios Pesquisa Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "title": "Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA",
+      "desc": "Antes da missão Artemis III enviar os astronautas da NASA Randy Bresnik, Andre Douglas, Frank Rubio e o astronauta da ESA (Agência Espacial Europeia) Luca Parmitano para testar uma série de objetivos de encontro e ancoragem na...",
+      "img": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
       "source": "SpaceTech",
       "date": "2026-12-30",
       "categoria": "Ciência",
-      "materia": "materia/apod-30-de-dezembro-de-2026-geminideos-acima-do-caminho-para-um-novo-a.html"
+      "materia": "materia/explicacao-da-contagem-regressiva-do-teste-de-tanque-curto-artemis-iii.html"
     },
     {
-      "title": "Counting Down to 2027: Two",
-      "desc": "Uma nuvem de sedimentos forma um redemoinho na forma do número “2” no Lago Skadar, na Península Balcânica.",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "desc": "Para obter mais informações, entre em contato com Kamili J. Shaw, Centro de Pesquisa Langley, kamili.j.shaw@nasa.gov.",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
       "source": "SpaceTech",
       "date": "2026-12-30",
       "categoria": "Ciência",
-      "materia": "materia/counting-down-to-2027-two.html"
+      "materia": "materia/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment.html"
+    },
+    {
+      "title": "Snowy Chicago",
+      "desc": "Uma paisagem invernal cerca Chicago, Illinois, ao longo da costa sul do Lago Michigan nesta fotografia de 16 de dezembro de 2026 tirada da Estação Espacial Internacional enquanto ela orbitava 259 milhas acima da Terra.",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
+      "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+      "source": "SpaceTech",
+      "date": "2026-12-30",
+      "categoria": "Ciência",
+      "materia": "materia/snowy-chicago.html"
     },
     {
       "title": "Desocupação cai para 5,0% no trimestre encerrado em novembro, a menor taxa da série histórica",
@@ -142,16 +162,6 @@
       "materia": "materia/taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trim.html"
     },
     {
-      "title": "ISS Cooling Loop B Back in Operation",
-      "desc": "Depois de uma terceira caminhada espacial hoje, o Cooling Loop B externo está totalmente de volta à operação na Estação Espacial Internacional. Anil Menon da NASA e Joshua Kutryk da Agência Espacial Canadense completaram [...]",
-      "img": "https://spacepolicyonline.com/wp-content/uploads/2026/12/eva-4-300x168.jpg",
-      "url": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/",
-      "source": "SpaceTech",
-      "date": "2026-12-29",
-      "categoria": "Ciência",
-      "materia": "materia/iss-cooling-loop-b-back-in-operation.html"
-    },
-    {
       "title": "IBGE disponibiliza Agenda semanal com programações para os dias 28/12 a 3 de janeiro",
       "desc": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (28) a Agenda IBGE para a semana de 28 de dezembro de 2026 a 3 de janeiro de 2027.",
       "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Agenda-IBGE_HOME.jpg",
@@ -170,16 +180,6 @@
       "date": "24/12/2026",
       "categoria": "Finanças",
       "materia": "materia/segundo-o-ibge-discute-desafios-da-participacao-e-da-gestao-para-pesso.html"
-    },
-    {
-      "title": "Prévia da inflação foi de 0,67% em dezembro",
-      "desc": "Alimentação no domicílio registrou variação de 1,43% em dezembro, com destaque para o aumento do tomate (16,52%) - Foto: Helena Pontes/Agência IBGE Notícias A prévia da inflação de dezembro foi de 0,67% e ficou 0,45 ponto...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_economicas/2026_12/IPCA-15_HelenaPontes.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49167-previa-da-inflacao-foi-de-0-67-em-dezembro.html",
-      "source": "IBGE Oficial",
-      "date": "23/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/previa-da-inflacao-foi-de-0-67-em-dezembro.html"
     },
     {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
@@ -282,24 +282,34 @@
       "materia": "materia/virginia-elege-vestido-luxuoso-para-festa-de-maria-alice-saiba-valor.html"
     },
     {
-      "title": "Piloto sem dono: o erro silencioso da adoção de IA",
-      "desc": "Publicado originalmente em julioesteves.com por Julio Esteves. A sua empresa não tem um problema de...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2ueds4nx5l27z37p1p3u.png",
-      "url": "https://dev.to/julio_esteves/piloto-sem-dono-o-erro-silencioso-da-adocao-de-ia-18fn",
+      "title": "10 Filtros Regex (RE2) para Google Search Console e Regras de robots.txt para Bots de IA (Guia 2026)",
+      "desc": "Duas tarefas que economizam horas toda semana em SEO técnico são filtrar consultas reais no Google...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwvttt6rxg3zwhs1pmwji.png",
+      "url": "https://dev.to/faizan_ali_dd16166a0a091a/10-filtros-regex-re2-para-google-search-console-e-regras-de-robotstxt-para-bots-de-ia-guia-2026-55ca",
       "source": "Dev.to Brasil",
-      "date": "Dec 26",
+      "date": "Dec 30",
       "categoria": "Tecnologia",
-      "materia": "materia/piloto-sem-dono-o-erro-silencioso-da-adocao-de-ia.html"
+      "materia": "materia/10-filtros-regex-re2-para-google-search-console-e-regras-de-robots-txt.html"
     },
     {
-      "title": "Do experimento à transformação: as cinco viradas que separam as empresas",
-      "desc": "Publicado originalmente em julioesteves.com por Julio Esteves. Do experimento à...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnvrnlgqwr1ct6yxqgoap.png",
-      "url": "https://dev.to/julio_esteves/do-experimento-a-transformacao-as-cinco-viradas-que-separam-as-empresas-2ld0",
+      "title": "IA local em português no Windows, rodando num PC com 8 GB de RAM — Central IA Studio 0.9.2",
+      "desc": "Publiquei a 0.9.2 Beta Oficial (canal estável de atualização) da Central IA Studio, um aplicativo...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3z1xgy72wa5vry7j5ilz.png",
+      "url": "https://dev.to/misael_silva_997cef75bd1d/ia-local-em-portugues-no-windows-rodando-num-pc-com-8-gb-de-ram-central-ia-studio-092-195o",
       "source": "Dev.to Brasil",
-      "date": "Dec 25",
+      "date": "Dec 28",
       "categoria": "Tecnologia",
-      "materia": "materia/do-experimento-a-transformacao-as-cinco-viradas-que-separam-as-empresa.html"
+      "materia": "materia/ia-local-em-portugues-no-windows-rodando-num-pc-com-8-gb-de-ram-centra.html"
+    },
+    {
+      "title": "Calendário de vacinas e fotos do bebê no mesmo lugar — os avós só precisam de um link e um PIN de 4 dígitos",
+      "desc": "Minha filha tem três meses e, como acontece com todo mundo, estava tudo espalhado: foto no celular,...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9sqwjzhg538jgondcue6.png",
+      "url": "https://dev.to/aitoolone/calendario-de-vacinas-e-fotos-do-bebe-no-mesmo-lugar-os-avos-so-precisam-de-um-link-e-um-pin-de-4-59if",
+      "source": "Dev.to Brasil",
+      "date": "Dec 28",
+      "categoria": "Tecnologia",
+      "materia": "materia/calendario-de-vacinas-e-fotos-do-bebe-no-mesmo-lugar-os-avos-so-precis.html"
     },
     {
       "title": "Arquitetura local-first no navegador: como 500 utilitários web processam arquivos sem upload para servidor",
@@ -322,24 +332,14 @@
       "materia": "materia/bugs-e-debito-tecnico-no-planning-poker-devemos-estimar-em-story-point.html"
     },
     {
-      "title": "Docker VMM no Docker Desktop: microVMs e agentes de IA",
-      "desc": "Docker VMM chega ao Docker Desktop 4.101: o que muda no Windows, macOS e Linux, benchmarks oficiais, limitações e microVMs do sbx para agentes de IA.",
-      "img": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fzocate.li%2Fposts%2F2026%2Fdocker-vmm-microvms-agentes-ia%2Fimages%2Fcover.webp",
-      "url": "https://dev.to/lzocate-li/docker-vmm-no-docker-desktop-microvms-e-agentes-de-ia-4cj8",
+      "title": "Testei um detector de IA que se recusa a dizer “100% IA”: ele dá probabilidade e as frases que pesaram",
+      "desc": "Quem corrige redações ou escreve por encomenda já cansou disso: a ferramenta joga um número vermelho...",
+      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5ykz7bmi5cxkpgx25qlx.png",
+      "url": "https://dev.to/aitoolone/testei-um-detector-de-ia-que-se-recusa-a-dizer-100-ia-ele-da-probabilidade-e-as-frases-que-n5j",
       "source": "Dev.to Brasil",
-      "date": "Dec 20",
+      "date": "Dec 28",
       "categoria": "Tecnologia",
-      "materia": "materia/docker-vmm-no-docker-desktop-microvms-e-agentes-de-ia.html"
-    },
-    {
-      "title": "Como transformar modelos 3D em sprite sheets pixel art de 8 direções com normal maps no navegador (Godot 4 e Unity)",
-      "desc": "Quem desenvolve jogos indie 2D com câmera top-down ou isométrica no Brasil sabe bem onde o cronograma...",
-      "img": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc4o6zls8sjwlxinxm2g1.png",
-      "url": "https://dev.to/crawlslim_dev/como-transformar-modelos-3d-em-sprite-sheets-pixel-art-de-8-direcoes-com-normal-maps-no-navegador-57jo",
-      "source": "Dev.to Brasil",
-      "date": "Dec 20",
-      "categoria": "Tecnologia",
-      "materia": "materia/como-transformar-modelos-3d-em-sprite-sheets-pixel-art-de-8-direcoes-c.html"
+      "materia": "materia/testei-um-detector-de-ia-que-se-recusa-a-dizer-100-ia-ele-da-probabili.html"
     }
   ]
 }
