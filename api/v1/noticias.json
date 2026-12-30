@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-30T01:02:32-03:00",
+  "updated_at_brt": "2026-12-30T10:21:38-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,54 +42,84 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Joaquín Freitas revela desejo de conquistar Libertadores com o Flamengo: “Conquista máxima”",
-      "desc": "O atacante argentino Joaquín Freitas revelou que conquistar a Copa Libertadores é um de seus principais objetivos com a camisa do Flamengo.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Screenshot-2026-12-29-114142-1.webp",
-      "url": "https://www.gazetaesportiva.com/times/flamengo/joaquin-freitas-revela-sonho-de-conquistar-libertadores-pelo-flamengo/",
+      "title": "Corinthians anuncia novo patrocinador para a camisa até 2029",
+      "desc": "O Corinthians anunciou um acordo de patrocínio com a Ademicon por três anos, a partir de janeiro de 2027. A marca ocupará o espaço scudetto da camisa masculina.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/1798633860f29a179746902e331572c483c45e5086.webp",
+      "url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-patrocinio-ademicon-tres-anos/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 02:43:34 +0000",
+      "date": "Wed, 30 Dec 2026 13:04:30 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/joaquin-freitas-revela-desejo-de-conquistar-libertadores-com-o-flameng.html"
+      "materia": "materia/corinthians-anuncia-novo-patrocinador-para-a-camisa-ate-2029.html"
     },
     {
-      "title": "Neymar faz apelo por goleiro do Santos desaparecido: “Tu é forte”",
-      "desc": "Neymar publicou mensagens de apoio ao goleiro Diógenes, do Santos, desaparecido após um acidente de lancha em Búzios, no Rio de Janeiro.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Captura-de-tela-2026-12-29-203531.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/neymar-publica-mensagens-de-apoio-a-diogenes-apos-acidente-de-lancha/",
+      "title": "Clubes e autoridades lamentam morte do goleiro Diógenes, do Santos; veja homenagens",
+      "desc": "Clubes e auotirdades lamentam morte do goleiro Diógenes Faleceu, nesta quarta-feira, o goleiro Diógenes Vinícius, do Santos .",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/1d1c1157-6cf9-47fd-b752-001777b32633.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/clubes-autoridades-lamentam-morte-goleiro-diogenes-santos/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 02:20:17 +0000",
+      "date": "Wed, 30 Dec 2026 13:04:18 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/neymar-faz-apelo-por-goleiro-do-santos-desaparecido-tu-e-forte.html"
+      "materia": "materia/clubes-e-autoridades-lamentam-morte-do-goleiro-diogenes-do-santos-veja.html"
     },
     {
-      "title": "Sesi Franca domina Pinheiros e conquista 12ª vitória consecutiva no NBB",
-      "desc": "O Sesi Franca venceu o Pinheiros por 78 a 57 nesta terça-feira, em São Paulo, pelo Novo Basquete Brasil (NBB) 2026/27.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55719237904_a69d2b3ac0_4k.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/sesi-franca-vence-pinheiros-e-chega-a-12-vitorias-consecutivas-no-nbb/",
+      "title": "Santos lamenta morte do goleiro Diógenes e decreta luto oficial de três dias",
+      "desc": "Santos lamenta morte do goleiro Diógenes, decreta luto de três dias e oferece assistência à família após tragédia em Búzios. O Santos lamentou, nesta quarta-feira, a morte do goleiro Diógenes Vinicius, de 25 anos.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/1d1c1157-6cf9-47fd-b752-001777b32633.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/santos-lamenta-morte-do-goleiro-diogenes-e-decreta-luto-oficial-de-tres-dias/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 01:19:47 +0000",
+      "date": "Wed, 30 Dec 2026 12:48:18 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/sesi-franca-domina-pinheiros-e-conquista-12a-vitoria-consecutiva-no-nb.html"
+      "materia": "materia/santos-lamenta-morte-do-goleiro-diogenes-e-decreta-luto-oficial-de-tre.html"
     },
     {
-      "title": "Palmeiras agenda dois jogos-treino para o sub-20 antes da Copinha; veja adversários",
-      "desc": "Cerca de 15 dias após a reapresentação, o Palmeiras segue intensificando a preparação para a Copa São Paulo de Futebol Júnior.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/FTM_0670-1.webp",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-agenda-dois-jogos-treino-para-o-sub-20-antes-da-copinha-veja-adversarios/",
+      "title": "Jaissle comenta a possibilidade de o Newcastle não contratar ninguém em janeiro",
+      "desc": "Jaissle comenta a possibilidade de o Newcastle não contratar ninguém em janeiro O treinador alemão responde a uma pergunta sobre a possibilidade de o Newcastle United não contratar nenhum jogador durante a janela de...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Jaissle.webp",
+      "url": "https://www.gazetaesportiva.com/times/tottenham/jaissle-comenta-a-possibilidade-de-o-newcastle-nao-contratar-ninguem-em-janeiro/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 00:53:59 +0000",
+      "date": "Wed, 30 Dec 2026 12:44:11 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/palmeiras-agenda-dois-jogos-treino-para-o-sub-20-antes-da-copinha-veja.html"
+      "materia": "materia/jaissle-comenta-a-possibilidade-de-o-newcastle-nao-contratar-ninguem-e.html"
     },
     {
-      "title": "Saiba quem é Diógenes, goleiro do Santos que está desaparecido após acidente de lancha",
-      "desc": "Saiba quem é Diógenes, goleiro do Santos, está desaparecido após um acidente de lancha em Búzios, no Rio de Janeiro.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55610459949_38f8b29ca2_c.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/saiba-quem-e-diogenes-goleiro-do-santos-desaparecido-acidente-lancha/",
+      "title": "Morre Diógenes, goleiro do Santos, após acidente de lancha em Búzios",
+      "desc": "Goleiro do Santos, Diógenes é encontrado morto após acidente de lancha em Búzios. Tragédia também deixou outras três vítimas. O Corpo de Bombeiros encontrou, na manhã desta quarta-feira, o corpo do goleiro Diógenes, do Santos.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55598654774_80bc08e49a_c.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/morre-diogenes-goleiro-do-santos-apos-acidente-de-lancha-em-buzios/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 00:22:15 +0000",
+      "date": "Wed, 30 Dec 2026 12:36:41 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/saiba-quem-e-diogenes-goleiro-do-santos-que-esta-desaparecido-apos-aci.html"
+      "materia": "materia/morre-diogenes-goleiro-do-santos-apos-acidente-de-lancha-em-buzios.html"
+    },
+    {
+      "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
+      "desc": "O governo do Reino Unido não ofereceu garantias específicas de que o acesso do país ao serviço de comunicações por satélite Starshield da SpaceX não será restringido.",
+      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Government-Offers-No-Assurances-That-Its-Access-to-Starshield-Wont-Be-Restricted.webp",
+      "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+      "source": "SpaceTech",
+      "date": "2026-12-30",
+      "categoria": "Ciência",
+      "materia": "materia/uk-government-offers-no-assurances-that-its-access-to-starshield-wont.html"
+    },
+    {
+      "title": "APOD: 30 de dezembro de 2026 - Geminídeos acima do caminho para um novo ano",
+      "desc": "APOD Science APOD APOD: 2026 30 de dezembro –… Arquivo APOD de hoje Envios Pesquisa Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "source": "SpaceTech",
+      "date": "2026-12-30",
+      "categoria": "Ciência",
+      "materia": "materia/apod-30-de-dezembro-de-2026-geminideos-acima-do-caminho-para-um-novo-a.html"
+    },
+    {
+      "title": "Counting Down to 2027: Two",
+      "desc": "Uma nuvem de sedimentos forma um redemoinho na forma do número “2” no Lago Skadar, na Península Balcânica.",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "source": "SpaceTech",
+      "date": "2026-12-30",
+      "categoria": "Ciência",
+      "materia": "materia/counting-down-to-2027-two.html"
     },
     {
       "title": "Desocupação cai para 5,0% no trimestre encerrado em novembro, a menor taxa da série histórica",
@@ -120,36 +150,6 @@
       "date": "2026-12-29",
       "categoria": "Ciência",
       "materia": "materia/iss-cooling-loop-b-back-in-operation.html"
-    },
-    {
-      "title": "SpaceX revela rede Lunarlink de 605 satélites para a Lua e o espaço cislunar",
-      "desc": "A SpaceX revelou o Lunarlink, uma constelação de até 605 satélites projetados para trazer alta velocidade… A postagem SpaceX revela rede Lunarlink de 605 satélites para a Lua e o espaço cislunar apareceu pela primeira vez em...",
-      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-29-22-30-32-365.jpg",
-      "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-      "source": "SpaceTech",
-      "date": "2026-12-29",
-      "categoria": "Ciência",
-      "materia": "materia/spacex-revela-rede-lunarlink-de-605-satelites-para-a-lua-e-o-espaco-ci.html"
-    },
-    {
-      "title": "Caminhada espacial bem-sucedida concluída; bomba de refrigerante de substituição instalada e funcionando",
-      "desc": "Os caminhantes espaciais tiveram problemas para desconectar uma bomba de refrigerante de amônia quebrada de 780 libras durante sua primeira saída na véspera de Natal e finalmente conseguiram instalar uma bomba substituta no...",
-      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229_Menon_module_relocation.jpg",
-      "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
-      "source": "SpaceTech",
-      "date": "2026-12-29",
-      "categoria": "Ciência",
-      "materia": "materia/caminhada-espacial-bem-sucedida-concluida-bomba-de-refrigerante-de-sub.html"
-    },
-    {
-      "title": "Como aconteceu: Terceira caminhada espacial para concluir reparos no sistema de resfriamento da estação espacial",
-      "desc": "Cobertura de lançamento ao vivo e atualizações da equipe Spaceflight Now. Entre as transmissões, o Launch Pad transmite ao vivo 24 horas por dia, 7 dias por semana, de Cabo Canaveral.",
-      "img": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229-in-airlock.jpg",
-      "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
-      "source": "SpaceTech",
-      "date": "2026-12-29",
-      "categoria": "Ciência",
-      "materia": "materia/como-aconteceu-terceira-caminhada-espacial-para-concluir-reparos-no-si.html"
     },
     {
       "title": "IBGE disponibiliza Agenda semanal com programações para os dias 28/12 a 3 de janeiro",
