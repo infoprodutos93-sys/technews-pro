@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-31T01:29:00-03:00",
+  "updated_at_brt": "2026-12-31T10:39:25-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,54 +42,94 @@
   "total_articles": 30,
   "articles": [
     {
-      "title": "Queniano Vestus Chemjor não teme adversários e destaca foco na São Silvestre: “Estou aqui para vencer”",
-      "desc": "O queniano Vestus Chemjor chega otimista para a disputa da 101ª edição da São Silvestre, que acontece nesta quinta-feira, na Avenida Paulista.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/DSC_8852.JPG.webp",
-      "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/queniano-vestus-chemjor-nao-teme-adversarios-e-destaca-foco-na-sao-silvestre-estou-aqui-para-vencer/",
+      "title": "Arsenal anuncia primeiro contrato profissional de Max Dowman, de 17 anos",
+      "desc": "Arsenal anuncia primeiro contrato profissional de Max Dowman, de 17 anos Max Dowman comemorou seu aniversário de 17 anos nesta quinta-feira ao assinar seu primeiro contrato profissional com o Arsenal, atual campeão da Premier...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/83d8e14e832a56cf53e004da363ecb3afbe3d9de.webp",
+      "url": "https://www.gazetaesportiva.com/times/arsenal/arsenal-primeiro-contrato-profissional-max-dowman/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 21:00:02 +0000",
+      "date": "Thu, 31 Dec 2026 13:32:03 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/queniano-vestus-chemjor-nao-teme-adversarios-e-destaca-foco-na-sao-sil.html"
+      "materia": "materia/arsenal-anuncia-primeiro-contrato-profissional-de-max-dowman-de-17-ano.html"
     },
     {
-      "title": "Técnico de Núbia detalha preparação e pressão para encerrar jejum na São Silvestre",
-      "desc": "Técnico e sogro de Núbia de Oliveira, Ferreirinha detalhou à Gazeta Esportiva a preparação da brasileira para a São Silvestre, revelou treinamentos sob temperaturas superiores a 32°C e explicou como a fundista lida com a...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/IMG_6604.webp",
-      "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/tecnico-nubia-preparacao-pressao-jejum-sao-silvestre/",
+      "title": "Missão atacante: PSG vasculha o mercado após lesões no setor ofensivo",
+      "desc": "Missão atacante: PSG vasculha o mercado após lesões no setor ofensivo Sem Khvicha Kvaratskhelia e Désiré Doué, desfalques por lesão até o fim da temporada, o Paris Saint-Germain (PSG) está de olho no mercado de transferências...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261216__E2PP4WC__v1__HighRes__FblQatFifaIntercontinentalCupPsgSundowns.webp",
+      "url": "https://www.gazetaesportiva.com/times/paris-saint-germain/psg-busca-reforco-ofensivo-janela-inverno/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 23:00:15 +0000",
+      "date": "Thu, 31 Dec 2026 13:27:02 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/tecnico-de-nubia-detalha-preparacao-e-pressao-para-encerrar-jejum-na-s.html"
+      "materia": "materia/missao-atacante-psg-vasculha-o-mercado-apos-lesoes-no-setor-ofensivo.html"
     },
     {
-      "title": "Destaque, Wendell cita treinos no Quênia e explica estratégia na São Silvestre: “Sobrevivência”",
-      "desc": "Oitavo colocado na última São Silvestre, Wendell Jerônimo detalhou a preparação no Quênia e revelou sua estratégia para enfrentar os africanos. O brasileiro investiu quase R$ 40 mil do próprio bolso nos treinamentos.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/DSC_8747.JPG.webp",
-      "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/wendell-jeronimo-treinos-quenia-estrategia-sao-silvestre/",
+      "title": "Sheila Chepkirui festeja título da São Silvestre e admite surpresa: “Não esperava”",
+      "desc": "Sheila Chepkirui festeja título da São Silvestre e admite surpresa: \"Não esperava\" Por Thais Bueno e Gabriel de Assis Campeã da 101ª edição da Corrida Internacional de São Silvestre, a queniana Sheila Chepkirui admitiu que não...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261231__E3PY6JF__v1__HighRes__AthleticsBraSaintSilvestreRace.webp",
+      "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sheila-chepkirui-festeja-titulo-sao-silvestre-surpresa/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 20:00:05 +0000",
+      "date": "Thu, 31 Dec 2026 13:00:42 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/destaque-wendell-cita-treinos-no-quenia-e-explica-estrategia-na-sao-si.html"
+      "materia": "materia/sheila-chepkirui-festeja-titulo-da-sao-silvestre-e-admite-surpresa-nao.html"
     },
     {
-      "title": "Diógenes não sabia nadar e pulou no mar para salvar o filho, revela empresário",
-      "desc": "O empresário de Diógenes, goleiro do Santos, revelou que o jogador não sabia nadar e teria pulado no mar para tentar salvar o filho de 11 meses durante um acidente de lancha em Búzios.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55618651606_4fb78fb839_o.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/empresario-revela-detalhes-morte-diogenes-santos/",
+      "title": "Time ideal do Rei da América tem seis do Palmeiras e Abel como técnico",
+      "desc": "O Palmeiras colocou seis jogadores na seleção ideal da América de 2026 e teve Abel Ferreira eleito o melhor treinador do continente.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/pal0.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/time-ideal-do-rei-da-america-tem-seis-do-palmeiras-e-abel-como-tecnico/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 17:32:04 +0000",
+      "date": "Thu, 31 Dec 2026 12:55:13 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/diogenes-nao-sabia-nadar-e-pulou-no-mar-para-salvar-o-filho-revela-emp.html"
+      "materia": "materia/time-ideal-do-rei-da-america-tem-seis-do-palmeiras-e-abel-como-tecnico.html"
     },
     {
-      "title": "Atual campeã da São Silvestre, Sisilia Panga mira o bi na 101ª edição: “Vou para ganhar”",
-      "desc": "Campeã da edição centenária da São Silvestre, a tanzaniana Sisilia Ginoka Panga retorna à capital paulista de olho no bicampeonato na 101ª prova, a primeira dos próximos 100 anos, que acontece nesta quinta-feira.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/DSC_8767.JPG.webp",
-      "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/atual-campea-da-sao-silvestre-sisilia-panga-mira-o-bi-na-101a-edicao-vou-para-ganhar/",
+      "title": "Família de Diógenes opta por velório privado nesta sexta após Santos oferecer Vila Belmiro",
+      "desc": "O Santos confirmou que o velório de Diógenes, de seu filho e de sua mãe acontecerá nesta sexta-feira, no Cemitério Memorial Necrópole Ecumênica.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55617642332_a7b8cf2d7a_3k.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/velorio-diogenes-santos-familia-cerimonia-privada/",
       "source": "Gazeta Esportiva",
-      "date": "Wed, 30 Dec 2026 17:18:58 +0000",
+      "date": "Thu, 31 Dec 2026 12:37:19 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/atual-campea-da-sao-silvestre-sisilia-panga-mira-o-bi-na-101a-edicao-v.html"
+      "materia": "materia/familia-de-diogenes-opta-por-velorio-privado-nesta-sexta-apos-santos-o.html"
+    },
+    {
+      "title": "Podcast \"Segundo o IBGE\" analisa como desigualdades sociais e de gênero afetam afetividade e maternidade",
+      "desc": "Podcast tem como proposta aproximar a sociedade das informações produzidas pelo Instituto. - Arte: Licia Rubinstein O podcast \"Segundo o IBGE\" lança nesta quinta-feira (31/12) o último episódio da série especial baseada na 2ª...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Podcast-agencia.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49201-podcast-segundo-o-ibge-analisa-como-desigualdades-sociais-e-de-genero-afetam-a-vida-afetiva-e-a-experiencia-da-maternidade.html",
+      "source": "IBGE Oficial",
+      "date": "31/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/podcast-segundo-o-ibge-analisa-como-desigualdades-sociais-e-de-genero.html"
+    },
+    {
+      "title": "Satélite tcheco muda para Vega C depois que o voo planejado do Falcon 9 fracassa",
+      "desc": "Um satélite tcheco originalmente previsto para ser lançado a bordo de um foguete Falcon 9 voará a bordo do Vega C, com o coordenador do projeto citando uma redução significativa nos slots disponíveis para compartilhamento de...",
+      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Czech-Satellite-Turns-to-Vega-C-After-Planned-Falcon-9-Flight-Falls-Through.webp",
+      "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+      "source": "SpaceTech",
+      "date": "2026-12-31",
+      "categoria": "Ciência",
+      "materia": "materia/satelite-tcheco-muda-para-vega-c-depois-que-o-voo-planejado-do-falcon.html"
+    },
+    {
+      "title": "APOD: 31 de dezembro de 2026 – Um ano de lançamentos",
+      "desc": "APOD Science APOD APOD: 2026 31 de dezembro – A… Arquivo APOD de hoje Envios Pesquisa Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "source": "SpaceTech",
+      "date": "2026-12-31",
+      "categoria": "Ciência",
+      "materia": "materia/apod-31-de-dezembro-de-2026-um-ano-de-lancamentos.html"
+    },
+    {
+      "title": "Counting Down to 2027: One",
+      "desc": "Uma longa nuvem lenticular sobre a Ilha Sul da Nova Zelândia se estende na forma de “1”.",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "source": "SpaceTech",
+      "date": "2026-12-31",
+      "categoria": "Ciência",
+      "materia": "materia/counting-down-to-2027-one.html"
     },
     {
       "title": "IBGE divulga calendário oficial de divulgações para 2027 ",
@@ -110,36 +150,6 @@
       "date": "2026-12-30",
       "categoria": "Ciência",
       "materia": "materia/premio-de-honra-do-centro-de-engenharia-e-seguranca-da-nasa-2026.html"
-    },
-    {
-      "title": "Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA",
-      "desc": "Antes da missão Artemis III enviar os astronautas da NASA Randy Bresnik, Andre Douglas, Frank Rubio e o astronauta da ESA (Agência Espacial Europeia) Luca Parmitano para testar uma série de objetivos de encontro e ancoragem na...",
-      "img": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg",
-      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-      "source": "SpaceTech",
-      "date": "2026-12-30",
-      "categoria": "Ciência",
-      "materia": "materia/explicacao-da-contagem-regressiva-do-teste-de-tanque-curto-artemis-iii.html"
-    },
-    {
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "desc": "Para obter mais informações, entre em contato com Kamili J. Shaw, Centro de Pesquisa Langley, kamili.j.shaw@nasa.gov.",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-      "source": "SpaceTech",
-      "date": "2026-12-30",
-      "categoria": "Ciência",
-      "materia": "materia/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment.html"
-    },
-    {
-      "title": "Snowy Chicago",
-      "desc": "Uma paisagem invernal cerca Chicago, Illinois, ao longo da costa sul do Lago Michigan nesta fotografia de 16 de dezembro de 2026 tirada da Estação Espacial Internacional enquanto ela orbitava 259 milhas acima da Terra.",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
-      "url": "https://www.nasa.gov/image-article/snowy-chicago/",
-      "source": "SpaceTech",
-      "date": "2026-12-30",
-      "categoria": "Ciência",
-      "materia": "materia/snowy-chicago.html"
     },
     {
       "title": "Desocupação cai para 5,0% no trimestre encerrado em novembro, a menor taxa da série histórica",
@@ -170,16 +180,6 @@
       "date": "28/12/2026",
       "categoria": "Finanças",
       "materia": "materia/ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-28-12.html"
-    },
-    {
-      "title": "\"Segundo o IBGE\" discute desafios da participação e da gestão para pessoas com deficiência",
-      "desc": "O podcast \"Segundo o IBGE\" lança, nesta quinta-feira (24/12), o quarto episódio da série especial baseada na 2ª edição do informativo Pessoas com Deficiência e as Desigualdades Sociais no Brasil.",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Podcast-agencia.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49182-podcast-segundo-o-ibge-discute-desafios-de-mobilidade-moradia-e-deslocamento-das-pessoas-com-deficiencia-2.html",
-      "source": "IBGE Oficial",
-      "date": "24/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/segundo-o-ibge-discute-desafios-da-participacao-e-da-gestao-para-pesso.html"
     },
     {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
