@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-31T10:39:25-03:00",
+  "updated_at_brt": "2026-12-31T19:57:08-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -39,147 +39,97 @@
       "vitorias": 18
     }
   ],
-  "total_articles": 30,
+  "total_articles": 25,
   "articles": [
     {
-      "title": "Arsenal anuncia primeiro contrato profissional de Max Dowman, de 17 anos",
-      "desc": "Arsenal anuncia primeiro contrato profissional de Max Dowman, de 17 anos Max Dowman comemorou seu aniversário de 17 anos nesta quinta-feira ao assinar seu primeiro contrato profissional com o Arsenal, atual campeão da Premier...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/83d8e14e832a56cf53e004da363ecb3afbe3d9de.webp",
-      "url": "https://www.gazetaesportiva.com/times/arsenal/arsenal-primeiro-contrato-profissional-max-dowman/",
+      "title": "Palmeiras confirma renovação contratual com Lorena Benítez",
+      "desc": "O Palmeiras confirmou a renovação de contrato da meio-campista argentina Lorena Benítez. Destaque do Palmeiras Feminino, a jogadora foi decisiva na conquista do pentacampeonato do Paulistão Feminino, marcando um dos gols da...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/Captura-de-tela-2026-12-31-122615.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-confirma-renovacao-contratual-com-lorena-benitez/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 31 Dec 2026 13:32:03 +0000",
+      "date": "Thu, 31 Dec 2026 15:31:13 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/arsenal-anuncia-primeiro-contrato-profissional-de-max-dowman-de-17-ano.html"
+      "materia": "materia/palmeiras-confirma-renovacao-contratual-com-lorena-benitez.html"
     },
     {
-      "title": "Missão atacante: PSG vasculha o mercado após lesões no setor ofensivo",
-      "desc": "Missão atacante: PSG vasculha o mercado após lesões no setor ofensivo Sem Khvicha Kvaratskhelia e Désiré Doué, desfalques por lesão até o fim da temporada, o Paris Saint-Germain (PSG) está de olho no mercado de transferências...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261216__E2PP4WC__v1__HighRes__FblQatFifaIntercontinentalCupPsgSundowns.webp",
-      "url": "https://www.gazetaesportiva.com/times/paris-saint-germain/psg-busca-reforco-ofensivo-janela-inverno/",
+      "title": "Métodos de Pochettino finalmente começam a funcionar no United, diz Mainoo",
+      "desc": "Métodos de Pochettino finalmente começam a funcionar no Manchester United, diz Mainoo Kobbie Mainoo afirmou que os métodos de Mauricio Pochettino finalmente começaram a dar resultado no Manchester United, após duas vitórias...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261230__E3P66EB__v1__MidRes__FblEngPrManUtdSunderland.webp",
+      "url": "https://www.gazetaesportiva.com/times/manchester-united/mainoo-destaca-evolucao-manchester-united-pochettino/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 31 Dec 2026 13:27:02 +0000",
+      "date": "Thu, 31 Dec 2026 14:36:10 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/missao-atacante-psg-vasculha-o-mercado-apos-lesoes-no-setor-ofensivo.html"
+      "materia": "materia/metodos-de-pochettino-finalmente-comecam-a-funcionar-no-united-diz-mai.html"
     },
     {
-      "title": "Sheila Chepkirui festeja título da São Silvestre e admite surpresa: “Não esperava”",
-      "desc": "Sheila Chepkirui festeja título da São Silvestre e admite surpresa: \"Não esperava\" Por Thais Bueno e Gabriel de Assis Campeã da 101ª edição da Corrida Internacional de São Silvestre, a queniana Sheila Chepkirui admitiu que não...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261231__E3PY6JF__v1__HighRes__AthleticsBraSaintSilvestreRace.webp",
-      "url": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sheila-chepkirui-festeja-titulo-sao-silvestre-surpresa/",
+      "title": "Courtois sofre entorse no tornozelo durante treino do Real Madrid",
+      "desc": "Courtois sofre entorse no tornozelo durante treino do Real Madrid O goleiro belga Thibaut Courtois se lesionou nesta quinta-feira (31), durante o treino do Real Madrid, e sofreu uma entorse no tornozelo direito, anunciou o...",
+      "img": "https://static.gazetaesportiva.com/uploads/WhatsApp-Image-2024-03-20-at-09.25.44.jpeg",
+      "url": "https://www.gazetaesportiva.com/times/real-madrid/courtois-sofre-lesao-tornozelo-real-madrid/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 31 Dec 2026 13:00:42 +0000",
+      "date": "Thu, 31 Dec 2026 14:32:20 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/sheila-chepkirui-festeja-titulo-da-sao-silvestre-e-admite-surpresa-nao.html"
+      "materia": "materia/courtois-sofre-entorse-no-tornozelo-durante-treino-do-real-madrid.html"
     },
     {
-      "title": "Time ideal do Rei da América tem seis do Palmeiras e Abel como técnico",
-      "desc": "O Palmeiras colocou seis jogadores na seleção ideal da América de 2026 e teve Abel Ferreira eleito o melhor treinador do continente.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/pal0.webp",
-      "url": "https://www.gazetaesportiva.com/times/palmeiras/time-ideal-do-rei-da-america-tem-seis-do-palmeiras-e-abel-como-tecnico/",
+      "title": "Atacante busca afirmação no sub-20 do Santos e terá irmão rival na Copinha",
+      "desc": "Filho do ex-santista Edimilson Carmo, David Nogueira busca se firmar no sub-20 do Santos após marcar 15 gols pelo sub-17 em 2026.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/David-jogo-9-11-6.jpg.webp",
+      "url": "https://www.gazetaesportiva.com/times/santos/david-nogueira-santos-copinha-irmao-rival/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 31 Dec 2026 12:55:13 +0000",
+      "date": "Thu, 31 Dec 2026 14:27:18 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/time-ideal-do-rei-da-america-tem-seis-do-palmeiras-e-abel-como-tecnico.html"
+      "materia": "materia/atacante-busca-afirmacao-no-sub-20-do-santos-e-tera-irmao-rival-na-cop.html"
     },
     {
-      "title": "Família de Diógenes opta por velório privado nesta sexta após Santos oferecer Vila Belmiro",
-      "desc": "O Santos confirmou que o velório de Diógenes, de seu filho e de sua mãe acontecerá nesta sexta-feira, no Cemitério Memorial Necrópole Ecumênica.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55617642332_a7b8cf2d7a_3k.webp",
-      "url": "https://www.gazetaesportiva.com/times/santos/velorio-diogenes-santos-familia-cerimonia-privada/",
+      "title": "Campeã da Libertadores pelo Cruzeiro, Byanca Brasil é eleita Rainha da América",
+      "desc": "Campeã e artilheira da Libertadores Feminina pelo Cruzeiro, Byanca Brasil foi eleita a Rainha da América de 2026, ampliando o domínio brasileiro na premiação do jornal uruguaio El País.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/55627181779_3da9054c24_k.webp",
+      "url": "https://www.gazetaesportiva.com/times/cruzeiro/campea-da-libertadores-pelo-cruzeiro-byanca-brasil-e-eleita-rainha-da-america/",
       "source": "Gazeta Esportiva",
-      "date": "Thu, 31 Dec 2026 12:37:19 +0000",
+      "date": "Thu, 31 Dec 2026 14:19:45 +0000",
       "categoria": "⚽ Esportes",
-      "materia": "materia/familia-de-diogenes-opta-por-velorio-privado-nesta-sexta-apos-santos-o.html"
+      "materia": "materia/campea-da-libertadores-pelo-cruzeiro-byanca-brasil-e-eleita-rainha-da.html"
     },
     {
-      "title": "Podcast \"Segundo o IBGE\" analisa como desigualdades sociais e de gênero afetam afetividade e maternidade",
-      "desc": "Podcast tem como proposta aproximar a sociedade das informações produzidas pelo Instituto. - Arte: Licia Rubinstein O podcast \"Segundo o IBGE\" lança nesta quinta-feira (31/12) o último episódio da série especial baseada na 2ª...",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Podcast-agencia.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49201-podcast-segundo-o-ibge-analisa-como-desigualdades-sociais-e-de-genero-afetam-a-vida-afetiva-e-a-experiencia-da-maternidade.html",
-      "source": "IBGE Oficial",
-      "date": "31/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/podcast-segundo-o-ibge-analisa-como-desigualdades-sociais-e-de-genero.html"
-    },
-    {
-      "title": "Satélite tcheco muda para Vega C depois que o voo planejado do Falcon 9 fracassa",
-      "desc": "Um satélite tcheco originalmente previsto para ser lançado a bordo de um foguete Falcon 9 voará a bordo do Vega C, com o coordenador do projeto citando uma redução significativa nos slots disponíveis para compartilhamento de...",
-      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Czech-Satellite-Turns-to-Vega-C-After-Planned-Falcon-9-Flight-Falls-Through.webp",
-      "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+      "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+      "desc": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,…",
+      "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3671.jpeg",
+      "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
       "source": "SpaceTech",
       "date": "2026-12-31",
       "categoria": "Ciência",
-      "materia": "materia/satelite-tcheco-muda-para-vega-c-depois-que-o-voo-planejado-do-falcon.html"
+      "materia": "materia/experiments-dragon-relocation-and-repair-evas-keep-expedition-75-busy.html"
     },
     {
-      "title": "APOD: 31 de dezembro de 2026 – Um ano de lançamentos",
-      "desc": "APOD Science APOD APOD: 2026 31 de dezembro – A… Arquivo APOD de hoje Envios Pesquisa Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "title": "Trump Signs 2026 NASA Authorization Into Law",
+      "desc": "President Trump has signed the 2026 NASA Authorization Act into law, the first reauthorization for NASA since 2022. Among its many provisions, the bill strongly supports NASA’s human spaceflight plans […]",
+      "img": "https://pbs.twimg.com/profile_images/548027983/Website_logo_400x400.jpg",
+      "url": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/",
       "source": "SpaceTech",
       "date": "2026-12-31",
       "categoria": "Ciência",
-      "materia": "materia/apod-31-de-dezembro-de-2026-um-ano-de-lancamentos.html"
+      "materia": "materia/trump-signs-2026-nasa-authorization-into-law.html"
     },
     {
-      "title": "Counting Down to 2027: One",
-      "desc": "Uma longa nuvem lenticular sobre a Ilha Sul da Nova Zelândia se estende na forma de “1”.",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "desc": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
       "source": "SpaceTech",
       "date": "2026-12-31",
       "categoria": "Ciência",
-      "materia": "materia/counting-down-to-2027-one.html"
+      "materia": "materia/whats-up-january-2027-skywatching-tips-from-nasa.html"
     },
     {
-      "title": "IBGE divulga calendário oficial de divulgações para 2027 ",
-      "desc": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou, nesta quarta-feira (30), o calendário oficial de divulgações para 2027. O documento pode ser acessado aqui.",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/fachada.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49203-ibge-divulga-calendario-oficial-de-divulgacoes-para-2027.html",
-      "source": "IBGE Oficial",
-      "date": "30/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/ibge-divulga-calendario-oficial-de-divulgacoes-para-2027.html"
-    },
-    {
-      "title": "Prêmio de Honra do Centro de Engenharia e Segurança da NASA 2026",
-      "desc": "Prêmio de Liderança NESC Janelle L. Coutts Em reconhecimento à notável liderança técnica no direcionamento de avaliações químicas, de materiais e térmicas para promover a colaboração e a tomada de decisões entre agências.",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "desc": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in...",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
       "source": "SpaceTech",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "categoria": "Ciência",
-      "materia": "materia/premio-de-honra-do-centro-de-engenharia-e-seguranca-da-nasa-2026.html"
-    },
-    {
-      "title": "Desocupação cai para 5,0% no trimestre encerrado em novembro, a menor taxa da série histórica",
-      "desc": "População ocupada chegou a 103,8 milhões, a maior da série histórica - Foto: Bruno Peres/Agência Brasil A taxa de desocupação caiu para 5,0% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012.",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_12/capapnadcnov.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49192-desocupacao-cai-para-5-0-no-trimestre-encerrado-em-novembro-a-menor-taxa-da-serie-historica.html",
-      "source": "IBGE Oficial",
-      "date": "29/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/desocupacao-cai-para-5-0-no-trimestre-encerrado-em-novembro-a-menor-ta.html"
-    },
-    {
-      "title": "Taxa de desocupação é de 5,0% e taxa de subutilização é de 12,7% no trimestre encerrado em novembro",
-      "desc": "A taxa de desocupação (5,0%) no trimestre encerrado em novembro caiu 0,3 p.p. (ponto percentual) frente ao trimestre terminado em agosto (5,3%) e ficou estável ante o trimestre de setembro a novembro de 2025 (5,2%).",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/releases/PNAD_C_Mensal_Release.png",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49191-taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-novembro.html",
-      "source": "IBGE Oficial",
-      "date": "29/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trim.html"
-    },
-    {
-      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 28/12 a 3 de janeiro",
-      "desc": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (28) a Agenda IBGE para a semana de 28 de dezembro de 2026 a 3 de janeiro de 2027.",
-      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Agenda-IBGE_HOME.jpg",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49186-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-28-12-a-3-de-janeiro.html",
-      "source": "IBGE Oficial",
-      "date": "28/12/2026",
-      "categoria": "Finanças",
-      "materia": "materia/ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-28-12.html"
+      "materia": "materia/artemis-iii-sls-short-stack-rolls-out.html"
     },
     {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
