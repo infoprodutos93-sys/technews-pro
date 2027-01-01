@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2026-12-31T19:57:08-03:00",
+  "updated_at_brt": "2027-01-01T01:32:32-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -39,8 +39,18 @@
       "vitorias": 18
     }
   ],
-  "total_articles": 25,
+  "total_articles": 30,
   "articles": [
+    {
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "desc": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027.",
+      "img": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "source": "SpaceTech",
+      "date": "2027-01-01",
+      "categoria": "Ciência",
+      "materia": "materia/nasa-applauds-president-trump-signing-bipartisan-2026-authorization-ac.html"
+    },
     {
       "title": "Palmeiras confirma renovação contratual com Lorena Benítez",
       "desc": "O Palmeiras confirmou a renovação de contrato da meio-campista argentina Lorena Benítez. Destaque do Palmeiras Feminino, a jogadora foi decisiva na conquista do pentacampeonato do Paulistão Feminino, marcando um dos gols da...",
@@ -92,6 +102,16 @@
       "materia": "materia/campea-da-libertadores-pelo-cruzeiro-byanca-brasil-e-eleita-rainha-da.html"
     },
     {
+      "title": "Podcast \"Segundo o IBGE\" analisa como desigualdades sociais e de gênero afetam afetividade e maternidade",
+      "desc": "Podcast tem como proposta aproximar a sociedade das informações produzidas pelo Instituto. - Arte: Licia Rubinstein O podcast \"Segundo o IBGE\" lança nesta quinta-feira (31/12) o último episódio da série especial baseada na 2ª...",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Podcast-agencia.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49201-podcast-segundo-o-ibge-analisa-como-desigualdades-sociais-e-de-genero-afetam-a-vida-afetiva-e-a-experiencia-da-maternidade.html",
+      "source": "IBGE Oficial",
+      "date": "31/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/podcast-segundo-o-ibge-analisa-como-desigualdades-sociais-e-de-genero.html"
+    },
+    {
       "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
       "desc": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,…",
       "img": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3671.jpeg",
@@ -122,14 +142,44 @@
       "materia": "materia/whats-up-january-2027-skywatching-tips-from-nasa.html"
     },
     {
-      "title": "Artemis III SLS Short Stack Rolls Out",
-      "desc": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in...",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
-      "source": "SpaceTech",
-      "date": "2026-12-31",
-      "categoria": "Ciência",
-      "materia": "materia/artemis-iii-sls-short-stack-rolls-out.html"
+      "title": "IBGE divulga calendário oficial de divulgações para 2027 ",
+      "desc": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou, nesta quarta-feira (30), o calendário oficial de divulgações para 2027. O documento pode ser acessado aqui.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_11/fachada.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49203-ibge-divulga-calendario-oficial-de-divulgacoes-para-2027.html",
+      "source": "IBGE Oficial",
+      "date": "30/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/ibge-divulga-calendario-oficial-de-divulgacoes-para-2027.html"
+    },
+    {
+      "title": "Desocupação cai para 5,0% no trimestre encerrado em novembro, a menor taxa da série histórica",
+      "desc": "População ocupada chegou a 103,8 milhões, a maior da série histórica - Foto: Bruno Peres/Agência Brasil A taxa de desocupação caiu para 5,0% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/estatisticas_sociais/2026_12/capapnadcnov.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49192-desocupacao-cai-para-5-0-no-trimestre-encerrado-em-novembro-a-menor-taxa-da-serie-historica.html",
+      "source": "IBGE Oficial",
+      "date": "29/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/desocupacao-cai-para-5-0-no-trimestre-encerrado-em-novembro-a-menor-ta.html"
+    },
+    {
+      "title": "Taxa de desocupação é de 5,0% e taxa de subutilização é de 12,7% no trimestre encerrado em novembro",
+      "desc": "A taxa de desocupação (5,0%) no trimestre encerrado em novembro caiu 0,3 p.p. (ponto percentual) frente ao trimestre terminado em agosto (5,3%) e ficou estável ante o trimestre de setembro a novembro de 2025 (5,2%).",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/releases/PNAD_C_Mensal_Release.png",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49191-taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-novembro.html",
+      "source": "IBGE Oficial",
+      "date": "29/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trim.html"
+    },
+    {
+      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 28/12 a 3 de janeiro",
+      "desc": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (28) a Agenda IBGE para a semana de 28 de dezembro de 2026 a 3 de janeiro de 2027.",
+      "img": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/Agenda-IBGE_HOME.jpg",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49186-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-28-12-a-3-de-janeiro.html",
+      "source": "IBGE Oficial",
+      "date": "28/12/2026",
+      "categoria": "Finanças",
+      "materia": "materia/ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-28-12.html"
     },
     {
       "title": "Eleições 2026: brasileiros reclamam de filas para votar no exterior",
