@@ -3,7 +3,7 @@
   "version": "10.4",
   "portal": "TechNews PRO",
   "documentation_and_source": "https://infoprodutos93-sys.github.io/technews-pro/",
-  "updated_at_brt": "2027-01-02T00:59:07-03:00",
+  "updated_at_brt": "2027-01-02T09:46:50-03:00",
   "market_rates": {
     "USD_BRL": 5.7,
     "EUR_BRL": 6.18,
@@ -42,6 +42,56 @@
   "total_articles": 30,
   "articles": [
     {
+      "title": "Clube de SP trabalha na base para oferecer jogadores para o Barcelona; conheça o Sfera",
+      "desc": "CEO do Sfera explica acordo com Barcelona e revela planos para formação de jogadores *Por Alexandre Ribeiro Focado na formação de atletas, o Sfera FC busca consolidar seu espaço no futebol de base.",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/12/GustavoAranha_2.webp",
+      "url": "https://www.gazetaesportiva.com/campeonatos/copa-sao-paulo/sfera-detalha-parceria-com-barcelona-e-projeta-estreia-na-copinha/",
+      "source": "Gazeta Esportiva",
+      "date": "Sat, 02 Jan 2027 11:00:10 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/clube-de-sp-trabalha-na-base-para-oferecer-jogadores-para-o-barcelona.html"
+    },
+    {
+      "title": "Janeiro do Palmeiras terá estreia em dois campeonatos e disputa de título; veja agenda de jogos",
+      "desc": "O Palmeiras enfrentará em janeiro uma maratona de jogos, com estreias no Paulista e no Brasileiro, além da decisão da Supercopa com o Flamengo. Confira a agenda do clube.",
+      "img": "https://static.gazetaesportiva.com/uploads/2027/01/12122026_cg_palmeiras_1867_67.webp",
+      "url": "https://www.gazetaesportiva.com/times/palmeiras/jogos-do-palmeiras-janeiro-2027-veja-agenda/",
+      "source": "Gazeta Esportiva",
+      "date": "Sat, 02 Jan 2027 10:00:37 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/janeiro-do-palmeiras-tera-estreia-em-dois-campeonatos-e-disputa-de-tit.html"
+    },
+    {
+      "title": "Mercado da bola do São Paulo: veja chegadas, saídas e negociações do Tricolor",
+      "desc": "Mercado da bola do São Paulo: veja chegadas, saídas e negociações do Tricolor O São Paulo está ativo no mercado da bola durante a atual janela de transferências e monitora oportunidades para reforçar o elenco do técnico Rafael...",
+      "img": "https://static.gazetaesportiva.com/uploads/2026/11/855574697-55364391151a59524a3f1k-e1782915786455.webp",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/mercado-da-bola-sao-paulo-negociacoes-2027/",
+      "source": "Gazeta Esportiva",
+      "date": "Sat, 02 Jan 2027 10:00:17 +0000",
+      "categoria": "⚽ Esportes",
+      "materia": "materia/mercado-da-bola-do-sao-paulo-veja-chegadas-saidas-e-negociacoes-do-tri.html"
+    },
+    {
+      "title": "SpaceForest propõe financiar a construção de uma instalação de lançamento suborbital polonesa",
+      "desc": "A construtora polonesa de foguetes SpaceForest propôs financiar a construção de uma instalação permanente de lançamento suborbital na costa báltica do país.",
+      "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/SpaceForest-Proposes-Funding-the-Construction-of-a-Polish-Suborbital-Launch-Facility.webp",
+      "url": "https://europeanspaceflight.com/spaceforest-proposes-funding-the-construction-of-a-polish-suborbital-launch-facility/",
+      "source": "SpaceTech",
+      "date": "2027-01-02",
+      "categoria": "Ciência",
+      "materia": "materia/spaceforest-propoe-financiar-a-construcao-de-uma-instalacao-de-lancame.html"
+    },
+    {
+      "title": "APOD: 2027, 2 de janeiro – Galáxias no Espaço",
+      "desc": "APOD Science APOD APOD: 2027 2 de janeiro –… Arquivo APOD de hoje Envios Pesquisa Calendário APOD RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra o cosmos!",
+      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "source": "SpaceTech",
+      "date": "2027-01-02",
+      "categoria": "Ciência",
+      "materia": "materia/apod-2027-2-de-janeiro-galaxias-no-espaco.html"
+    },
+    {
       "title": "Arsenal x Ipswich Town: veja as prováveis escalações e onde assistir ao jogo pelo Campeonato Inglês",
       "desc": "Líder do Campeonato Inglês, o Arsenal recebe o lanterna Ipswich Town neste sábado, pela 19ª rodada, em busca de ampliar sua vantagem na tabela.",
       "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261227__E3GL2JJ__v1__HighRes__FblEngPrCrystalPalaceArsenal.webp",
@@ -62,36 +112,6 @@
       "materia": "materia/espanyol-x-barcelona-onde-assistir-provaveis-escalacoes-e-horario-da-p.html"
     },
     {
-      "title": "Monza x Milan pelo Italiano: veja prováveis escalações e onde assistir",
-      "desc": "Embalado por três vitórias consecutivas, Monza recebe o Milan, que vem de dois empates pelo Campeonato Italiano Monza e Milan se enfrentam neste sábado, 2 de janeiro, às 16h45 (de Brasília), no U-Power Stadium , em Monza, pela...",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261210__E26U9LR__v1__HighRes__FblEurC3MilanSunderland.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/serie-a/monza-x-milan-onde-assistir-escalacoes-arbitragem/",
-      "source": "Gazeta Esportiva",
-      "date": "Fri, 01 Jan 2027 23:00:27 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/monza-x-milan-pelo-italiano-veja-provaveis-escalacoes-e-onde-assistir.html"
-    },
-    {
-      "title": "Monaco x Nice pelo Francês: veja prováveis escalações e onde assistir",
-      "desc": "Neste sábado, o Monaco recebe o Nice, às 17h (de Brasília), no Estádio Louis II, em Mônaco, pela 15ª rodada do Campeonato Francês.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261220__E33Q7BH__v1__HighRes__FblFraCupRivieraFcMonaco.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/ligue-1/monaco-x-nice-pelo-frances-veja-provaveis-escalacoes-e-onde-assistir/",
-      "source": "Gazeta Esportiva",
-      "date": "Fri, 01 Jan 2027 23:00:11 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/monaco-x-nice-pelo-frances-veja-provaveis-escalacoes-e-onde-assistir.html"
-    },
-    {
-      "title": "Sporting x Santa Clara: veja as prováveis escalações e onde assistir ao jogo pelo Campeonato Português",
-      "desc": "Sporting e Santa Clara se enfrentam neste sábado, às 17h30 (de Brasília), no Estádio José Alvalade, pela 17ª rodada do Campeonato Português. Apenas quatro pontos separam as equipes na tabela.",
-      "img": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261229__E3LX8VE__v1__HighRes__FblPorLigaBenficaSporting.webp",
-      "url": "https://www.gazetaesportiva.com/campeonatos/liga-nos/sporting-x-santa-clara-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-pelo-campeonato-portugues/",
-      "source": "Gazeta Esportiva",
-      "date": "Fri, 01 Jan 2027 23:00:08 +0000",
-      "categoria": "⚽ Esportes",
-      "materia": "materia/sporting-x-santa-clara-veja-as-provaveis-escalacoes-e-onde-assistir-ao.html"
-    },
-    {
       "title": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
       "desc": "O regulador italiano dos mercados financeiros CONSOB retomou a sua análise da oferta de 2,05 mil milhões de euros do operador finlandês de satélites ICEYE para adquirir o construtor italiano de foguetões Avio, após uma...",
       "img": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Resumes-Review-of-ICEYEs-2-Billion-Euro-Avio-Takeover-Bid.webp",
@@ -110,26 +130,6 @@
       "date": "2027-01-01",
       "categoria": "Ciência",
       "materia": "materia/apod-1o-de-janeiro-de-2027-um-atlas-do-ceu-de-verao-do-sul.html"
-    },
-    {
-      "title": "2027 e ainda contando",
-      "desc": "Ciclones, rochas, sedimentos e neve marcam o ano novo, que traz alguns marcos próprios.",
-      "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg",
-      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
-      "source": "SpaceTech",
-      "date": "2027-01-01",
-      "categoria": "Ciência",
-      "materia": "materia/2027-e-ainda-contando.html"
-    },
-    {
-      "title": "NASA aplaude presidente Trump assinando lei de autorização bipartidária de 2026",
-      "desc": "Em 30 de dezembro, o presidente Donald J. Trump sancionou a Lei de Autorização bipartidária da NASA de 2026, fornecendo orientação legislativa e autorizando níveis de financiamento para a agência para o ano fiscal de 2027.",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
-      "url": "https://www.nasa.gov/news-release/nasa/",
-      "source": "SpaceTech",
-      "date": "2027-01-01",
-      "categoria": "Ciência",
-      "materia": "materia/nasa-aplaude-presidente-trump-assinando-lei-de-autorizacao-bipartidari.html"
     },
     {
       "title": "Podcast \"Segundo o IBGE\" analisa como desigualdades sociais e de gênero afetam afetividade e maternidade",
